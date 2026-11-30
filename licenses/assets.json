@@ -447,6 +447,14 @@
       "origin": "Existing project potion artwork and descriptions updated in 93a704a7bdaaba04727ef1be0d06422c61952312 on 2026-10-29. These assets were already registered under the project CC0 dedication; the commit changed their PNGs and descriptions without updating the inventory.",
       "changes": "Registered the already committed black-purple Poison Potion and green Vitality Elixir, with matching descriptions, without changing file bytes. The current Vitality Elixir PNG reuses the previously registered green Poison Potion artwork. Current PNG hashes and sizes match the committed Git LFS pointers.",
       "notice": "LICENSE"
+    },
+    "lvdLumberYard": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling",
+      "title": "Light vs Dark roofless lumber yard and portraits",
+      "origin": "Procedural revision on 2026-11-30 of the owner-confirmed project CC0 lumber mill. The editable recipe and construction derivation are skills/scripts/modeling_buildings/buildings/build_scene.py and build_construction.py; source history is recorded in skills/scripts/modeling_buildings/provenance.json. Reuses the existing project-generated CC0 buildings atlas and eight faction trims.",
+      "changes": "Removed the roof and rear plaster wall, exposed the timber posts and sawbench, and arranged grounded stacks of logs and finished boards around the yard. Re-exported the completed model and matching foundation and wall stages with shared external textures and aligned pivots. Rendered the neutral portrait and eight faction portraits through the actual game renderer. No external models or textures added.",
+      "notice": "terrain/lvd_buildings/license.md"
     }
   },
   "files": [
@@ -15455,15 +15463,15 @@
       "path": "skills/scripts/modeling_buildings/buildings/build_construction.py",
       "license": "MIT",
       "source": "authoringTools",
-      "sha256": "086fd66aaf1e2f423c05f499818bd3ab4a43ae4792694f4b0878eec2cad5b0b8",
-      "bytes": 17633
+      "sha256": "cdb699fcc3bc32bbfcf4c573adc5a40be9603fa7eaf597d6c14ac0b879f96d7e",
+      "bytes": 17637
     },
     {
       "path": "skills/scripts/modeling_buildings/buildings/build_scene.py",
       "license": "MIT",
       "source": "authoringTools",
-      "sha256": "aa100312bc52bb3adc8b5fd6d5cba871e3d3a1087abf290ccfb8302162a2aa39",
-      "bytes": 42899
+      "sha256": "817d105de23133ae71281559152f3bb8d2c069a327d5019e4ba7bd7eefe368c9",
+      "bytes": 43318
     },
     {
       "path": "skills/scripts/modeling_buildings/buildings/check_construction.nim",
@@ -15651,8 +15659,8 @@
       "path": "skills/scripts/modeling_buildings/provenance.json",
       "license": "MIT",
       "source": "authoringTools",
-      "sha256": "4ad5f5f6960fd55ab18f8a989dab855b9b66e162bf36715da5a5f8c07233d534",
-      "bytes": 7572
+      "sha256": "1d79dbf3452741d9bf7940b9fbad315c6b989ea552c100a87b0479cd8eab09f4",
+      "bytes": 7769
     },
     {
       "path": "skills/scripts/modeling_buildings/refine_heartleaf_cottage.py",
@@ -17835,21 +17843,21 @@
       "path": "terrain/lvd_buildings/construction-manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "dd97cde0661508a9b2870ffaa5a4fe89edc78a69f690862e4df7971f467698ad",
-      "bytes": 9789
+      "sha256": "dfb933ebaa6217599701e6652ac30e6466be824d615df5ec3f05f2ac57f60e63",
+      "bytes": 9757
     },
     {
       "path": "terrain/lvd_buildings/license.md",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "733d96205e34553551892fb3ec37661811950c24d4aa55c2ec039b07dd4e289c",
-      "bytes": 1441
+      "sha256": "51a76a577a009bc0fb294373fcdc637f177ac717a994b0f5767d7dcd9cd18a95",
+      "bytes": 1944
     },
     {
       "path": "terrain/lvd_buildings/manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "db81d10f5bd29ebf7baf9a7f7270d1cad79b9cff9d0a65c7affc0c749d6d3b7e",
+      "sha256": "9eeb006dc9e2c84c430d0d4fb75f0ecbe15644764ff3b8123b83c64cf48cfda8",
       "bytes": 3149
     },
     {
@@ -17904,8 +17912,8 @@
     {
       "path": "terrain/lvd_buildings/models/construction/foundation/lumber_mill_foundation.glb",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "590c6654a69cd35bcc0cf2302d145011a7385e4adbb5dea7ff6dd5dd784a4851",
+      "source": "lvdLumberYard",
+      "sha256": "389b3d3260994acdb93b7f7eef8044692cd27e249ba2181b07479f8dd04b3317",
       "bytes": 5516
     },
     {
@@ -17960,9 +17968,9 @@
     {
       "path": "terrain/lvd_buildings/models/construction/walls/lumber_mill_walls.glb",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "f0017b2610b773a060030d59c9d57db77b15c8e5db9f5e83b4fbee15feb795b1",
-      "bytes": 44032
+      "source": "lvdLumberYard",
+      "sha256": "159c6345f0748406eecd0d967db9612bab43611ba4444b3083e54b020167f4d5",
+      "bytes": 36140
     },
     {
       "path": "terrain/lvd_buildings/models/construction/walls/stables_walls.glb",
@@ -18002,9 +18010,9 @@
     {
       "path": "terrain/lvd_buildings/models/lumber_mill.glb",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "af7260bd8d4b6fa799fea85663b8441f7e6be41a687503c6804157f9728f9068",
-      "bytes": 316484
+      "source": "lvdLumberYard",
+      "sha256": "46e0e55f59678dbe05c67b0e07278e5cabfe38a64bc4b2ccf22ac037fd359715",
+      "bytes": 268064
     },
     {
       "path": "terrain/lvd_buildings/models/stables.glb",
@@ -18058,9 +18066,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/alizarin/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "5d4ae7b98d0b2995bceb318a9c2575f5b53a577e0ef99ba4f7c5a5f8fc3ae4bb",
-      "bytes": 61103
+      "source": "lvdLumberYard",
+      "sha256": "0548e76a40f117868d1f5a94f9a5ee097f2a80a2b88c0f52c31ff1f11d5280d6",
+      "bytes": 60723
     },
     {
       "path": "terrain/lvd_buildings/portraits/alizarin/stables.png",
@@ -18114,9 +18122,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/amethyst/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "b7bdb95495f6c8caf091905095a3930bb75572d7bc3f3e1c9ebbfdb61ee8bb41",
-      "bytes": 59511
+      "source": "lvdLumberYard",
+      "sha256": "807ecb845bbb041f5b484a5b540f10625474a5f7852f5b3151ba4b9fb9f2fa45",
+      "bytes": 56344
     },
     {
       "path": "terrain/lvd_buildings/portraits/amethyst/stables.png",
@@ -18184,9 +18192,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/carrot/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "083ca5fe771e3b3d1d1895e2a8058171d9e3b0c4f821ec18631665d351e8a0c8",
-      "bytes": 61302
+      "source": "lvdLumberYard",
+      "sha256": "0d4ad7b2d41b52e699fe865949104a95935fb6f1d83d13e5fa7648de181e06d4",
+      "bytes": 63356
     },
     {
       "path": "terrain/lvd_buildings/portraits/carrot/stables.png",
@@ -18247,9 +18255,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/emerald/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "c5e78fa925ec20a0386270489b4b6b17c510b71e083199cda085e21547427a5e",
-      "bytes": 62580
+      "source": "lvdLumberYard",
+      "sha256": "41c768e266b4be4e5ca71d26f94d1376999690f9042eff6e31b504a9d457899a",
+      "bytes": 64446
     },
     {
       "path": "terrain/lvd_buildings/portraits/emerald/stables.png",
@@ -18289,9 +18297,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "360738610eac247f1ebe977aeee9f77de997fd97c5def8ee47db24faa887dd16",
-      "bytes": 60975
+      "source": "lvdLumberYard",
+      "sha256": "d6275263a2c07a8d1eec1dec99714bf234510d7ecb7e508d46363664b95b6135",
+      "bytes": 61148
     },
     {
       "path": "terrain/lvd_buildings/portraits/peter_river/barracks.png",
@@ -18324,9 +18332,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/peter_river/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "8a0583610f31270ed9ad4c0db568cf3e9c1b42c4e150d265796ce8cd8d1cddfa",
-      "bytes": 61602
+      "source": "lvdLumberYard",
+      "sha256": "3889dbf0028390a1ccb8d6904d701a7d47f0828d51b7aadba68d55dd22f3123c",
+      "bytes": 62651
     },
     {
       "path": "terrain/lvd_buildings/portraits/peter_river/stables.png",
@@ -18387,9 +18395,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/sun_flower/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "622bb1e1de0dd7c5274938d91c3fdd21ccf8472858f422330f4af3a38f39e9e6",
-      "bytes": 61923
+      "source": "lvdLumberYard",
+      "sha256": "a5c24e04ca3109c9417c5f92fe930870edadd980374da92489f74fd06c0956d4",
+      "bytes": 62090
     },
     {
       "path": "terrain/lvd_buildings/portraits/sun_flower/stables.png",
@@ -18457,9 +18465,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/turquoise/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "af8cebc925073e06d9b893c54503faf6efd0eb3e04cad5b402ac81444cb1ea7f",
-      "bytes": 63197
+      "source": "lvdLumberYard",
+      "sha256": "a42021a136d7c1a4d2d4716e7d0a6f6b54c0e4b2fefd47adfc2d32b03d6a37a5",
+      "bytes": 64376
     },
     {
       "path": "terrain/lvd_buildings/portraits/turquoise/stables.png",
@@ -18513,9 +18521,9 @@
     {
       "path": "terrain/lvd_buildings/portraits/wet_asphalt/lumber_mill.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "6bddb9286a0778b57d79d76d8906813575fc8694c5b47cd81d0343b4e852cf31",
-      "bytes": 55382
+      "source": "lvdLumberYard",
+      "sha256": "5e255ac0cad9d7c07d5ee723b6d2dbe0f4b47fa32041ff114ed73cd7cc13bea3",
+      "bytes": 54091
     },
     {
       "path": "terrain/lvd_buildings/portraits/wet_asphalt/stables.png",

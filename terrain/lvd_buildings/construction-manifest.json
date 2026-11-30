@@ -80,16 +80,16 @@
         0.248408,
         2.627388
       ],
-      "sha256": "590c6654a69cd35bcc0cf2302d145011a7385e4adbb5dea7ff6dd5dd784a4851",
+      "sha256": "389b3d3260994acdb93b7f7eef8044692cd27e249ba2181b07479f8dd04b3317",
+      "scale_from_original": 0.9554140127388535,
       "building": "lumber_mill",
       "stage": "foundation",
       "completed_model": "models/lumber_mill.glb",
       "placement_offset_after_polyworld_centering": [
         0.0,
         0.0,
-        -0.05015921592712402
-      ],
-      "scale_from_original": 0.9554140127388535
+        -0.0
+      ]
     },
     {
       "name": "tower_foundation",
@@ -234,22 +234,22 @@
     {
       "name": "lumber_mill_walls",
       "file": "models/construction/walls/lumber_mill_walls.glb",
-      "triangles": 592,
+      "triangles": 472,
       "dimensions": [
         3.057325,
-        1.958599,
+        2.111465,
         2.627388
       ],
-      "sha256": "f0017b2610b773a060030d59c9d57db77b15c8e5db9f5e83b4fbee15feb795b1",
+      "sha256": "159c6345f0748406eecd0d967db9612bab43611ba4444b3083e54b020167f4d5",
+      "scale_from_original": 0.9554140127388535,
       "building": "lumber_mill",
       "stage": "walls",
       "completed_model": "models/lumber_mill.glb",
       "placement_offset_after_polyworld_centering": [
         0.0,
         0.0,
-        -0.05015921592712402
-      ],
-      "scale_from_original": 0.9554140127388535
+        -0.0
+      ]
     },
     {
       "name": "tower_walls",

@@ -515,28 +515,35 @@ def makeLog():
   return group
 
 def makeLumber(log):
-  """Build a mirrored open mill and instance stacks of timber."""
+  """Build a roofless timber yard with open posts and grouped log stacks."""
   group = useCollection('04 Lumber Mill')
   box('Mill mirrored slab',(0,0,.13),(3.2,2.75,.26),
     'stone',mirrored=True)
-  for y in (-1.12,1.12):
-    box('Mill mirrored corner posts',(.99,y,1.08),(.20,.20,1.9),
+  for y,height in [(-1.12,1.36),(1.12,1.92)]:
+    box('Mill mirrored corner posts',(1.28,y,.26+height/2),
+      (.20,.20,height),
       'wood',mirrored=True)
-    beam('Mill mirrored crossbeam',(-1.14,y,1.94),
-      (1.14,y,1.94),.22,mirrored=True)
-    beam('Mill mirrored corner brace',(.65,y,1.91),
-      (1.0,y,1.52),.12,mirrored=True)
-  box('Mill rear half wall',(0,1.09,.77),(2.1,.16,1.1),
-    'plaster',mirrored=True)
-  roof('Mill mirrored roof',2.6,2.65,2.01,1.2,5)
-  for side in (-1,1):
-    beam('Mill roof kingpost',(0,side*1.33,2.01),
-      (0,side*1.33,3.21),.12,mirrored=True)
-  banner('Mill hanging sign',0,-1.53,2.00,.44,.75)
-  for i in range(5):
-    for j in range(2 if i%2 else 3):
-      instance(f'Stacked log {i}-{j}',log,
-        (.75+j*.28,.04,.40+i*.28),scale=.8)
+  beam('Mill mirrored crossbeam',(-1.42,1.12,2.12),
+    (1.42,1.12,2.12),.18,mirrored=True)
+  beam('Mill mirrored corner brace',(1.00,1.12,2.10),
+    (1.28,1.12,1.72),.12,mirrored=True)
+  beam('Mill mirrored side rail',(1.28,-1.12,.84),
+    (1.28,1.12,.84),.12,mirrored=True)
+  banner('Mill hanging sign',0,1.00,1.36,.44,.68)
+  for row in range(4):
+    for column in range(4-row):
+      instance(f'Right timber stack {row}-{column}',log,
+        (.64+row*.13+column*.26,.08,.396+row*.238),scale=.8)
+  for row in range(3):
+    for column in range(3-row):
+      instance(f'Rear timber stack {row}-{column}',log,
+        (-.30,.55+row*.135+column*.27,.396+row*.238),
+        angle=Pi/2,scale=.8)
+  board = box('Yard board stack source',(-1.20,-.32,.305),
+    (.50,1.30,.09),'wood',edge=.01)
+  for layer in range(1,5):
+    linked(f'Yard board stack layer {layer}',board,
+      (.015*(layer%2),.025*(layer%2),layer*.095))
   box('Sawbench top',(-.38,-.48,.83),(1.15,1.5,.15),'wood')
   for x in (-.83,.04):
     for y in (-1.0,.08):
@@ -557,8 +564,9 @@ def makeLumber(log):
   hub.location = (-.3,-.88,.97)
   hub.rotation_euler.x = Pi/2
   for i in range(3):
-    box('Finished board pile',(-.60,-1.48,.31+i*.09),
-      (1.34,.35,.085),'wood')
+    box('Finished board pile',(-.50,-1.22,.31+i*.09),
+      (1.22,.24,.085),'wood')
+  group['design'] = 'Open lumber yard: no roof, gables, or solid rear wall.'
   return group
 
 def radial(obj, offset):

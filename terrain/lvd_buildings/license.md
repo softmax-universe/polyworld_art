@@ -13,6 +13,14 @@ RockGen boulders. Construction uses the foundation and wall models in
 are covered by the same root CC0 dedication, with no models from the former
 village or tower defense packs.
 
+On 2026-11-30, the lumber mill was rebuilt procedurally in Blender as a
+roofless lumber yard with exposed timber posts, a visible sawbench, and
+stacked logs and boards. The completed model, matching construction stages,
+and rendered portraits reuse the existing project-generated CC0 atlas and
+faction trims. No external models or textures were added. The editable
+recipe is `skills/scripts/modeling_buildings/buildings/build_scene.py`;
+construction is derived by the adjacent `build_construction.py`.
+
 The nine images in `portraits/` are rendered from the game's building
 assemblies by `polyworld/tools/gen_lvd_buildings.nim`. The gold mine portrait
 includes the generated rock pile. These derived project images are CC0 too.

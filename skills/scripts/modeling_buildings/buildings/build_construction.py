@@ -306,7 +306,7 @@ def buildWalls():
       copyMatching(Originals[i],['Barracks framing','Barracks stone doorway pier'])
     elif i == 3:
       copyMatching(Originals[i],['Mill mirrored corner','Mill mirrored crossbeam',
-        'Mill rear half wall'])
+        'Mill mirrored side rail'])
     elif i == 4:
       buildTower()
     elif i == 5:

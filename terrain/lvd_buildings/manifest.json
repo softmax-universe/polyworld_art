@@ -44,13 +44,13 @@
     {
       "name": "lumber_mill",
       "file": "models/lumber_mill.glb",
-      "triangles": 4324,
+      "triangles": 3668,
       "dimensions": [
         3.057325,
-        3.191083,
-        3.062102
+        2.111465,
+        2.627388
       ],
-      "sha256": "af7260bd8d4b6fa799fea85663b8441f7e6be41a687503c6804157f9728f9068",
+      "sha256": "46e0e55f59678dbe05c67b0e07278e5cabfe38a64bc4b2ccf22ac037fd359715",
       "scale_from_original": 0.9554140127388535
     },
     {

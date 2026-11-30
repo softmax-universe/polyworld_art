@@ -4,20 +4,21 @@
     "Explicit POLYWORLD_BUILDING_PACK replaces machine-specific pack paths.",
     "Optional POLYWORLD_BUILDINGS_SKIP_RENDER for modeling and validation steps.",
     "Faction atlas packing uses a supplied layout.json; original measured bounds supplied as an example.",
-    "Fence rotation verification normalizes equivalent signed Euler angles after scaling."
+    "Fence rotation verification normalizes equivalent signed Euler angles after scaling.",
+    "On 2026-11-30, rebuilt the lumber mill as a roofless lumber yard with exposed timber posts, sawbench, logs and boards, and matching construction stages using the existing project CC0 atlas."
   ],
   "scripts": [
     {
       "file": "buildings/build_construction.py",
       "source": "polyworld/tmp/polyworld-buildings-20260922/build_construction.py",
       "source_sha256": "d4c5cb8a7682ce22afc57cefe439055869d0f205c10e3a38bff91562321429ff",
-      "packaged_sha256": "086fd66aaf1e2f423c05f499818bd3ab4a43ae4792694f4b0878eec2cad5b0b8"
+      "packaged_sha256": "cdb699fcc3bc32bbfcf4c573adc5a40be9603fa7eaf597d6c14ac0b879f96d7e"
     },
     {
       "file": "buildings/build_scene.py",
       "source": "polyworld/tmp/polyworld-buildings-20260922/build_scene.py",
       "source_sha256": "a7b6f772b54128f9129f4972b64108494fa8213c55a767c13c489527a4b54abb",
-      "packaged_sha256": "aa100312bc52bb3adc8b5fd6d5cba871e3d3a1087abf290ccfb8302162a2aa39"
+      "packaged_sha256": "817d105de23133ae71281559152f3bb8d2c069a327d5019e4ba7bd7eefe368c9"
     },
     {
       "file": "buildings/check_construction.nim",
