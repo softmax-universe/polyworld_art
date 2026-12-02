@@ -133,6 +133,17 @@
       "source": "polyworld/tmp/lvd-faction-renders-20260922/render_all.py",
       "source_sha256": "966c25653435daa87d8045fa50b8f95e40a830a2218a287f3c277ebfdf3816cf",
       "packaged_sha256": "d271a77e56a9a386c3a29ed34cf73a1c5ae2f9412e2d071200dfb356ddcc6ee3"
+    },
+    {
+      "file": "buildings/build_towers.py",
+      "source": "Original Polyworld procedural tower recipe authored on 2026-12-01.",
+      "packaged_sha256": "009487702ac0d5d2c7212ea984f61bd4a96e5c79e228017607787a778836fadd",
+      "purpose": "Build only the observation and cannon tower additions, derive observation construction stages, and export with the existing shared atlas while preserving the archer tower.",
+      "helpers": [
+        "buildings/build_scene.py",
+        "buildings/export_glbs.py",
+        "buildings/externalize_textures.py"
+      ]
     }
   ],
   "launcher": {
@@ -144,5 +155,25 @@
     "faction_trims/sources.example.json",
     "faction_trims/layout.example.json",
     "faction_renders/gallery-template.html"
-  ]
+  ],
+  "tower_variants": {
+    "created": "2026-12-01",
+    "builder": "buildings/build_towers.py",
+    "inputs": "Approved project-generated concept sheets are visual references only; geometry is authored procedurally with the existing CC0 building atlas and tower masonry helpers.",
+    "concepts": [
+      {
+        "file": "polyworld/output/lvd-turret-concepts-20261201/wooden-observation-post.png",
+        "sha256": "718cea21dcc9c1169fbdcd1183e3c9185999f8473a746caecf32a6ae8bb3335d",
+        "bytes": 1764099,
+        "included_in_art_repository": false
+      },
+      {
+        "file": "polyworld/output/lvd-turret-concepts-20261201/fire-artillery-tower.png",
+        "sha256": "dbb9cb66492b2bc91ec08320a0d927e281528b02eba51896229634d0875acf06",
+        "bytes": 1733223,
+        "included_in_art_repository": false
+      }
+    ],
+    "unchanged": "Original tower.glb, its construction models and portraits, and all existing texture atlases."
+  }
 }

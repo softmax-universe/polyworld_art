@@ -1,10 +1,10 @@
 {
   "pack": "lvd_buildings_construction",
   "format": "glTF 2.0 binary",
-  "model_count": 16,
+  "model_count": 18,
   "stage_counts": {
-    "foundation": 8,
-    "walls": 8
+    "foundation": 9,
+    "walls": 9
   },
   "coordinates": "Y up, front +Z, meters; each origin matches its completed GLB",
   "loading": "Preserve authored scale and origin. Polyworld loadPropPack currently recenters each asset: use unitHeight=false, then apply placement_offset_after_polyworld_centering in local X/Y/Z before placement rotation and scale.",
@@ -330,6 +330,46 @@
         1.1920928955078125e-07
       ],
       "scale_from_original": 1.25
+    },
+    {
+      "name": "tower_observation_foundation",
+      "file": "models/construction/foundation/tower_observation_foundation.glb",
+      "triangles": 176,
+      "dimensions": [
+        3.402,
+        0.336,
+        3.402
+      ],
+      "sha256": "9745b4d4cb9bc3fb04a415247ef332513fbe0a00b6ebce254c0b1c92bd1b6b6a",
+      "scale_from_original": 1.4,
+      "building": "tower_observation",
+      "stage": "foundation",
+      "completed_model": "models/tower_observation.glb",
+      "placement_offset_after_polyworld_centering": [
+        -0.11400187015533447,
+        0.0,
+        -0.0
+      ]
+    },
+    {
+      "name": "tower_observation_walls",
+      "file": "models/construction/walls/tower_observation_walls.glb",
+      "triangles": 1056,
+      "dimensions": [
+        3.402,
+        4.662,
+        3.402
+      ],
+      "sha256": "c0913259cbb4cc077d97fa00d346754a5eb0b68d2c63f2f8fbf2a0ff3bb07c4f",
+      "scale_from_original": 1.4,
+      "building": "tower_observation",
+      "stage": "walls",
+      "completed_model": "models/tower_observation.glb",
+      "placement_offset_after_polyworld_centering": [
+        -0.11400187015533447,
+        0.0,
+        -0.0
+      ]
     }
   ],
   "texture_size": [

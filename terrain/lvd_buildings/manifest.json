@@ -1,7 +1,7 @@
 {
   "pack": "lvd_buildings",
   "format": "glTF 2.0 binary",
-  "model_count": 9,
+  "model_count": 11,
   "coordinates": "Y up, front +Z, meters; origin at footprint center on ground",
   "textures": "One shared external PNG referenced by relative URI from every GLB",
   "models": [
@@ -112,6 +112,30 @@
       ],
       "sha256": "729d8ee01229adbf79dc1d4153ff883580bfaeca9ba1702b51aa15bc32288857",
       "scale_from_original": 1.0
+    },
+    {
+      "name": "tower_observation",
+      "file": "models/tower_observation.glb",
+      "triangles": 2896,
+      "dimensions": [
+        3.630004,
+        4.662,
+        3.402
+      ],
+      "sha256": "91122af300163bac161a76a86648f835f369f973dd6a32b94c94ba9060b30101",
+      "scale_from_original": 1.4
+    },
+    {
+      "name": "tower_cannon",
+      "file": "models/tower_cannon.glb",
+      "triangles": 2284,
+      "dimensions": [
+        3.472,
+        5.488,
+        3.62217
+      ],
+      "sha256": "6bf78c620dc91ff508be3351cf05ffd537ac654a68bee9c25f900335dc82c615",
+      "scale_from_original": 1.4
     }
   ],
   "door_reference_height": 1.5,

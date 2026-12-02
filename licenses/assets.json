@@ -455,6 +455,14 @@
       "origin": "Procedural revision on 2026-11-30 of the owner-confirmed project CC0 lumber mill. The editable recipe and construction derivation are skills/scripts/modeling_buildings/buildings/build_scene.py and build_construction.py; source history is recorded in skills/scripts/modeling_buildings/provenance.json. Reuses the existing project-generated CC0 buildings atlas and eight faction trims.",
       "changes": "Removed the roof and rear plaster wall, exposed the timber posts and sawbench, and arranged grounded stacks of logs and finished boards around the yard. Re-exported the completed model and matching foundation and wall stages with shared external textures and aligned pivots. Rendered the neutral portrait and eight faction portraits through the actual game renderer. No external models or textures added.",
       "notice": "terrain/lvd_buildings/license.md"
+    },
+    "lvdTowers": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling",
+      "title": "Light vs Dark observation and cannon towers with portraits",
+      "origin": "Original procedural additions authored on 2026-12-01 from approved project-generated tower concept sheets. The recipe is skills/scripts/modeling_buildings/buildings/build_towers.py; approved concept hashes and helper inputs are recorded in skills/scripts/modeling_buildings/provenance.json. Reuses the owner-confirmed CC0 tower masonry, shared buildings atlas and eight faction trims.",
+      "changes": "Added a roofless timber observation platform with exterior ladder and matching foundation and wall stages. Added a roofless stone cannon tower with an open crenellated crown and supported cannon. Exported four GLBs with shared external textures and aligned construction pivots; rendered neutral and eight faction portraits for each tower through the game renderer. Original archer tower models and portraits and all existing atlases preserved. No external models or textures added.",
+      "notice": "terrain/lvd_buildings/license.md"
     }
   },
   "files": [
@@ -15474,6 +15482,13 @@
       "bytes": 43318
     },
     {
+      "path": "skills/scripts/modeling_buildings/buildings/build_towers.py",
+      "license": "MIT",
+      "source": "authoringTools",
+      "sha256": "009487702ac0d5d2c7212ea984f61bd4a96e5c79e228017607787a778836fadd",
+      "bytes": 9081
+    },
+    {
       "path": "skills/scripts/modeling_buildings/buildings/check_construction.nim",
       "license": "MIT",
       "source": "authoringTools",
@@ -15659,8 +15674,8 @@
       "path": "skills/scripts/modeling_buildings/provenance.json",
       "license": "MIT",
       "source": "authoringTools",
-      "sha256": "1d79dbf3452741d9bf7940b9fbad315c6b989ea552c100a87b0479cd8eab09f4",
-      "bytes": 7769
+      "sha256": "accb6c23b1fc9e58c8661c37cca66fc59f9cd9aa6eb83e98a9cdcb89e3033912",
+      "bytes": 9289
     },
     {
       "path": "skills/scripts/modeling_buildings/refine_heartleaf_cottage.py",
@@ -17843,22 +17858,22 @@
       "path": "terrain/lvd_buildings/construction-manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "dfb933ebaa6217599701e6652ac30e6466be824d615df5ec3f05f2ac57f60e63",
-      "bytes": 9757
+      "sha256": "cff881db31a0aafdbd3d8dc6416bd50ca692481992289753ac45aa176a160cf3",
+      "bytes": 10938
     },
     {
       "path": "terrain/lvd_buildings/license.md",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "51a76a577a009bc0fb294373fcdc637f177ac717a994b0f5767d7dcd9cd18a95",
-      "bytes": 1944
+      "sha256": "5179574c6474a0be63f9705713eedd0f754a1bf21c662e7d5717fc71262cc4ec",
+      "bytes": 2665
     },
     {
       "path": "terrain/lvd_buildings/manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "9eeb006dc9e2c84c430d0d4fb75f0ecbe15644764ff3b8123b83c64cf48cfda8",
-      "bytes": 3149
+      "sha256": "a0b39501fcf891ef74f8c0276f223b05f32b7bb325c9ce69c28b0fa92fbc67a7",
+      "bytes": 3767
     },
     {
       "path": "terrain/lvd_buildings/models/barracks.glb",
@@ -17931,6 +17946,13 @@
       "bytes": 8000
     },
     {
+      "path": "terrain/lvd_buildings/models/construction/foundation/tower_observation_foundation.glb",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "9745b4d4cb9bc3fb04a415247ef332513fbe0a00b6ebce254c0b1c92bd1b6b6a",
+      "bytes": 14936
+    },
+    {
       "path": "terrain/lvd_buildings/models/construction/foundation/town_hall_foundation.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -17980,6 +18002,13 @@
       "bytes": 66156
     },
     {
+      "path": "terrain/lvd_buildings/models/construction/walls/tower_observation_walls.glb",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "c0913259cbb4cc077d97fa00d346754a5eb0b68d2c63f2f8fbf2a0ff3bb07c4f",
+      "bytes": 81648
+    },
+    {
       "path": "terrain/lvd_buildings/models/construction/walls/tower_walls.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -18027,6 +18056,20 @@
       "source": "project",
       "sha256": "47ff891b9783d8c593e5c2f50bab56edda4c6505b2a80dfbd5c77f3b9591882e",
       "bytes": 137836
+    },
+    {
+      "path": "terrain/lvd_buildings/models/tower_cannon.glb",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "6bf78c620dc91ff508be3351cf05ffd537ac654a68bee9c25f900335dc82c615",
+      "bytes": 159944
+    },
+    {
+      "path": "terrain/lvd_buildings/models/tower_observation.glb",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "91122af300163bac161a76a86648f835f369f973dd6a32b94c94ba9060b30101",
+      "bytes": 221420
     },
     {
       "path": "terrain/lvd_buildings/models/town_hall.glb",
@@ -18085,6 +18128,20 @@
       "bytes": 36034
     },
     {
+      "path": "terrain/lvd_buildings/portraits/alizarin/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "69bcabd09ecdfc400165a0d07ae489fcc298dfff0a8bbcc55bf4141c03b853f1",
+      "bytes": 43892
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/alizarin/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "02bb32b1839edddf50b6ae5f50f5fb5a1dce829a734b1914ca4c7d44a5a567f8",
+      "bytes": 50492
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/alizarin/town_hall.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -18139,6 +18196,20 @@
       "source": "project",
       "sha256": "d8f97d3de04497cfedab8638d032a2d8ea88be2b4e5d883086f2db777fa2c476",
       "bytes": 33383
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/amethyst/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "b59cd06ef26768cf1f65957a4011a815d9581c64c1b33ff861a1dfca87f61a0a",
+      "bytes": 38967
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/amethyst/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "8860d03f3abb2755fd06e394ffd1e251350106a90ccf4b89bb8dbee588671d84",
+      "bytes": 45871
     },
     {
       "path": "terrain/lvd_buildings/portraits/amethyst/town_hall.png",
@@ -18211,6 +18282,20 @@
       "bytes": 36210
     },
     {
+      "path": "terrain/lvd_buildings/portraits/carrot/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "240d4ca1056871e2f3c164ff019feb7a2bbb7f100a6a54d5599c1030d37695d7",
+      "bytes": 44852
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/carrot/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "bd7f7fae3d300ec68ff1e04b862b541af13f712bc44fcf5e9c35bb8e2c58b057",
+      "bytes": 54037
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/carrot/town_hall.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -18272,6 +18357,20 @@
       "source": "project",
       "sha256": "46e1966466a2120e258d11c856c1779aae66edabf9b7f81e9a67daa2c0216a04",
       "bytes": 38135
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/emerald/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "b8f3a4937a7ebfeb33a0fc101f6f02e5244d8b7f79dda097c44014615e7e20a8",
+      "bytes": 47611
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/emerald/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "12d21789c0de461acef630e86fb6993835450a3318d69abbb21f1d2ac56dbf45",
+      "bytes": 54133
     },
     {
       "path": "terrain/lvd_buildings/portraits/emerald/town_hall.png",
@@ -18351,6 +18450,20 @@
       "bytes": 36515
     },
     {
+      "path": "terrain/lvd_buildings/portraits/peter_river/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "100e0af0fa42bbd133ab7dd056d98e5bc7571a92c4386d65cd388ce1f1180c99",
+      "bytes": 45196
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/peter_river/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "c33d77b162c1c8c72f90eee498862d68e43187e0c36d8032d142da394cf7d408",
+      "bytes": 52849
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/peter_river/town_hall.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -18414,6 +18527,20 @@
       "bytes": 36841
     },
     {
+      "path": "terrain/lvd_buildings/portraits/sun_flower/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "69b716aaca4a7cb98a0448374e32ab0aec6f8bc918e1c307d24314883a379e4e",
+      "bytes": 45664
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/sun_flower/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "1b7c982268dc22ab8b4687c5a00135d1019ba2d19e3b7a45ad0496e4f088a027",
+      "bytes": 51830
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/sun_flower/town_hall.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -18426,6 +18553,20 @@
       "source": "project",
       "sha256": "90bc870cb3a15af4d5c40b618d7d7bb5fab9326eede33ca605b5487e960343df",
       "bytes": 36358
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "793a64943183f64087d3e2dfd8e4e77affa394f28a68f9a80b9ece05e6afa52b",
+      "bytes": 44466
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "702e99f05dc0cdb367b91888e7fc7da4b64458912e4c88821f81357e10478fe0",
+      "bytes": 51516
     },
     {
       "path": "terrain/lvd_buildings/portraits/town_hall.png",
@@ -18484,6 +18625,20 @@
       "bytes": 35939
     },
     {
+      "path": "terrain/lvd_buildings/portraits/turquoise/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "294fdd8ed375a632cae2b70f43c6d7d544344c8f8474ab375aa47a2f6e5e631c",
+      "bytes": 44060
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/turquoise/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "69798be99611bc718acaa336bc8a525e0399dc87ef9d501c84dffb530b34b49b",
+      "bytes": 55744
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/turquoise/town_hall.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -18538,6 +18693,20 @@
       "source": "project",
       "sha256": "6fad24cc1b2e698b028094d8e58c796e3f0d39dd8c4802a811ea420ac4417876",
       "bytes": 31156
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/wet_asphalt/tower_cannon.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "fcbf8e25118a8b32c07c8d5f93a96098eee51a9ee5f7656507f00ba4febae82d",
+      "bytes": 36436
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/wet_asphalt/tower_observation.png",
+      "license": "CC0-1.0",
+      "source": "lvdTowers",
+      "sha256": "6f4e56c831a3fbdd44adf53b6538a1cd353d1f4ea8cf5a2f0fb450f814b711e7",
+      "bytes": 43822
     },
     {
       "path": "terrain/lvd_buildings/portraits/wet_asphalt/town_hall.png",
