@@ -1,0 +1,488 @@
+{
+  "format": 1,
+  "static": true,
+  "blender_forward": "-Y",
+  "ground": 0,
+  "shared_atlas": "terrain/lvd_buildings/textures/buildings-atlas.png",
+  "triangles": 5921,
+  "objects": [
+    {
+      "name": "Mirrored longitudinal chassis rails",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored longitudinal chassis rails"
+    },
+    {
+      "name": "Front chassis crossmember",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Front chassis crossmember"
+    },
+    {
+      "name": "Rear chassis crossmember",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Rear chassis crossmember"
+    },
+    {
+      "name": "Central chassis crossmember",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Central chassis crossmember"
+    },
+    {
+      "name": "Front axle shaft",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Front axle shaft"
+    },
+    {
+      "name": "Front axle bearing",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Front axle bearing"
+    },
+    {
+      "name": "Front axle bearing.001",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Front axle bearing.001"
+    },
+    {
+      "name": "Rear axle shaft",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Rear axle shaft"
+    },
+    {
+      "name": "Rear axle bearing",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Rear axle bearing"
+    },
+    {
+      "name": "Rear axle bearing.001",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Rear axle bearing.001"
+    },
+    {
+      "name": "Left front wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "role": "wheel",
+      "mirror": false,
+      "mesh_data": "Shared four-wheel open-spoked mesh"
+    },
+    {
+      "name": "Left rear wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "role": "wheel",
+      "mirror": false,
+      "mesh_data": "Shared four-wheel open-spoked mesh"
+    },
+    {
+      "name": "Right front wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "role": "wheel",
+      "mirror": false,
+      "mesh_data": "Shared four-wheel open-spoked mesh"
+    },
+    {
+      "name": "Right rear wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "role": "wheel",
+      "mirror": false,
+      "mesh_data": "Shared four-wheel open-spoked mesh"
+    },
+    {
+      "name": "Mirrored front A-frame brace",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored front A-frame brace"
+    },
+    {
+      "name": "Mirrored rear A-frame brace",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored rear A-frame brace"
+    },
+    {
+      "name": "Mirrored central A-frame upright",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored central A-frame upright"
+    },
+    {
+      "name": "Main throwing arm axle",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Main throwing arm axle"
+    },
+    {
+      "name": "Mirrored axle bearing plate",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored axle bearing plate"
+    },
+    {
+      "name": "Mirrored axle pin head",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored axle pin head"
+    },
+    {
+      "name": "Mirrored chassis end strap",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored chassis end strap"
+    },
+    {
+      "name": "Mirrored frame rivet",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored frame rivet"
+    },
+    {
+      "name": "Mirrored frame rivet.001",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored frame rivet.001"
+    },
+    {
+      "name": "Mirrored chassis end strap.001",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored chassis end strap.001"
+    },
+    {
+      "name": "Mirrored frame rivet.002",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored frame rivet.002"
+    },
+    {
+      "name": "Mirrored frame rivet.003",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored frame rivet.003"
+    },
+    {
+      "name": "Mirrored outer frame iron strap",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored outer frame iron strap"
+    },
+    {
+      "name": "Mirrored outer frame bolt",
+      "triangles": 56,
+      "vertices": 32,
+      "role": null,
+      "mirror": true,
+      "mesh_data": "Mirrored outer frame bolt"
+    },
+    {
+      "name": "Single raised throwing arm",
+      "triangles": 28,
+      "vertices": 16,
+      "role": "throwing_arm",
+      "mirror": false,
+      "mesh_data": "Single raised throwing arm"
+    },
+    {
+      "name": "Arm spoon-neck iron collar",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Arm spoon-neck iron collar"
+    },
+    {
+      "name": "Arm collar rivet",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Arm collar rivet"
+    },
+    {
+      "name": "Arm collar rivet.001",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Arm collar rivet.001"
+    },
+    {
+      "name": "Open wooden throwing spoon",
+      "triangles": 214,
+      "vertices": 109,
+      "role": "open_throwing_bowl",
+      "mirror": false,
+      "mesh_data": "Open wooden throwing spoon"
+    },
+    {
+      "name": "Removable stone projectile",
+      "triangles": 80,
+      "vertices": 42,
+      "role": "projectile",
+      "mirror": false,
+      "mesh_data": "Icosphere"
+    },
+    {
+      "name": "Front wooden stop beam",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Front wooden stop beam"
+    },
+    {
+      "name": "Blue padded arm stop",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Blue padded arm stop"
+    },
+    {
+      "name": "Stop padding rope binding",
+      "triangles": 126,
+      "vertices": 65,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Stop padding rope binding"
+    },
+    {
+      "name": "Stop padding rope binding.001",
+      "triangles": 126,
+      "vertices": 65,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Stop padding rope binding.001"
+    },
+    {
+      "name": "Front stop vertical support",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Front stop vertical support"
+    },
+    {
+      "name": "Front stop vertical support.001",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Front stop vertical support.001"
+    },
+    {
+      "name": "Gold-edged faction banner",
+      "triangles": 24,
+      "vertices": 14,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Gold-edged faction banner"
+    },
+    {
+      "name": "Blue banner cloth",
+      "triangles": 5,
+      "vertices": 7,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Blue banner cloth"
+    },
+    {
+      "name": "Gold banner diamond",
+      "triangles": 4,
+      "vertices": 5,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Gold banner diamond"
+    },
+    {
+      "name": "Rear winch bearing post",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Rear winch bearing post"
+    },
+    {
+      "name": "Rear winch bearing post.001",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Rear winch bearing post.001"
+    },
+    {
+      "name": "Winch cross shaft",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Winch cross shaft"
+    },
+    {
+      "name": "Wooden winch drum",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Wooden winch drum"
+    },
+    {
+      "name": "Winch drum flange",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Winch drum flange"
+    },
+    {
+      "name": "Winch drum flange.001",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Winch drum flange.001"
+    },
+    {
+      "name": "Continuous rope wrapped on drum",
+      "triangles": 846,
+      "vertices": 425,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Continuous rope wrapped on drum"
+    },
+    {
+      "name": "Winch rope to throwing arm",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Winch rope to throwing arm"
+    },
+    {
+      "name": "Arm rope anchor collar",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Arm rope anchor collar"
+    },
+    {
+      "name": "Rear toothed winch ratchet",
+      "triangles": 220,
+      "vertices": 112,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Rear toothed winch ratchet"
+    },
+    {
+      "name": "Ratchet bolt",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Ratchet bolt"
+    },
+    {
+      "name": "Ratchet pawl",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Ratchet pawl"
+    },
+    {
+      "name": "Winch crank offset",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Winch crank offset"
+    },
+    {
+      "name": "Crank handgrip spindle",
+      "triangles": 44,
+      "vertices": 24,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Crank handgrip spindle"
+    },
+    {
+      "name": "Wooden crank handgrip",
+      "triangles": 28,
+      "vertices": 16,
+      "role": null,
+      "mirror": false,
+      "mesh_data": "Wooden crank handgrip"
+    }
+  ],
+  "mechanism_pivots": [
+    "Catapult",
+    "Frame",
+    "Throwing arm pivot",
+    "Winch axle pivot",
+    "Front chassis axle",
+    "Rear chassis axle",
+    "Left front wheel pivot",
+    "Left rear wheel pivot",
+    "Right front wheel pivot",
+    "Right rear wheel pivot"
+  ],
+  "wheel_count": 4,
+  "chassis_axles": 2
+}

@@ -1,0 +1,380 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "title": "Light vs Dark mounted lancer and catapult portraits",
+  "creator": "Softmax / Polyworld contributors, with the native Polyworld renderer",
+  "art_license": "CC0-1.0",
+  "generator_license": "MIT",
+  "license_notice": "characters/chargen/portraits/lvd/mounted-siege-license.md",
+  "model_inputs": [
+    {
+      "path": "characters/mounts/horseman-lancer.glb",
+      "sha256": "98b38c284c3e7e009d49ada7b63d71f3d8f1f9400dc07b0647612c21b0bbc2df",
+      "bytes": 4806360,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdMountedLancerGame",
+      "notice": "characters/mounts/source/horseman-lancer/license.md"
+    },
+    {
+      "path": "vehicles/catapult-game.glb",
+      "sha256": "82a981d11d5107f68a7c964c92b771b1db9f0591ca3df0bdff9fe1e3769321c9",
+      "bytes": 1504396,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdCatapultGame",
+      "notice": "vehicles/source/catapult-game/license.md"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "characters/chargen/portraits/lvd/0_4.png",
+      "sha256": "e96d13ceeb129b162e4fa88ff6de1e69c61d3de9a655a9be229d34fb9742503e",
+      "bytes": 21784,
+      "player": 0,
+      "faction": "PeterRiver",
+      "unit_kind": "KnightUnit",
+      "dimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/0_5.png",
+      "sha256": "f68823aa22951f436261a56689d307132978e688d14e7ccbd53b366e71e666fe",
+      "bytes": 32042,
+      "player": 0,
+      "faction": "PeterRiver",
+      "unit_kind": "CatapultUnit",
+      "dimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/1_4.png",
+      "sha256": "38985733cea1c37b17542a1341416a55495852d5cfba7bc573eefc037144119d",
+      "bytes": 21869,
+      "player": 1,
+      "faction": "Amethyst",
+      "unit_kind": "KnightUnit",
+      "dimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/1_5.png",
+      "sha256": "543a9f562e8014cbfa0d29f1a063b0b1c6ad2420e0382f3541bf1f5616f3e34b",
+      "bytes": 32051,
+      "player": 1,
+      "faction": "Amethyst",
+      "unit_kind": "CatapultUnit",
+      "dimensions": [
+        256,
+        256
+      ]
+    }
+  ],
+  "replaced_previous_assets": [
+    {
+      "path": "characters/chargen/portraits/lvd/0_4.png",
+      "license": "CC0-1.0",
+      "source": "project",
+      "sha256": "8dfc9709d78305018ec970b1a869faed4cd6b73582b7b650a0243a87a16232b6",
+      "bytes": 26651
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/0_5.png",
+      "license": "CC0-1.0",
+      "source": "project",
+      "sha256": "c41e23198df5a8852555cf01cb9bc15f1db5f8df84fb400b5d38ea24cd77e3a7",
+      "bytes": 22959
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/1_4.png",
+      "license": "CC0-1.0",
+      "source": "project",
+      "sha256": "10b563246794fda67c3e23dfdd0d7ae2f5c9f7ff81fdfe4d87b2af0c65fd4298",
+      "bytes": 25939
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/1_5.png",
+      "license": "CC0-1.0",
+      "source": "project",
+      "sha256": "43e70692c5e6e26e0a17ac4d63f0bf0e65bfe583da682b4cf6b3ef11de078687",
+      "bytes": 22030
+    }
+  ],
+  "process": "Rendered the frozen mounted lancer and catapult game variants through the actual unit loader, faction coloring and shared portrait camera. Captured Idle_Loop at 0.35 seconds, facing 1.25 radians, at 512 by 512 pixels and downsampled to 256 by 256. Only the four approved unit portrait files were replaced.",
+  "render_capture": {
+    "generatedAt": "2026-12-02T22:33:22.443498+00:00",
+    "scope": "Only four baseline portrait replacements; original repositories are untouched.",
+    "cwd": "/Users/me/p/lvd-mounted-siege/polyworld",
+    "environment": {
+      "POLYWORLD_DEPS": "/Users/me/p"
+    },
+    "portraitOutputRoot": "/Users/me/p/lvd-mounted-siege/polyworld_art/characters/chargen/portraits/lvd",
+    "isolatedOutputRootAsserted": true,
+    "commands": [
+      "POLYWORLD_DEPS=/Users/me/p nim check --hints:off tools/gen_lvd_portraits.nim",
+      "POLYWORLD_DEPS=/Users/me/p nim c --hints:off --nimcache:tmp/lvd-mounted-portraits/cache --out:tmp/lvd-mounted-portraits/gen_lvd_portraits tools/gen_lvd_portraits.nim",
+      "tmp/lvd-mounted-portraits/gen_lvd_portraits --units=KnightUnit,CatapultUnit",
+      "tmp/lvd-mounted-portraits/review_training"
+    ],
+    "models": [
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld_art/characters/mounts/horseman-lancer.glb",
+        "sha256": "98b38c284c3e7e009d49ada7b63d71f3d8f1f9400dc07b0647612c21b0bbc2df",
+        "bytes": 4806360
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld_art/vehicles/catapult-game.glb",
+        "sha256": "82a981d11d5107f68a7c964c92b771b1db9f0591ca3df0bdff9fe1e3769321c9",
+        "bytes": 1504396
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld/tools/gen_lvd_portraits.nim",
+        "sha256": "959c1c63cab1e1a9349adb9871d056cfd8895324fc836389b10b5027825e2886",
+        "bytes": 4783
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld/games/light_vs_dark/trainingportraits.nim",
+        "sha256": "69990159fe47064d60c189e8c438fd179f9c18a4c60885bd47051e3588471a98",
+        "bytes": 6498
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld/games/light_vs_dark/specialmodels.nim",
+        "sha256": "17fa60f3b1660646e7443fc29e22c5a0ce97cef7690ebaad0a69bb375ce74509",
+        "bytes": 5337
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld/games/light_vs_dark/appearances.nim",
+        "sha256": "1030a08f75485f6959aa4768ff059096497f60d130865244d27547d58d3aef9d",
+        "bytes": 9753
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld/games/light_vs_dark/assets.nim",
+        "sha256": "4cedc065d98efb75a535d4a8dd97425494241c1affbf922dcd72263252fa8696",
+        "bytes": 11892
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld/tmp/lvd-mounted-portraits/review_training.nim",
+        "sha256": "8a648b988a4a8827525bd7377cc7068cb3253ff713b8ade7b7bc218f45909ac2",
+        "bytes": 5824
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld_art/characters/chargen/lvd.json",
+        "sha256": "f37d01c5906919ef219644e0d709b1aa7b7c8a9e9e9a39b0f6aed3f9c118ab9d",
+        "bytes": 49510
+      }
+    ],
+    "offlinePose": {
+      "clip": "Idle_Loop",
+      "timeSeconds": 0.35,
+      "facingRadians": 1.25,
+      "capturePixels": [
+        512,
+        512
+      ],
+      "outputPixels": [
+        256,
+        256
+      ],
+      "projection": "Orthographic fit of all posed geometry via shared trainingPortraitCamera; bounds projected from camera direction (2,1.1,4), padded 1.08.",
+      "backgroundRGBA": [
+        0.1,
+        0.12,
+        0.16,
+        1
+      ],
+      "toonHour": 12,
+      "shadows": true
+    },
+    "livePose": {
+      "clip": "Idle_Loop",
+      "timeSeconds": 0,
+      "facingRadians": 1.25,
+      "capturePixels": [
+        256,
+        256
+      ],
+      "outputPixels": [
+        128,
+        128
+      ],
+      "projection": "Same bounds-fitted trainingPortraitCamera, then silhouette crop with 6-pixel final margin.",
+      "background": "transparent",
+      "shadows": false,
+      "lightDirection": [
+        0.3,
+        -0.7,
+        -1
+      ]
+    },
+    "outputs": [
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld_art/characters/chargen/portraits/lvd/0_4.png",
+        "sha256": "e96d13ceeb129b162e4fa88ff6de1e69c61d3de9a655a9be229d34fb9742503e",
+        "bytes": 21784,
+        "player": 0,
+        "faction": "PeterRiver",
+        "kind": "KnightUnit",
+        "dimensions": [
+          256,
+          256
+        ]
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld_art/characters/chargen/portraits/lvd/0_5.png",
+        "sha256": "f68823aa22951f436261a56689d307132978e688d14e7ccbd53b366e71e666fe",
+        "bytes": 32042,
+        "player": 0,
+        "faction": "PeterRiver",
+        "kind": "CatapultUnit",
+        "dimensions": [
+          256,
+          256
+        ]
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld_art/characters/chargen/portraits/lvd/1_4.png",
+        "sha256": "38985733cea1c37b17542a1341416a55495852d5cfba7bc573eefc037144119d",
+        "bytes": 21869,
+        "player": 1,
+        "faction": "Amethyst",
+        "kind": "KnightUnit",
+        "dimensions": [
+          256,
+          256
+        ]
+      },
+      {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld_art/characters/chargen/portraits/lvd/1_5.png",
+        "sha256": "543a9f562e8014cbfa0d29f1a063b0b1c6ad2420e0382f3541bf1f5616f3e34b",
+        "bytes": 32051,
+        "player": 1,
+        "faction": "Amethyst",
+        "kind": "CatapultUnit",
+        "dimensions": [
+          256,
+          256
+        ]
+      }
+    ],
+    "validation": {
+      "loadedModels": 64,
+      "liveTrainingPortraits": 16,
+      "factions": 8,
+      "everyPosedVertexNdcLimit": 0.94,
+      "checks": [
+        {
+          "faction": "PeterRiver",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "PeterRiver",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Amethyst",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Amethyst",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Alizarin",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Alizarin",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Emerald",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Emerald",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Carrot",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Carrot",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "WetAsphalt",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "WetAsphalt",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Turquoise",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "Turquoise",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "SunFlower",
+          "kind": "KnightUnit",
+          "maximumNdcExtent": 0.7816178202629089,
+          "fixedMaterialsPreserved": true
+        },
+        {
+          "faction": "SunFlower",
+          "kind": "CatapultUnit",
+          "maximumNdcExtent": 0.8523695468902588,
+          "fixedMaterialsPreserved": true
+        }
+      ],
+      "fixedMaterialsPreserved": true,
+      "spearNodeVisible": true,
+      "finalSilhouetteMarginPixelsMinimum": 4,
+      "visualReview": "All four static portraits and 16 live thumbnails were inspected. Spear tips and catapult arm/wheels fit; wood, horse coat and gold stay consistent while faction cloth and rider accents change.",
+      "contactSheet": {
+        "path": "/Users/me/p/lvd-mounted-siege/polyworld/output/lvd-mounted-siege-portraits/training-factions.png",
+        "sha256": "881ec4566764cb9752275a4f1f17f7acc87622821160ecc2753e0b2613a7d5ee",
+        "bytes": 189972
+      }
+    }
+  },
+  "source_files_changed_after_render_capture": []
+}

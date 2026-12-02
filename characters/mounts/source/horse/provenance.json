@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "title": "Light vs Dark chestnut horse and removable riding tack",
+  "creator": "Softmax / Polyworld contributors, with Codex and built-in imagegen",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "characters/mounts/source/horse/license.md",
+  "request": "Model only the horse from the project mounted-knight turnaround using the Polyworld art skills.",
+  "inputs": [
+    {
+      "path": "characters/mounts/source/horse/concept.png",
+      "sha256": "fb95abdc21894e4a49aca0ae34413aa711df5789fefaf5aaaedbf938ea8b0548",
+      "bytes": 1773982
+    },
+    {
+      "path": "characters/mounts/source/horse/concept-prompt.txt",
+      "sha256": "ba429051e14a1eac27e879abd79845160350e5696f2868adc30ad7d6e23bfdc9",
+      "bytes": 3362
+    },
+    {
+      "path": "characters/mounts/textures/horse-atlas.png",
+      "sha256": "a35c3e3eab25edf6c62372723ddc3f4c50e4060ee59dd80f33eb36cf1d2a3d17",
+      "bytes": 1917124
+    },
+    {
+      "path": "characters/mounts/source/horse/horse-atlas-prompt.txt",
+      "sha256": "32cde1077e0e632193aff85c9ff84b919098613f6334a28744be1dc8a6703f5f",
+      "bytes": 1642
+    }
+  ],
+  "input_origin": {
+    "concept": "Original project turnaround generated with built-in imagegen from the saved prompt on 2026-12-01, selected by the user for the horse modeling task. The illustrated rider is not included in the model.",
+    "atlas": "Original 4 by 4 diffuse material atlas generated with built-in imagegen from the saved prompt on 2026-12-01. It contains chestnut coat, mane, hoof, blaze, leather, blue cloth, gold, iron and eye color tiles.",
+    "external_models_rigs_animations_textures": []
+  },
+  "process": [
+    "Authored original geometry with Blender Python using the Polyworld Blender and character-modeling workflows.",
+    "Built a connected mirrored torso, neck and articulated legs with separate fitted head features, mane, tail and hooves.",
+    "Mapped diffuse UV islands into the generated atlas and retained live left-right symmetry in the editable Blender source.",
+    "Kept the saddle, blue saddlecloth, bridle, reins and stirrups in a separate removable collection.",
+    "Exported bare and saddled variants as self-contained GLBs with the diffuse atlas embedded; no rider or reference planes are exported."
+  ],
+  "authoring": {
+    "path": "skills/scripts/modeling_animals/build_horse.py",
+    "sha256": "81be2c93567823361074d39fe81a4fffc6b383c61b06a3d3a4e4bad9c2b4fcf4",
+    "bytes": 22909,
+    "license": "MIT"
+  },
+  "outputs": [
+    {
+      "path": "characters/mounts/horse.glb",
+      "sha256": "7f498c409a487093312d0d2b5d1e2f10d0b3f67d23c7de52c37848e2fce80d09",
+      "bytes": 2298452
+    },
+    {
+      "path": "characters/mounts/horse-bare.glb",
+      "sha256": "5d2c48d3f8cb263f5f765b90481663b59e99b25941824529588ba8517b319553",
+      "bytes": 2168048
+    },
+    {
+      "path": "characters/mounts/source/horse/horse.blend",
+      "sha256": "2149e2bebdeedbf89bdfcd791d726ded6b85a1432cda427aeda56694b6ee1b70",
+      "bytes": 3519601
+    },
+    {
+      "path": "characters/mounts/source/horse/build-report.json",
+      "sha256": "da2dd29eba45704b0feed33fe2ec2cc47c5eca9908f3cb328dda94a7d9a2c851",
+      "bytes": 7783
+    }
+  ],
+  "model_state": {
+    "static": true,
+    "rigged": false,
+    "animations": [],
+    "game_integration": false,
+    "blender_up": "+Z",
+    "blender_forward": "-Y",
+    "gltf_up": "+Y",
+    "gltf_forward": "+Z",
+    "bare_triangles": 3563,
+    "saddled_triangles": 5243,
+    "shading": "Smooth anatomical surfaces; defined hooves, mane, tail and tack edges."
+  },
+  "revisions": [
+    {
+      "date": "2026-12-01",
+      "request": "Smooth-shade the horse like Polyworld character bodies.",
+      "change": "Applied smooth polygon normals to the connected body, neck, legs, head, muzzle, ears, blaze and organic facial details. Kept geometry, UVs and triangle counts unchanged, with defined hoof, mane, tail and tack edges."
+    }
+  ]
+}

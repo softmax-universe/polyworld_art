@@ -1,0 +1,546 @@
+{
+  "output": "/Users/me/p/polyworld/tmp/lvd-horseman-animation-20261201/current-knight-blue.glb",
+  "preset": "LvD Armored knight A",
+  "faction": "PeterRiver",
+  "skinRgb": [
+    0.20392157137393951,
+    0.5960784554481506,
+    0.8588235378265381
+  ],
+  "gameBodyHeight": 1.5,
+  "coordinateSystem": "glTF Y-up; front +Z; raw authored rest scale",
+  "animations": [],
+  "triangles": 19571,
+  "boundsMin": [
+    -1.9260632991790771,
+    0.00600008200854063,
+    -0.6243401765823364
+  ],
+  "boundsMax": [
+    1.3769896030426025,
+    3.519970178604126,
+    0.97421795129776
+  ],
+  "rigNodes": [
+    "Root",
+    "CharacterRig",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+  ],
+  "meshNodes": [
+    "Head",
+    "GotaSkinUpper",
+    "GotaHand.Left",
+    "GotaHand.Right",
+    "Eyes_Atlas01",
+    "Mouth_Atlas01",
+    "Nose_Tiny",
+    "Ears_Round_Left",
+    "Ears_Round_Right",
+    "Brow_Atlas02",
+    "Gota_vanguard_knight_BluePlume31",
+    "Gota_vanguard_knight_HelmetCrest27",
+    "Gota_vanguard_knight_HelmetGoldBrow",
+    "Gota_vanguard_knight_HelmetShell",
+    "Gota_vanguard_knight_TempleGold28",
+    "Gota_vanguard_knight_TempleGold29",
+    "Gota_vanguard_knight_UpperGoldDiamond30",
+    "Gota_vanguard_knight_Bracer",
+    "Gota_vanguard_knight_Bracer.001",
+    "Gota_vanguard_knight_BracerGold14",
+    "Gota_vanguard_knight_BracerGold15",
+    "Gota_vanguard_knight_BracerGold21",
+    "Gota_vanguard_knight_BracerGold22",
+    "Gota_vanguard_knight_Breastplate9",
+    "Gota_vanguard_knight_Cape26",
+    "Gota_vanguard_knight_CuirassShell",
+    "Gota_vanguard_knight_FittedUnderShirt",
+    "Gota_vanguard_knight_PauldronBackPlate13",
+    "Gota_vanguard_knight_PauldronBackPlate20",
+    "Gota_vanguard_knight_PauldronBackTrim12",
+    "Gota_vanguard_knight_PauldronBackTrim19",
+    "Gota_vanguard_knight_PauldronPlate11",
+    "Gota_vanguard_knight_PauldronPlate18",
+    "Gota_vanguard_knight_PauldronTrim10",
+    "Gota_vanguard_knight_PauldronTrim17",
+    "Gota_vanguard_knight_ShoulderRoof14",
+    "Gota_vanguard_knight_ShoulderRoof21",
+    "Gota_vanguard_knight_TabardPlate25",
+    "Gota_vanguard_knight_TabardTrim24",
+    "Gota_vanguard_knight_FauldPlate4",
+    "Gota_vanguard_knight_FauldPlate8",
+    "Gota_vanguard_knight_FauldTrim3",
+    "Gota_vanguard_knight_FauldTrim7",
+    "Gota_vanguard_knight_KneePlate2",
+    "Gota_vanguard_knight_KneePlate6",
+    "Gota_vanguard_knight_KneeTrim1",
+    "Gota_vanguard_knight_KneeTrim5",
+    "Gota_vanguard_knight_Legs",
+    "Gota_vanguard_knight_Legs_BootCut3",
+    "Gota_vanguard_knight_Boots",
+    "GotaWeapon_vanguard_knight_left_hand",
+    "GotaWeapon_vanguard_knight_right_hand",
+    "Gota_vanguard_knight_Belt",
+    "Gota_vanguard_knight_Buckle"
+  ],
+  "unlitParts": [
+    "Eyes_Atlas01",
+    "Mouth_Atlas01",
+    "Brow_Atlas02"
+  ],
+  "omittedHiddenMeshes": [
+    "GotaSkinLower",
+    "GotaFoot.Left",
+    "GotaFoot.Right",
+    "Gota_vanguard_knight_Legs_BootCut0",
+    "Gota_vanguard_knight_Legs_BootCut1",
+    "Gota_vanguard_knight_Legs_BootCut2"
+  ],
+  "selectedParts": [
+    {
+      "category": "Body",
+      "id": "body/gota_base",
+      "name": "Gota base",
+      "files": [
+        "body/gota_skin.glb",
+        "body/gota_hand_left.glb",
+        "body/gota_hand_right.glb",
+        "body/gota_foot_left.glb",
+        "body/gota_foot_right.glb"
+      ],
+      "nodes": [
+        "GotaSkinUpper",
+        "GotaSkinLower",
+        "GotaHand.Left",
+        "GotaHand.Right",
+        "GotaFoot.Left",
+        "GotaFoot.Right"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Face",
+      "id": "heads/base",
+      "name": "Base",
+      "files": [
+        "heads/base.glb"
+      ],
+      "nodes": [
+        "Head"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Eyes",
+      "id": "eyes/01_bright",
+      "name": "01 Bright",
+      "files": [
+        "eyes/01_bright.glb"
+      ],
+      "nodes": [
+        "Eyes_Atlas01"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Mouth",
+      "id": "mouths/01_relaxed_smile",
+      "name": "01 Relaxed smile",
+      "files": [
+        "mouths/01_relaxed_smile.glb"
+      ],
+      "nodes": [
+        "Mouth_Atlas01"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Nose",
+      "id": "noses/tiny",
+      "name": "Tiny",
+      "files": [
+        "noses/tiny.glb"
+      ],
+      "nodes": [
+        "Nose_Tiny"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Ears",
+      "id": "ears/round",
+      "name": "Round",
+      "files": [
+        "ears/ears_round_left.glb",
+        "ears/ears_round_right.glb"
+      ],
+      "nodes": [
+        "Ears_Round_Left",
+        "Ears_Round_Right"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Brow",
+      "id": "eyebrows/02_confident",
+      "name": "02 Confident",
+      "files": [
+        "eyebrows/02_confident.glb"
+      ],
+      "nodes": [
+        "Brow_Atlas02"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Headgear",
+      "id": "hats/gota_vanguard_knight_headgear",
+      "name": "Vanguard Knight helmet",
+      "files": [
+        "hats/gota_vanguard_knight_headgear.glb"
+      ],
+      "nodes": [
+        "Gota_vanguard_knight_HelmetShell",
+        "Gota_vanguard_knight_HelmetGoldBrow",
+        "Gota_vanguard_knight_HelmetCrest27",
+        "Gota_vanguard_knight_TempleGold28",
+        "Gota_vanguard_knight_TempleGold29",
+        "Gota_vanguard_knight_UpperGoldDiamond30",
+        "Gota_vanguard_knight_BluePlume31"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Chest",
+      "id": "clothing/torsos/gota_vanguard_knight_chest",
+      "name": "Vanguard Knight body",
+      "files": [
+        "clothing/torsos/gota_vanguard_knight_chest.glb"
+      ],
+      "nodes": [
+        "Gota_vanguard_knight_FittedUnderShirt",
+        "Gota_vanguard_knight_CuirassShell",
+        "Gota_vanguard_knight_Breastplate9",
+        "Gota_vanguard_knight_PauldronTrim10",
+        "Gota_vanguard_knight_PauldronPlate11",
+        "Gota_vanguard_knight_PauldronBackTrim12",
+        "Gota_vanguard_knight_PauldronBackPlate13",
+        "Gota_vanguard_knight_ShoulderRoof14",
+        "Gota_vanguard_knight_Bracer",
+        "Gota_vanguard_knight_BracerGold14",
+        "Gota_vanguard_knight_BracerGold15",
+        "Gota_vanguard_knight_PauldronTrim17",
+        "Gota_vanguard_knight_PauldronPlate18",
+        "Gota_vanguard_knight_PauldronBackTrim19",
+        "Gota_vanguard_knight_PauldronBackPlate20",
+        "Gota_vanguard_knight_ShoulderRoof21",
+        "Gota_vanguard_knight_Bracer.001",
+        "Gota_vanguard_knight_BracerGold21",
+        "Gota_vanguard_knight_BracerGold22",
+        "Gota_vanguard_knight_TabardTrim24",
+        "Gota_vanguard_knight_TabardPlate25",
+        "Gota_vanguard_knight_Cape26"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Leg",
+      "id": "clothing/pants/gota_vanguard_knight_leg",
+      "name": "Vanguard Knight legs",
+      "files": [
+        "clothing/pants/gota_vanguard_knight_leg.glb"
+      ],
+      "nodes": [
+        "Gota_vanguard_knight_Legs",
+        "Gota_vanguard_knight_Legs_BootCut0",
+        "Gota_vanguard_knight_Legs_BootCut1",
+        "Gota_vanguard_knight_Legs_BootCut2",
+        "Gota_vanguard_knight_Legs_BootCut3",
+        "Gota_vanguard_knight_KneeTrim1",
+        "Gota_vanguard_knight_KneePlate2",
+        "Gota_vanguard_knight_FauldTrim3",
+        "Gota_vanguard_knight_FauldPlate4",
+        "Gota_vanguard_knight_KneeTrim5",
+        "Gota_vanguard_knight_KneePlate6",
+        "Gota_vanguard_knight_FauldTrim7",
+        "Gota_vanguard_knight_FauldPlate8"
+      ],
+      "hides": [
+        "GotaSkinLower"
+      ],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Foot",
+      "id": "clothing/boots/gota_vanguard_knight_foot",
+      "name": "Vanguard Knight boots",
+      "files": [
+        "clothing/boots/gota_vanguard_knight_foot.glb"
+      ],
+      "nodes": [
+        "Gota_vanguard_knight_Boots"
+      ],
+      "hides": [
+        "Foot.Left",
+        "Foot.Right",
+        "GotaFoot.Left",
+        "GotaFoot.Right",
+        "Gota_vanguard_knight_Legs_BootCut0",
+        "Gota_vanguard_knight_Legs_BootCut1",
+        "Gota_vanguard_knight_Legs_BootCut2"
+      ],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Left hand",
+      "id": "props/left/gota_vanguard_knight_left_hand",
+      "name": "Vanguard shield",
+      "files": [
+        "props/left/gota_vanguard_knight_left_hand.glb"
+      ],
+      "nodes": [
+        "GotaWeapon_vanguard_knight_left_hand"
+      ],
+      "hides": [],
+      "attachmentBone": "LeftForeArm",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Right hand",
+      "id": "props/right/gota_vanguard_knight_right_hand",
+      "name": "Vanguard sword",
+      "files": [
+        "props/right/gota_vanguard_knight_right_hand.glb"
+      ],
+      "nodes": [
+        "GotaWeapon_vanguard_knight_right_hand"
+      ],
+      "hides": [],
+      "attachmentBone": "RightHand",
+      "attachmentPivot": [
+        -1.1299999952316284,
+        1.7300000190734863,
+        0.02500000037252903
+      ],
+      "attachmentRotation": [
+        55.400001525878906,
+        -22.700000762939453,
+        72.5999984741211
+      ]
+    },
+    {
+      "category": "Belt",
+      "id": "clothing/belts/gota_vanguard_knight_belt",
+      "name": "Vanguard Knight belt",
+      "files": [
+        "clothing/belts/gota_vanguard_knight_belt.glb"
+      ],
+      "nodes": [
+        "Gota_vanguard_knight_Belt",
+        "Gota_vanguard_knight_Buckle"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "dependencies": [
+    "/Users/me/p/polyworld_art/characters/chargen/rig/humanoid.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/manifest.json",
+    "/Users/me/p/polyworld_art/characters/chargen/lvd.json",
+    "/Users/me/p/polyworld_art/characters/chargen/body/gota_skin.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/body/gota_hand_left.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/body/gota_hand_right.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/body/gota_foot_left.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/body/gota_foot_right.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/body/gota_base.json",
+    "/Users/me/p/polyworld_art/characters/chargen/heads/base.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/heads/base.json",
+    "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.json",
+    "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.png",
+    "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.mask.png",
+    "/Users/me/p/polyworld_art/characters/chargen/mouths/01_relaxed_smile.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/mouths/01_relaxed_smile.json",
+    "/Users/me/p/polyworld_art/characters/chargen/mouths/01_relaxed_smile.png",
+    "/Users/me/p/polyworld_art/characters/chargen/noses/tiny.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/noses/tiny.json",
+    "/Users/me/p/polyworld_art/characters/chargen/ears/ears_round_left.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/ears/ears_round_right.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/ears/round.json",
+    "/Users/me/p/polyworld_art/characters/chargen/eyebrows/02_confident.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/eyebrows/02_confident.json",
+    "/Users/me/p/polyworld_art/characters/chargen/eyebrows/02_confident.png",
+    "/Users/me/p/polyworld_art/characters/chargen/hats/gota_vanguard_knight_headgear.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/hats/gota_vanguard_knight_headgear.json",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/torsos/gota_vanguard_knight_chest.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/torsos/gota_vanguard_knight_chest.json",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/pants/gota_vanguard_knight_leg.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/pants/gota_vanguard_knight_leg.json",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/boots/gota_vanguard_knight_foot.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/boots/gota_vanguard_knight_foot.json",
+    "/Users/me/p/polyworld_art/characters/chargen/props/left/gota_vanguard_knight_left_hand.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/props/left/gota_vanguard_knight_left_hand.json",
+    "/Users/me/p/polyworld_art/characters/chargen/props/right/gota_vanguard_knight_right_hand.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/props/right/gota_vanguard_knight_right_hand.json",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/belts/gota_vanguard_knight_belt.glb",
+    "/Users/me/p/polyworld_art/characters/chargen/clothing/belts/gota_vanguard_knight_belt.json"
+  ]
+}

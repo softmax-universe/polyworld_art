@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "title": "Light vs Dark original catapult rolling and firing motion",
+  "creator": "Softmax / Polyworld contributors, with Codex procedural Blender animation",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "vehicles/source/catapult/animation-license.md",
+  "inputs": [
+    {
+      "path": "vehicles/source/catapult/catapult.blend",
+      "sha256": "c7abc72807ecd24bb15d0d4f5a662a8f27859f0d214683eac6f651fe356a6e4f",
+      "bytes": 2421248,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdCatapult",
+      "modified": false
+    },
+    {
+      "path": "vehicles/catapult.glb",
+      "sha256": "757288230353c1d09355702f3d9e0272013ed6cb0378b92a6df6bbc778ae39d5",
+      "bytes": 800576,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdCatapult",
+      "modified": false
+    },
+    {
+      "path": "skills/scripts/modeling_buildings/props/build_catapult.py",
+      "sha256": "603b62c4a5bc25091304110c84e0a9bf271852d552b3c5c88248212ad25efe83",
+      "bytes": 20465,
+      "license": "MIT",
+      "inventory_source": "authoringTools",
+      "modified": false
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87",
+      "bytes": 496831,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "modified": false
+    },
+    {
+      "path": "vehicles/source/catapult/provenance.json",
+      "sha256": "84ee4d6b2efb84f1918f48226a6acd1f49b46afa75690942467744573cb4a267",
+      "bytes": 3516,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdCatapult",
+      "modified": false
+    }
+  ],
+  "input_notices": [
+    "LICENSE",
+    "LICENSE-CODE",
+    "vehicles/source/catapult/license.md",
+    "terrain/lvd_buildings/license.md"
+  ],
+  "input_origin": "The original static catapult, materials and shared building atlas are project CC0 artwork. Their existing source records, static model_state and binary files are preserved unchanged.",
+  "external_models_rigs_animations_textures": [],
+  "process": [
+    "Loaded the original catapult authoring source into a separate animation scene.",
+    "Authored original mechanical rolling and firing motion with Blender Python, including the throwing arm and projectile trajectory.",
+    "Exported an in-place Move_Loop and a one-shot Fire clip without importing external motion.",
+    "Exported a self-contained animated GLB with the existing painted building atlas embedded.",
+    "Saved the editable animated Blender source and animation report independently of the preserved static model."
+  ],
+  "authoring": {
+    "path": "skills/scripts/modeling_buildings/props/animate_catapult.py",
+    "sha256": "1f4dc00d855aecdd720fe029a747e168ad8f6a14e84526f3444f2fd2027520e4",
+    "bytes": 17815,
+    "license": "MIT"
+  },
+  "outputs": [
+    {
+      "path": "vehicles/catapult-animated.glb",
+      "sha256": "37ec3a62ab071946047f066eedd217e12bf2273db66259c6617d4f9202bd56da",
+      "bytes": 1186904
+    },
+    {
+      "path": "vehicles/source/catapult/catapult-animated.blend",
+      "sha256": "c92b748be5317ebb5c5947297ab91e8c4e5ff379498ef841574a44ae99ae6b4c",
+      "bytes": 2497972
+    },
+    {
+      "path": "vehicles/source/catapult/animation-report.json",
+      "sha256": "8e18c761dd3ccca3f13203e31ff7401ee2aba69fef2d6ec922829e646f4bbc02",
+      "bytes": 145780
+    }
+  ],
+  "exported_animation_metadata": {
+    "path": "vehicles/catapult-animated.glb",
+    "clips": [
+      {
+        "name": "Fire",
+        "start_seconds": 0,
+        "end_seconds": 2.6,
+        "duration_seconds": 2.6,
+        "channels": 36,
+        "animated_nodes": [
+          {
+            "name": "Arm",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Frame",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Projectile",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Root",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Rope0",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Rope1",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Rope2",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Left_front_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Left_rear_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Right_front_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Right_rear_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Winch",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Move_Loop",
+        "start_seconds": 0,
+        "end_seconds": 2,
+        "duration_seconds": 2,
+        "channels": 36,
+        "animated_nodes": [
+          {
+            "name": "Arm",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Frame",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Projectile",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Root",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Rope0",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Rope1",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Rope2",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Left_front_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Left_rear_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Right_front_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Wheel_Right_rear_wheel",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          },
+          {
+            "name": "Winch",
+            "paths": [
+              "rotation",
+              "scale",
+              "translation"
+            ]
+          }
+        ]
+      }
+    ],
+    "skin_joint_counts": [
+      12
+    ]
+  },
+  "authored_clip_metadata": [
+    {
+      "name": "Move_Loop",
+      "duration": 2.0,
+      "fps": 30,
+      "samples": 61,
+      "loop": true,
+      "hold_last_frame": false,
+      "root_motion": false
+    },
+    {
+      "name": "Fire",
+      "duration": 2.6,
+      "fps": 30,
+      "samples": 79,
+      "loop": false,
+      "hold_last_frame": true,
+      "root_motion": false
+    }
+  ],
+  "mechanical_motion": {
+    "move": {
+      "speed": 1.382300767579509,
+      "wheel_radius": 0.44,
+      "duration": 2.0,
+      "world_rotation_axis": "+X",
+      "wheel_angle_per_cycle": 6.283185307179586,
+      "wheel_bones": [
+        "Wheel_Left_front_wheel",
+        "Wheel_Left_rear_wheel",
+        "Wheel_Right_front_wheel",
+        "Wheel_Right_rear_wheel"
+      ]
+    },
+    "fire": {
+      "one_shot": true,
+      "release_time": 0.8,
+      "release_angle": 0.13962634015954636,
+      "release_angular_speed": 5.864306286700945,
+      "release_position_blender": [
+        0.0,
+        0.6995388269424438,
+        3.021425485610962
+      ],
+      "release_velocity_blender": [
+        0.0,
+        -7.983816146850586,
+        4.102309703826904
+      ],
+      "gravity": 9.81,
+      "impact_time": 2.0714996381176505,
+      "impact_position_blender": [
+        0.0,
+        -9.45188045501709,
+        0.3075418472290039
+      ],
+      "arm_stop_time": 1.6,
+      "arm_stop_angle": 2.3736477827122884,
+      "release_brake_end": 0.9,
+      "release_brake_acceleration": -45.0,
+      "arm_pivot_blender": [
+        0.0,
+        0.0,
+        1.659999966621399
+      ],
+      "projectile_bone": "Projectile",
+      "projectile_mesh": "Removable stone projectile",
+      "end_state": "Unloaded; projectile resting at impact."
+    }
+  },
+  "model_state": {
+    "animated": true,
+    "bone_count": 12,
+    "static_inputs_preserved": true,
+    "game_integration": false,
+    "blender_up": "+Z",
+    "blender_forward": "-Y",
+    "gltf_up": "+Y",
+    "gltf_forward": "+Z"
+  }
+}

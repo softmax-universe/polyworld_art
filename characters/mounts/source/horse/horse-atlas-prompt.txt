@@ -1,0 +1,9 @@
+Create a production diffuse-color texture atlas for a stylized low-poly chestnut horse game model and its tack. This is a TEXTURE IMAGE, not an image of a horse or an object. Orthographic flat unlit material swatches only. A perfect 4 by 4 grid of 16 square material tiles filling the entire square canvas edge to edge with exact quarter divisions. No gutters, no borders, no labels, no outlines, no objects. Each tile is seamless and softly hand-painted, with subtle low-frequency tonal detail. The horse hair is extremely short, smooth, and subtle, not woodgrain, no long strands, no hatching. All tiles use mostly even color, no dramatic light/shadow or shine.
+
+Exact row order from TOP to BOTTOM, columns LEFT to RIGHT:
+Row 1: [warm medium chestnut brown short horse coat] [slightly lighter warm chestnut short horse coat] [slightly darker warm chestnut short horse coat] [warm muted tan muzzle coat].
+Row 2: [very dark chocolate mane/tail subtle coarse hair] [charcoal brown hoof horn] [warm ivory horse blaze short fur] [deep reddish brown leather, subtle worn grain].
+Row 3: [rich royal blue plain woven saddlecloth] [slightly darker royal blue woven saddlecloth] [matte warm gold trim] [dark desaturated gray iron].
+Row 4: [medium chestnut short horse coat, same as top left] [warm chestnut short horse coat, same as top left] [near black simple eye/nostril material] [pale ivory simple eye highlights].
+
+Every square is one material, flat straight-on texture only. Keep detail understated for tiny game models, no dramatic flecks, no knots, no wood texture, no animal faces, no 3D rendering, no perspective. Precise usable UV atlas.

@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "title": "Light vs Dark catapult gameplay model",
+  "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling and animation",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "vehicles/source/catapult-game/license.md",
+  "inputs": [
+    {
+      "path": "vehicles/source/catapult/catapult-animated.blend",
+      "sha256": "c92b748be5317ebb5c5947297ab91e8c4e5ff379498ef841574a44ae99ae6b4c",
+      "bytes": 2497972,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdCatapultAnimation",
+      "notice": "vehicles/source/catapult/animation-license.md",
+      "modified": false
+    },
+    {
+      "path": "vehicles/source/catapult/animation-report.json",
+      "sha256": "8e18c761dd3ccca3f13203e31ff7401ee2aba69fef2d6ec922829e646f4bbc02",
+      "bytes": 145780,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdCatapultAnimation",
+      "notice": "vehicles/source/catapult/animation-license.md",
+      "modified": false
+    },
+    {
+      "path": "vehicles/catapult-animated.glb",
+      "sha256": "37ec3a62ab071946047f066eedd217e12bf2273db66259c6617d4f9202bd56da",
+      "bytes": 1186904,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdCatapultAnimation",
+      "notice": "vehicles/source/catapult/animation-license.md",
+      "modified": false
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87",
+      "bytes": 496831,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    }
+  ],
+  "external_art_or_motion_inputs": [],
+  "process": "Derived a separate gameplay variant from the approved animated catapult. Preserved geometry, weights and mechanical movement, added idle, reload and death clips, replaced baked projectile flight with an explicit runtime handoff, and neutralized only cloth texture regions for faction tinting. All approved models and the shared atlas remain unchanged. No third-party art or motion inputs.",
+  "texture_transformation": "Derived the neutral cloth PNG from the original building atlas by replacing each RGB channel with max(R,G,B), preserving alpha. Reloaded the saved grayscale PNG before packing so the embedded texture matches the derivative. Assigned it only to the banner and padded-stop cloth material; wood, stone, rope and fittings retain their original materials.",
+  "authoring": {
+    "path": "skills/scripts/modeling_buildings/props/build_catapult_game.py",
+    "sha256": "5942c093f8f79765696816908785477a125922a8dcf4c1d4096fe67bee34478f",
+    "bytes": 13765,
+    "license": "MIT"
+  },
+  "outputs": [
+    {
+      "path": "vehicles/catapult-game.glb",
+      "sha256": "82a981d11d5107f68a7c964c92b771b1db9f0591ca3df0bdff9fe1e3769321c9",
+      "bytes": 1504396
+    },
+    {
+      "path": "vehicles/source/catapult-game/catapult-game.blend",
+      "sha256": "e32acb47847ae70df55996c1b684548179606009c8d27f1be476f0ff8698a53a",
+      "bytes": 2844395
+    },
+    {
+      "path": "vehicles/source/catapult-game/animation-report.json",
+      "sha256": "3498d5850e21ca305ebbdb7895f52dd2600c44a7cc26c8076af8622715d37521",
+      "bytes": 99781
+    },
+    {
+      "path": "vehicles/source/catapult-game/catapult-faction-neutral.png",
+      "sha256": "e5879d421f1ebb7b154f7c3ea31d9476609d4e0c5c64861e515c232672e63bf2",
+      "bytes": 286378
+    }
+  ],
+  "exported_animation_metadata": {
+    "path": "vehicles/catapult-game.glb",
+    "clips": [
+      {
+        "name": "Death",
+        "start_seconds": 0,
+        "end_seconds": 1.4,
+        "duration_seconds": 1.4,
+        "channels": 36,
+        "largest_time_stream_samples": 43
+      },
+      {
+        "name": "Fire",
+        "start_seconds": 0,
+        "end_seconds": 2.6,
+        "duration_seconds": 2.6,
+        "channels": 36,
+        "largest_time_stream_samples": 79
+      },
+      {
+        "name": "Idle_Loop",
+        "start_seconds": 0,
+        "end_seconds": 1.2,
+        "duration_seconds": 1.2,
+        "channels": 36,
+        "largest_time_stream_samples": 2
+      },
+      {
+        "name": "Move_Loop",
+        "start_seconds": 0,
+        "end_seconds": 2,
+        "duration_seconds": 2,
+        "channels": 36,
+        "largest_time_stream_samples": 61
+      },
+      {
+        "name": "Reload",
+        "start_seconds": 0,
+        "end_seconds": 1.4,
+        "duration_seconds": 1.4,
+        "channels": 36,
+        "largest_time_stream_samples": 43
+      }
+    ],
+    "skin_joint_counts": [
+      12
+    ]
+  },
+  "authored_clip_metadata": [
+    {
+      "name": "Move_Loop",
+      "duration": 2,
+      "samples": 61,
+      "fps": 30,
+      "loop": true,
+      "source_preserved": true
+    },
+    {
+      "name": "Fire",
+      "duration": 2.6,
+      "samples": 79,
+      "fps": 30,
+      "loop": false,
+      "mechanism_channels_preserved": true
+    },
+    {
+      "name": "Idle_Loop",
+      "duration": 1.2,
+      "fps": 30,
+      "samples": 37,
+      "loop": true,
+      "hold_last_frame": false
+    },
+    {
+      "name": "Reload",
+      "duration": 1.4,
+      "fps": 30,
+      "samples": 43,
+      "loop": false,
+      "hold_last_frame": true
+    },
+    {
+      "name": "Death",
+      "duration": 1.4,
+      "fps": 30,
+      "samples": 43,
+      "loop": false,
+      "hold_last_frame": true
+    }
+  ],
+  "runtime_contract": {
+    "move": {
+      "speed": 1.382300767579509,
+      "wheel_radius": 0.44,
+      "duration": 2.0,
+      "world_rotation_axis": "+X",
+      "wheel_angle_per_cycle": 6.283185307179586,
+      "wheel_bones": [
+        "Wheel_Left_front_wheel",
+        "Wheel_Left_rear_wheel",
+        "Wheel_Right_front_wheel",
+        "Wheel_Right_rear_wheel"
+      ]
+    },
+    "fire": {
+      "release_time": 0.8,
+      "release_frame": 24,
+      "duration": 2.6,
+      "projectile_bone": "Projectile",
+      "projectile_mesh": "Removable stone projectile",
+      "release_position_blender": [
+        0.0,
+        0.6995387673377991,
+        3.021425485610962
+      ],
+      "release_position_gltf": [
+        0.0,
+        3.021425485610962,
+        -0.6995387673377991
+      ],
+      "projectile_radius_authored": 0.3543226083412756,
+      "projectile_bounds_blender": [
+        [
+          -0.3382723033428192,
+          0.5641447305679321,
+          2.561979293823242
+        ],
+        [
+          0.3382723033428192,
+          1.2002646923065186,
+          3.2596592903137207
+        ]
+      ],
+      "projectile_after_release": "Scale zero; no baked ballistic flight. Runtime spawns the sole target-directed projectile.",
+      "runtime_sequence": [
+        "Fire",
+        "Reload",
+        "Idle_Loop"
+      ],
+      "reload_duration": 1.4,
+      "stone_restored_at_reload_end": true,
+      "arm_stop_angle": 2.3736477827122884
+    },
+    "death": {
+      "duration": 1.4,
+      "hold_last_frame": true,
+      "description": "Disabled mechanism lowers against padded stop; grounded chassis stays intact; projectile absent."
+    },
+    "faction": {
+      "material": "Faction cloth | Catapult",
+      "meshes": [
+        "Blue banner cloth",
+        "Blue padded arm stop"
+      ],
+      "neutral_texture": "vehicles/source/catapult-game/catapult-faction-neutral.png",
+      "tint_contract": "Set baseColorFactor RGB to faction color; atlas pixels are grayscale max-component preserving alpha.",
+      "untinted": "All wood, gold, metal, rope and stone use original materials."
+    }
+  },
+  "model_state": {
+    "game_variant": true,
+    "bone_count": 12,
+    "authored_fps": 30,
+    "approved_inputs_preserved": true,
+    "blender_up": "+Z",
+    "blender_forward": "-Y",
+    "gltf_up": "+Y",
+    "gltf_forward": "+Z"
+  }
+}

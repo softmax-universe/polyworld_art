@@ -1,0 +1,396 @@
+{
+  "format": 1,
+  "input_hashes": {
+    "/Users/me/p/polyworld_art/characters/mounts/source/horseman/current-knight-blue.glb": "7a24ac01eea141a087fba606b4b225eff845de4af12701a1a76a3febb9e0d9ba",
+    "/Users/me/p/polyworld_art/characters/mounts/source/horse/horse-animated.blend": "7c5f1c74dcc37559922c177b3a0434951f82f8c2d76010bb1b43b5ce45794a95",
+    "/Users/me/p/polyworld_art/characters/mounts/horse-animated.glb": "cf505794d5295a5a8271c2ec480fd87e6db76c9c25cfcc5e618ef320b1cde3e6"
+  },
+  "knight_preset": "LvD Armored knight A",
+  "faction": "PeterRiver",
+  "rider_scale": 0.56,
+  "rider_hip": [
+    0.0,
+    0.06499999761581421,
+    1.909999966621399
+  ],
+  "bone_count": 45,
+  "rider_bone_prefix": "Rider_",
+  "attachment": "Rider_Hips parented to RiderSocket",
+  "horse_original_bones": [
+    "Chest",
+    "ForeHoof.L",
+    "ForeHoof.R",
+    "ForeLower.L",
+    "ForeLower.R",
+    "ForeUpper.L",
+    "ForeUpper.R",
+    "Head",
+    "HindCannon.L",
+    "HindCannon.R",
+    "HindHoof.L",
+    "HindHoof.R",
+    "HindLower.L",
+    "HindLower.R",
+    "HindUpper.L",
+    "HindUpper.R",
+    "Hips",
+    "Neck",
+    "RiderSocket",
+    "Root",
+    "TailBase",
+    "TailMid",
+    "TailTip"
+  ],
+  "clips": [
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "fps": 30,
+      "samples": 37,
+      "speed": 0.65,
+      "loop": true
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "fps": 30,
+      "samples": 25,
+      "speed": 1.25,
+      "loop": true
+    }
+  ],
+  "rider_meshes": [
+    {
+      "name": "Rider Brow_Atlas02",
+      "original_name": "Brow_Atlas02",
+      "vertices": 325,
+      "polygons": 576
+    },
+    {
+      "name": "Rider Ears_Round_Left",
+      "original_name": "Ears_Round_Left",
+      "vertices": 216,
+      "polygons": 252
+    },
+    {
+      "name": "Rider Ears_Round_Right",
+      "original_name": "Ears_Round_Right",
+      "vertices": 216,
+      "polygons": 252
+    },
+    {
+      "name": "Rider Eyes_Atlas01",
+      "original_name": "Eyes_Atlas01",
+      "vertices": 325,
+      "polygons": 576
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Belt",
+      "original_name": "Gota_vanguard_knight_Belt",
+      "vertices": 133,
+      "polygons": 192
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_BluePlume31",
+      "original_name": "Gota_vanguard_knight_BluePlume31",
+      "vertices": 89,
+      "polygons": 140
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Boots",
+      "original_name": "Gota_vanguard_knight_Boots",
+      "vertices": 3078,
+      "polygons": 4032
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Bracer",
+      "original_name": "Gota_vanguard_knight_Bracer",
+      "vertices": 121,
+      "polygons": 192
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Bracer.001",
+      "original_name": "Gota_vanguard_knight_Bracer.001",
+      "vertices": 121,
+      "polygons": 192
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_BracerGold14",
+      "original_name": "Gota_vanguard_knight_BracerGold14",
+      "vertices": 48,
+      "polygons": 48
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_BracerGold15",
+      "original_name": "Gota_vanguard_knight_BracerGold15",
+      "vertices": 72,
+      "polygons": 96
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_BracerGold21",
+      "original_name": "Gota_vanguard_knight_BracerGold21",
+      "vertices": 48,
+      "polygons": 48
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_BracerGold22",
+      "original_name": "Gota_vanguard_knight_BracerGold22",
+      "vertices": 72,
+      "polygons": 96
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Breastplate9",
+      "original_name": "Gota_vanguard_knight_Breastplate9",
+      "vertices": 64,
+      "polygons": 30
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Buckle",
+      "original_name": "Gota_vanguard_knight_Buckle",
+      "vertices": 96,
+      "polygons": 48
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Cape26",
+      "original_name": "Gota_vanguard_knight_Cape26",
+      "vertices": 72,
+      "polygons": 24
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_CuirassShell",
+      "original_name": "Gota_vanguard_knight_CuirassShell",
+      "vertices": 260,
+      "polygons": 412
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_FauldPlate4",
+      "original_name": "Gota_vanguard_knight_FauldPlate4",
+      "vertices": 32,
+      "polygons": 14
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_FauldPlate8",
+      "original_name": "Gota_vanguard_knight_FauldPlate8",
+      "vertices": 32,
+      "polygons": 14
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_FauldTrim3",
+      "original_name": "Gota_vanguard_knight_FauldTrim3",
+      "vertices": 32,
+      "polygons": 14
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_FauldTrim7",
+      "original_name": "Gota_vanguard_knight_FauldTrim7",
+      "vertices": 32,
+      "polygons": 14
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_FittedUnderShirt",
+      "original_name": "Gota_vanguard_knight_FittedUnderShirt",
+      "vertices": 2282,
+      "polygons": 3772
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_HelmetCrest27",
+      "original_name": "Gota_vanguard_knight_HelmetCrest27",
+      "vertices": 48,
+      "polygons": 22
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_HelmetGoldBrow",
+      "original_name": "Gota_vanguard_knight_HelmetGoldBrow",
+      "vertices": 33,
+      "polygons": 40
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_HelmetShell",
+      "original_name": "Gota_vanguard_knight_HelmetShell",
+      "vertices": 121,
+      "polygons": 216
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_KneePlate2",
+      "original_name": "Gota_vanguard_knight_KneePlate2",
+      "vertices": 48,
+      "polygons": 22
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_KneePlate6",
+      "original_name": "Gota_vanguard_knight_KneePlate6",
+      "vertices": 48,
+      "polygons": 22
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_KneeTrim1",
+      "original_name": "Gota_vanguard_knight_KneeTrim1",
+      "vertices": 48,
+      "polygons": 22
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_KneeTrim5",
+      "original_name": "Gota_vanguard_knight_KneeTrim5",
+      "vertices": 48,
+      "polygons": 22
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Legs",
+      "original_name": "Gota_vanguard_knight_Legs",
+      "vertices": 1354,
+      "polygons": 1856
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_Legs_BootCut3",
+      "original_name": "Gota_vanguard_knight_Legs_BootCut3",
+      "vertices": 452,
+      "polygons": 576
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronBackPlate13",
+      "original_name": "Gota_vanguard_knight_PauldronBackPlate13",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronBackPlate20",
+      "original_name": "Gota_vanguard_knight_PauldronBackPlate20",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronBackTrim12",
+      "original_name": "Gota_vanguard_knight_PauldronBackTrim12",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronBackTrim19",
+      "original_name": "Gota_vanguard_knight_PauldronBackTrim19",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronPlate11",
+      "original_name": "Gota_vanguard_knight_PauldronPlate11",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronPlate18",
+      "original_name": "Gota_vanguard_knight_PauldronPlate18",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronTrim10",
+      "original_name": "Gota_vanguard_knight_PauldronTrim10",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_PauldronTrim17",
+      "original_name": "Gota_vanguard_knight_PauldronTrim17",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_ShoulderRoof14",
+      "original_name": "Gota_vanguard_knight_ShoulderRoof14",
+      "vertices": 20,
+      "polygons": 10
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_ShoulderRoof21",
+      "original_name": "Gota_vanguard_knight_ShoulderRoof21",
+      "vertices": 20,
+      "polygons": 10
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_TabardPlate25",
+      "original_name": "Gota_vanguard_knight_TabardPlate25",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_TabardTrim24",
+      "original_name": "Gota_vanguard_knight_TabardTrim24",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_TempleGold28",
+      "original_name": "Gota_vanguard_knight_TempleGold28",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_TempleGold29",
+      "original_name": "Gota_vanguard_knight_TempleGold29",
+      "vertices": 40,
+      "polygons": 18
+    },
+    {
+      "name": "Rider Gota_vanguard_knight_UpperGoldDiamond30",
+      "original_name": "Gota_vanguard_knight_UpperGoldDiamond30",
+      "vertices": 32,
+      "polygons": 14
+    },
+    {
+      "name": "Rider GotaHand.Left",
+      "original_name": "GotaHand.Left",
+      "vertices": 411,
+      "polygons": 540
+    },
+    {
+      "name": "Rider GotaHand.Right",
+      "original_name": "GotaHand.Right",
+      "vertices": 404,
+      "polygons": 540
+    },
+    {
+      "name": "Rider GotaSkinUpper",
+      "original_name": "GotaSkinUpper",
+      "vertices": 951,
+      "polygons": 1824
+    },
+    {
+      "name": "Rider GotaWeapon_vanguard_knight_left_hand",
+      "original_name": "GotaWeapon_vanguard_knight_left_hand",
+      "vertices": 1713,
+      "polygons": 1526
+    },
+    {
+      "name": "Rider GotaWeapon_vanguard_knight_right_hand",
+      "original_name": "GotaWeapon_vanguard_knight_right_hand",
+      "vertices": 776,
+      "polygons": 666
+    },
+    {
+      "name": "Rider Head",
+      "original_name": "Head",
+      "vertices": 206,
+      "polygons": 284
+    },
+    {
+      "name": "Rider Mouth_Atlas01",
+      "original_name": "Mouth_Atlas01",
+      "vertices": 45,
+      "polygons": 49
+    },
+    {
+      "name": "Rider Nose_Tiny",
+      "original_name": "Nose_Tiny",
+      "vertices": 65,
+      "polygons": 60
+    }
+  ],
+  "mounted_only_tack_adjustments": [
+    "Stirrup leathers",
+    "Gold stirrup loops",
+    "Stirrup treads",
+    "Relaxed reins"
+  ],
+  "cape_adjustment": "Lower cape swept rearward and raised to clear saddle cantle",
+  "source_preserved": true
+}

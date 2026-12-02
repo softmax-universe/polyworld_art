@@ -1,0 +1,332 @@
+{
+  "format": 1,
+  "units": "meters",
+  "blender_forward": "-Y",
+  "static": true,
+  "shading": "Smooth anatomy; defined hooves, mane, tail and tack edges.",
+  "atlas": "../../textures/horse-atlas.png",
+  "objects": [
+    {
+      "name": "Horse continuous body, neck and legs",
+      "collection": "Horse anatomy",
+      "vertices": 386,
+      "triangles": 768,
+      "smooth_polygons": 406,
+      "live_mirror": true
+    },
+    {
+      "name": "Fore hoof",
+      "collection": "Horse anatomy",
+      "vertices": 52,
+      "triangles": 96,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Hind hoof",
+      "collection": "Horse anatomy",
+      "vertices": 52,
+      "triangles": 96,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Horse long face and cheek",
+      "collection": "Horse anatomy",
+      "vertices": 82,
+      "triangles": 160,
+      "smooth_polygons": 96,
+      "live_mirror": true
+    },
+    {
+      "name": "Horse muzzle",
+      "collection": "Horse anatomy",
+      "vertices": 50,
+      "triangles": 96,
+      "smooth_polygons": 64,
+      "live_mirror": true
+    },
+    {
+      "name": "Forehead ivory blaze",
+      "collection": "Horse anatomy",
+      "vertices": 15,
+      "triangles": 16,
+      "smooth_polygons": 8,
+      "live_mirror": true
+    },
+    {
+      "name": "Pointed ears",
+      "collection": "Horse anatomy",
+      "vertices": 16,
+      "triangles": 24,
+      "smooth_polygons": 12,
+      "live_mirror": true
+    },
+    {
+      "name": "Recessed ear interiors",
+      "collection": "Horse anatomy",
+      "vertices": 8,
+      "triangles": 4,
+      "smooth_polygons": 2,
+      "live_mirror": true
+    },
+    {
+      "name": "Eye socket",
+      "collection": "Horse anatomy",
+      "vertices": 168,
+      "triangles": 328,
+      "smooth_polygons": 148,
+      "live_mirror": true
+    },
+    {
+      "name": "Eye whites",
+      "collection": "Horse anatomy",
+      "vertices": 168,
+      "triangles": 328,
+      "smooth_polygons": 148,
+      "live_mirror": true
+    },
+    {
+      "name": "Dark brown eyes",
+      "collection": "Horse anatomy",
+      "vertices": 168,
+      "triangles": 328,
+      "smooth_polygons": 148,
+      "live_mirror": true
+    },
+    {
+      "name": "Eye pupils",
+      "collection": "Horse anatomy",
+      "vertices": 168,
+      "triangles": 328,
+      "smooth_polygons": 148,
+      "live_mirror": true
+    },
+    {
+      "name": "Eye glints",
+      "collection": "Horse anatomy",
+      "vertices": 80,
+      "triangles": 152,
+      "smooth_polygons": 68,
+      "live_mirror": true
+    },
+    {
+      "name": "Nostrils",
+      "collection": "Horse anatomy",
+      "vertices": 168,
+      "triangles": 328,
+      "smooth_polygons": 148,
+      "live_mirror": true
+    },
+    {
+      "name": "Mouth crease",
+      "collection": "Horse anatomy",
+      "vertices": 30,
+      "triangles": 52,
+      "smooth_polygons": 24,
+      "live_mirror": true
+    },
+    {
+      "name": "Mane crest",
+      "collection": "Horse anatomy",
+      "vertices": 98,
+      "triangles": 192,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Mane lock 00",
+      "collection": "Horse anatomy",
+      "vertices": 12,
+      "triangles": 16,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Mane lock 01",
+      "collection": "Horse anatomy",
+      "vertices": 12,
+      "triangles": 16,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Mane lock 02",
+      "collection": "Horse anatomy",
+      "vertices": 12,
+      "triangles": 16,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Mane lock 03",
+      "collection": "Horse anatomy",
+      "vertices": 12,
+      "triangles": 16,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Forelock",
+      "collection": "Horse anatomy",
+      "vertices": 7,
+      "triangles": 11,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Swept faceted tail",
+      "collection": "Horse anatomy",
+      "vertices": 98,
+      "triangles": 192,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Blue saddlecloth",
+      "collection": "Removable riding tack",
+      "vertices": 88,
+      "triangles": 172,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Front gold saddlecloth border",
+      "collection": "Removable riding tack",
+      "vertices": 44,
+      "triangles": 84,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Rear gold saddlecloth border",
+      "collection": "Removable riding tack",
+      "vertices": 44,
+      "triangles": 84,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Lower gold saddlecloth border",
+      "collection": "Removable riding tack",
+      "vertices": 16,
+      "triangles": 24,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Shaped leather saddle seat",
+      "collection": "Removable riding tack",
+      "vertices": 50,
+      "triangles": 96,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Raised saddle pommel",
+      "collection": "Removable riding tack",
+      "vertices": 40,
+      "triangles": 76,
+      "smooth_polygons": 0,
+      "live_mirror": false
+    },
+    {
+      "name": "Raised saddle cantle",
+      "collection": "Removable riding tack",
+      "vertices": 40,
+      "triangles": 76,
+      "smooth_polygons": 0,
+      "live_mirror": false
+    },
+    {
+      "name": "Stirrup leathers",
+      "collection": "Removable riding tack",
+      "vertices": 32,
+      "triangles": 56,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Gold stirrup loops",
+      "collection": "Removable riding tack",
+      "vertices": 72,
+      "triangles": 136,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Stirrup treads",
+      "collection": "Removable riding tack",
+      "vertices": 24,
+      "triangles": 40,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Leather noseband",
+      "collection": "Removable riding tack",
+      "vertices": 102,
+      "triangles": 200,
+      "smooth_polygons": 0,
+      "live_mirror": false
+    },
+    {
+      "name": "Bridle cheek straps",
+      "collection": "Removable riding tack",
+      "vertices": 32,
+      "triangles": 56,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Bridle throat straps",
+      "collection": "Removable riding tack",
+      "vertices": 32,
+      "triangles": 56,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Browband",
+      "collection": "Removable riding tack",
+      "vertices": 30,
+      "triangles": 56,
+      "smooth_polygons": 0,
+      "live_mirror": false
+    },
+    {
+      "name": "Bit rings",
+      "collection": "Removable riding tack",
+      "vertices": 130,
+      "triangles": 252,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Relaxed reins",
+      "collection": "Removable riding tack",
+      "vertices": 40,
+      "triangles": 72,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Square bridle buckle",
+      "collection": "Removable riding tack",
+      "vertices": 40,
+      "triangles": 72,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    },
+    {
+      "name": "Square bridle buckle.001",
+      "collection": "Removable riding tack",
+      "vertices": 40,
+      "triangles": 72,
+      "smooth_polygons": 0,
+      "live_mirror": true
+    }
+  ],
+  "triangles": 5243,
+  "bare_triangles": 3563
+}

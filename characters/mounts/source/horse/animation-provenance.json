@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "title": "Light vs Dark original horse rig and locomotion loops",
+  "creator": "Softmax / Polyworld contributors, with Codex procedural Blender animation",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "characters/mounts/source/horse/animation-license.md",
+  "inputs": [
+    {
+      "path": "characters/mounts/source/horse/horse.blend",
+      "sha256": "2149e2bebdeedbf89bdfcd791d726ded6b85a1432cda427aeda56694b6ee1b70",
+      "bytes": 3519601,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorse",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/horse.glb",
+      "sha256": "7f498c409a487093312d0d2b5d1e2f10d0b3f67d23c7de52c37848e2fce80d09",
+      "bytes": 2298452,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorse",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/horse-bare.glb",
+      "sha256": "5d2c48d3f8cb263f5f765b90481663b59e99b25941824529588ba8517b319553",
+      "bytes": 2168048,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorse",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/textures/horse-atlas.png",
+      "sha256": "a35c3e3eab25edf6c62372723ddc3f4c50e4060ee59dd80f33eb36cf1d2a3d17",
+      "bytes": 1917124,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorse",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/source/horse/provenance.json",
+      "sha256": "92dcf15dcccf3f321e6a6b98139dc03eb434a5cdb2abd68fc5eab944967fd3a8",
+      "bytes": 3989,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorse",
+      "modified": false
+    }
+  ],
+  "input_notices": [
+    "LICENSE",
+    "characters/mounts/source/horse/license.md"
+  ],
+  "input_origin": "The current smooth static horse, removable tack and generated diffuse atlas are original CC0 Polyworld artwork. Their existing source records and static model_state are preserved unchanged.",
+  "external_models_rigs_animations_textures": [],
+  "process": [
+    "Loaded the original smooth horse authoring source into a separate animation scene.",
+    "Authored an original quadruped skeleton and skin weights procedurally with Blender Python.",
+    "Authored the looping locomotion directly for the horse rig; no third-party motion or humanoid animation retargeting was used.",
+    "Exported self-contained animated bare and saddled variants with the existing generated diffuse atlas embedded.",
+    "Saved the editable animated Blender source and animation report independently of the preserved static source and exports."
+  ],
+  "authoring": {
+    "path": "skills/scripts/modeling_animals/animate_horse.py",
+    "sha256": "148c3b4a709d70b08d37052e871bdedbd1f0f2af7dee19930b6f519dcd726f0e",
+    "bytes": 16867,
+    "license": "MIT"
+  },
+  "outputs": [
+    {
+      "path": "characters/mounts/horse-animated.glb",
+      "sha256": "cf505794d5295a5a8271c2ec480fd87e6db76c9c25cfcc5e618ef320b1cde3e6",
+      "bytes": 2569028
+    },
+    {
+      "path": "characters/mounts/horse-bare-animated.glb",
+      "sha256": "211695565255d98e08afada2ba84f64ed41473094bcc219bcd0ecb2b7507a6a0",
+      "bytes": 2366132
+    },
+    {
+      "path": "characters/mounts/source/horse/horse-animated.blend",
+      "sha256": "7c5f1c74dcc37559922c177b3a0434951f82f8c2d76010bb1b43b5ce45794a95",
+      "bytes": 3720037
+    },
+    {
+      "path": "characters/mounts/source/horse/animation-report.json",
+      "sha256": "45242af3665554e04253f1326403d9df92631aa76fa943f89a95ac1f883156cc",
+      "bytes": 94883
+    }
+  ],
+  "exported_animation_metadata": [
+    {
+      "path": "characters/mounts/horse-animated.glb",
+      "clips": [
+        {
+          "name": "Trot_Loop",
+          "start_seconds": 0,
+          "end_seconds": 0.8,
+          "duration_seconds": 0.8,
+          "channels": 69
+        },
+        {
+          "name": "Walk_Loop",
+          "start_seconds": 0,
+          "end_seconds": 1.2,
+          "duration_seconds": 1.2,
+          "channels": 69
+        }
+      ],
+      "skin_joint_counts": [
+        23
+      ]
+    },
+    {
+      "path": "characters/mounts/horse-bare-animated.glb",
+      "clips": [
+        {
+          "name": "Trot_Loop",
+          "start_seconds": 0,
+          "end_seconds": 0.8,
+          "duration_seconds": 0.8,
+          "channels": 69
+        },
+        {
+          "name": "Walk_Loop",
+          "start_seconds": 0,
+          "end_seconds": 1.2,
+          "duration_seconds": 1.2,
+          "channels": 69
+        }
+      ],
+      "skin_joint_counts": [
+        23
+      ]
+    }
+  ],
+  "authored_clip_metadata": [
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "frames": 36,
+      "samples": 37,
+      "fps": 30,
+      "speed": 0.65,
+      "stride_length": 0.78,
+      "root_motion": false
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "frames": 24,
+      "samples": 25,
+      "fps": 30,
+      "speed": 1.25,
+      "stride_length": 1.0,
+      "root_motion": false
+    }
+  ],
+  "model_state": {
+    "rigged": true,
+    "bone_count": 23,
+    "maximum_vertex_influences": 3,
+    "root_motion": false,
+    "rider_socket": "RiderSocket",
+    "static_inputs_preserved": true,
+    "game_integration": false,
+    "blender_up": "+Z",
+    "blender_forward": "-Y",
+    "gltf_up": "+Y",
+    "gltf_forward": "+Z"
+  }
+}

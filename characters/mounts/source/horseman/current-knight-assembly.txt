@@ -1,0 +1,54 @@
+Current LvD knight assembly for the mounted horseman
+
+The frozen input current-knight-blue.glb is the current game's PeterRiver
+KnightUnit assembled from characters/chargen/lvd.json through the existing
+runtime loader. It contains the actual selected meshes, facial textures,
+colors, skeleton, skin weights and equipment. The blue faction colors the
+skin, cape, plume and shield. Ivory armor and gold trim retain their original
+material values. The exact selected parts and input hashes are recorded in
+current-knight-blue.json and current-knight-dependencies.json.
+
+The exporter runs readCharacterRoster([PeterRiver]), readPresetCharacter
+with no animation clips, and the game's applySkin operation. It embeds the
+already tinted eye image and existing mouth and eyebrow images. It marks
+these three facial materials unlit, matching the game's facial rendering
+pass. It physically omits all runtime-hidden meshes, including covered lower
+skin, bare feet and covered boot-cut trouser sections.
+
+The current Vanguard sword's attachment rotation is already applied to its
+RightHand inverse bind matrix by the runtime assembly. Do not apply the
+sidecar rotation again. The shield is rigidly weighted to LeftForeArm.
+
+The result keeps one canonical 22-bone skeleton and 54 visible mesh nodes,
+63 material primitives, 15,089 exported vertices and 19,571 triangles.
+It has no animation clips. The glTF coordinates are Y-up and face +Z;
+Blender imports them Z-up facing -Y. This input keeps authored rest scale.
+The game's body-only target height is 1.5; the plume and equipment do not
+participate in that body-height normalization.
+
+Frozen GLB SHA-256:
+7a24ac01eea141a087fba606b4b225eff845de4af12701a1a76a3febb9e0d9ba
+
+Reproduction from the neighboring polyworld and polyworld_art checkouts:
+
+cd /Users/me/p/polyworld
+mkdir -p tmp/lvd-horseman-knight-verify
+cp ../polyworld_art/skills/scripts/modeling_animals/export_current_knight.nim tmp/lvd-horseman-knight-verify/export_current_knight.nim
+nim check --hints:off tmp/lvd-horseman-knight-verify/export_current_knight.nim
+nim c -r --hints:off --nimcache:tmp/lvd-horseman-knight-verify/cache --out:tmp/lvd-horseman-knight-verify/export_current_knight tmp/lvd-horseman-knight-verify/export_current_knight.nim
+shasum -a 256 tmp/lvd-horseman-knight-verify/current-knight-blue.glb
+
+The staging location is intentional: the source's ../../games import resolves
+against the game checkout and compilation reads that checkout's config.nims
+and nimby.lock. Generated output stays beside the staged source. A changed
+runtime roster or source asset may intentionally produce a different hash.
+
+Validation: current-knight-roundtrip.json records exact comparisons of the
+exported/reloaded positions, normals, UVs, indices, weights, joint names,
+joint rest transforms, inverse bind matrices, material values, alpha mode,
+unlit flag, facial image pixels and visibility against fresh runtime assembly.
+A separate Blender 5.2.2 import produced one 22-bone CharacterRig and the
+same 54 skinned mesh nodes, with intact front and three-quarter renders.
+
+All artwork inputs are existing CC0 assets. The assembly source is MIT.
+The recorded hashes identify the precise inputs used for this mounted model.

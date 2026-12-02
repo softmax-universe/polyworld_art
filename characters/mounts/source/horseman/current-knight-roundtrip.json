@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "meshes": 54,
+  "primitives": 63,
+  "vertices": 15089,
+  "facialTexturePrimitives": 3,
+  "checks": [
+    "exact positions and normals",
+    "exact UVs and indices",
+    "exact joint ids and weights",
+    "exact inverse bind matrices",
+    "exact canonical joint names and rest transforms",
+    "exact materials, unlit, alpha mode and facial PNG pixels",
+    "exact visibility; hidden meshes omitted",
+    "no animation clips"
+  ]
+}

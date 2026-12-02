@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "title": "Light vs Dark mounted lancer gameplay model",
+  "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling and animation",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "characters/mounts/source/horseman-lancer/license.md",
+  "inputs": [
+    {
+      "path": "characters/mounts/source/horseman/horseman-animated.blend",
+      "sha256": "d1439e0bce907a08221882f200e34cde45d8b8b6732105116e24a8f9ca6b6c96",
+      "bytes": 4600811,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorseman",
+      "notice": "characters/mounts/source/horseman/license.md",
+      "modified": false
+    }
+  ],
+  "external_art_or_motion_inputs": [],
+  "process": "Derived a separate game variant from the approved mounted Vanguard Knight. Replaced its sword with an original procedural spear, added idle, thrust and death clips, retained the horse locomotion, and made selected rider/horse cloth regions suitable for runtime faction tinting. All approved source assets remain unchanged. No third-party art or motion inputs.",
+  "texture_transformation": "Extracted the horse atlas from the packed approved scene. In the Blender image pixel buffer, set each RGB channel to min(1, max(R,G,B) * 1.12), preserving alpha. Saved and embedded the derived PNG on the dedicated horse saddlecloth material only; selected rider faction materials use neutral scalar values.",
+  "authoring": {
+    "path": "skills/scripts/modeling_animals/build_horseman_lancer.py",
+    "sha256": "78bb46dda02ed5f8bc74c574a8eca169011b8bf8cfdb311d4098c3cb1a7d9f5f",
+    "bytes": 12734,
+    "license": "MIT"
+  },
+  "outputs": [
+    {
+      "path": "characters/mounts/horseman-lancer.glb",
+      "sha256": "98b38c284c3e7e009d49ada7b63d71f3d8f1f9400dc07b0647612c21b0bbc2df",
+      "bytes": 4806360
+    },
+    {
+      "path": "characters/mounts/source/horseman-lancer/horseman-lancer.blend",
+      "sha256": "3979f6277688e1946c71fdd51b4ed62f35077f9207027edbe6c4d2fbd690d2d3",
+      "bytes": 5772397
+    },
+    {
+      "path": "characters/mounts/source/horseman-lancer/animation-report.json",
+      "sha256": "de440cc38af5bb9641e975cd848093aab273be3b2e884ac150f045388de599fb",
+      "bytes": 11459
+    },
+    {
+      "path": "characters/mounts/source/horseman-lancer/horse-faction-cloth.png",
+      "sha256": "310e7a35ea57458d5179f289277f6ff021c66bbd1133de420c5c9c6c4581afe4",
+      "bytes": 1119180
+    }
+  ],
+  "exported_animation_metadata": {
+    "path": "characters/mounts/horseman-lancer.glb",
+    "clips": [
+      {
+        "name": "Death",
+        "start_seconds": 0,
+        "end_seconds": 1.6,
+        "duration_seconds": 1.6,
+        "channels": 138,
+        "largest_time_stream_samples": 49
+      },
+      {
+        "name": "Idle_Loop",
+        "start_seconds": 0,
+        "end_seconds": 2,
+        "duration_seconds": 2,
+        "channels": 138,
+        "largest_time_stream_samples": 61
+      },
+      {
+        "name": "Thrust",
+        "start_seconds": 0,
+        "end_seconds": 0.7333333333333333,
+        "duration_seconds": 0.7333333333333333,
+        "channels": 138,
+        "largest_time_stream_samples": 23
+      },
+      {
+        "name": "Trot_Loop",
+        "start_seconds": 0,
+        "end_seconds": 0.8,
+        "duration_seconds": 0.8,
+        "channels": 138,
+        "largest_time_stream_samples": 25
+      },
+      {
+        "name": "Walk_Loop",
+        "start_seconds": 0,
+        "end_seconds": 1.2,
+        "duration_seconds": 1.2,
+        "channels": 138,
+        "largest_time_stream_samples": 37
+      }
+    ],
+    "skin_joint_counts": [
+      46
+    ]
+  },
+  "authored_clip_metadata": [
+    {
+      "name": "Idle_Loop",
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "loop": true,
+      "speed_authored": 0.65
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "loop": true,
+      "speed_authored": 1.25
+    },
+    {
+      "name": "Thrust",
+      "duration": 0.7333333333333333,
+      "loop": false,
+      "strike_time": 0.26666666666666666
+    },
+    {
+      "name": "Death",
+      "duration": 1.6,
+      "loop": false,
+      "hold_last": true
+    }
+  ],
+  "runtime_contract": {
+    "runtime_scale": 0.5,
+    "spear": {
+      "node": "Lancer Spear",
+      "hand_bone": "Rider_RightHand",
+      "tip_bone": "SpearTip",
+      "grip_blender": [
+        -0.49596336483955383,
+        -0.05290016159415245,
+        2.2265303134918213
+      ],
+      "length": 3.19
+    },
+    "faction_cloth": {
+      "node": "Blue saddlecloth",
+      "material": "Faction cloth | Horse",
+      "texture": "horse-faction-cloth.png",
+      "neutral": true
+    },
+    "rider_faction_regions": [
+      {
+        "node": "Rider Ears_Round_Left",
+        "primitive": 0,
+        "material": "Material.006",
+        "value": 1
+      },
+      {
+        "node": "Rider Ears_Round_Right",
+        "primitive": 0,
+        "material": "Material.007",
+        "value": 1
+      },
+      {
+        "node": "Rider Gota_vanguard_knight_BluePlume31",
+        "primitive": 0,
+        "material": "Material.009",
+        "value": 1
+      },
+      {
+        "node": "Rider Gota_vanguard_knight_Cape26",
+        "primitive": 0,
+        "material": "Material.023",
+        "value": 1
+      },
+      {
+        "node": "Rider Gota_vanguard_knight_Cape26",
+        "primitive": 1,
+        "material": "Material.024",
+        "value": 0.8
+      },
+      {
+        "node": "Rider GotaHand.Left",
+        "primitive": 0,
+        "material": "Material.001",
+        "value": 1
+      },
+      {
+        "node": "Rider GotaHand.Right",
+        "primitive": 0,
+        "material": "Material.002",
+        "value": 1
+      },
+      {
+        "node": "Rider GotaSkinUpper",
+        "primitive": 0,
+        "material": "Material",
+        "value": 1
+      },
+      {
+        "node": "Rider GotaWeapon_vanguard_knight_left_hand",
+        "primitive": 1,
+        "material": "Material.052",
+        "value": 1
+      },
+      {
+        "node": "Rider Head",
+        "primitive": 0,
+        "material": "Material.062",
+        "value": 1
+      },
+      {
+        "node": "Rider Nose_Tiny",
+        "primitive": 0,
+        "material": "Material.005",
+        "value": 1
+      }
+    ],
+    "preservation": "All horse meshes and Walk/Trot channels; current rider except replaced right-hand sword. No edits to approved sources."
+  },
+  "model_state": {
+    "game_variant": true,
+    "bone_count": 46,
+    "authored_fps": 30,
+    "approved_inputs_preserved": true,
+    "blender_up": "+Z",
+    "blender_forward": "-Y",
+    "gltf_up": "+Y",
+    "gltf_forward": "+Z"
+  }
+}

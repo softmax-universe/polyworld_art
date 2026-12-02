@@ -1,0 +1,3683 @@
+{
+  "format": 1,
+  "source": "Original procedural quadruped animation",
+  "static_inputs": {
+    "characters/mounts/source/horse/horse.blend": "2149e2bebdeedbf89bdfcd791d726ded6b85a1432cda427aeda56694b6ee1b70",
+    "characters/mounts/horse.glb": "7f498c409a487093312d0d2b5d1e2f10d0b3f67d23c7de52c37848e2fce80d09",
+    "characters/mounts/horse-bare.glb": "5d2c48d3f8cb263f5f765b90481663b59e99b25941824529588ba8517b319553"
+  },
+  "bones": [
+    {
+      "name": "Root",
+      "head": [
+        0,
+        0,
+        0
+      ],
+      "tail": [
+        0,
+        0,
+        0.2
+      ],
+      "parent": null
+    },
+    {
+      "name": "Hips",
+      "head": [
+        0,
+        0.55,
+        1.3
+      ],
+      "tail": [
+        0,
+        0.05,
+        1.3
+      ],
+      "parent": "Root"
+    },
+    {
+      "name": "Chest",
+      "head": [
+        0,
+        0.05,
+        1.3
+      ],
+      "tail": [
+        0,
+        -0.53,
+        1.4
+      ],
+      "parent": "Hips"
+    },
+    {
+      "name": "Neck",
+      "head": [
+        0,
+        -0.53,
+        1.4
+      ],
+      "tail": [
+        0,
+        -0.84,
+        1.9
+      ],
+      "parent": "Chest"
+    },
+    {
+      "name": "Head",
+      "head": [
+        0,
+        -0.84,
+        1.9
+      ],
+      "tail": [
+        0,
+        -1.38,
+        1.7
+      ],
+      "parent": "Neck"
+    },
+    {
+      "name": "ForeUpper.L",
+      "head": [
+        0.29,
+        -0.44,
+        1.25
+      ],
+      "tail": [
+        0.29,
+        -0.48,
+        0.64
+      ],
+      "parent": "Chest"
+    },
+    {
+      "name": "ForeLower.L",
+      "head": [
+        0.29,
+        -0.48,
+        0.64
+      ],
+      "tail": [
+        0.29,
+        -0.54,
+        0.17
+      ],
+      "parent": "ForeUpper.L"
+    },
+    {
+      "name": "ForeHoof.L",
+      "head": [
+        0.29,
+        -0.54,
+        0.17
+      ],
+      "tail": [
+        0.29,
+        -0.68,
+        0.12
+      ],
+      "parent": "ForeLower.L"
+    },
+    {
+      "name": "HindUpper.L",
+      "head": [
+        0.29,
+        0.6,
+        1.25
+      ],
+      "tail": [
+        0.29,
+        0.53,
+        0.88
+      ],
+      "parent": "Hips"
+    },
+    {
+      "name": "HindLower.L",
+      "head": [
+        0.29,
+        0.53,
+        0.88
+      ],
+      "tail": [
+        0.29,
+        0.66,
+        0.58
+      ],
+      "parent": "HindUpper.L"
+    },
+    {
+      "name": "HindCannon.L",
+      "head": [
+        0.29,
+        0.66,
+        0.58
+      ],
+      "tail": [
+        0.29,
+        0.57,
+        0.17
+      ],
+      "parent": "HindLower.L"
+    },
+    {
+      "name": "HindHoof.L",
+      "head": [
+        0.29,
+        0.57,
+        0.17
+      ],
+      "tail": [
+        0.29,
+        0.43,
+        0.12
+      ],
+      "parent": "HindCannon.L"
+    },
+    {
+      "name": "ForeUpper.R",
+      "head": [
+        -0.29,
+        -0.44,
+        1.25
+      ],
+      "tail": [
+        -0.29,
+        -0.48,
+        0.64
+      ],
+      "parent": "Chest"
+    },
+    {
+      "name": "ForeLower.R",
+      "head": [
+        -0.29,
+        -0.48,
+        0.64
+      ],
+      "tail": [
+        -0.29,
+        -0.54,
+        0.17
+      ],
+      "parent": "ForeUpper.R"
+    },
+    {
+      "name": "ForeHoof.R",
+      "head": [
+        -0.29,
+        -0.54,
+        0.17
+      ],
+      "tail": [
+        -0.29,
+        -0.68,
+        0.12
+      ],
+      "parent": "ForeLower.R"
+    },
+    {
+      "name": "HindUpper.R",
+      "head": [
+        -0.29,
+        0.6,
+        1.25
+      ],
+      "tail": [
+        -0.29,
+        0.53,
+        0.88
+      ],
+      "parent": "Hips"
+    },
+    {
+      "name": "HindLower.R",
+      "head": [
+        -0.29,
+        0.53,
+        0.88
+      ],
+      "tail": [
+        -0.29,
+        0.66,
+        0.58
+      ],
+      "parent": "HindUpper.R"
+    },
+    {
+      "name": "HindCannon.R",
+      "head": [
+        -0.29,
+        0.66,
+        0.58
+      ],
+      "tail": [
+        -0.29,
+        0.57,
+        0.17
+      ],
+      "parent": "HindLower.R"
+    },
+    {
+      "name": "HindHoof.R",
+      "head": [
+        -0.29,
+        0.57,
+        0.17
+      ],
+      "tail": [
+        -0.29,
+        0.43,
+        0.12
+      ],
+      "parent": "HindCannon.R"
+    },
+    {
+      "name": "TailBase",
+      "head": [
+        0,
+        0.88,
+        1.46
+      ],
+      "tail": [
+        0,
+        1.1,
+        1.15
+      ],
+      "parent": "Hips"
+    },
+    {
+      "name": "TailMid",
+      "head": [
+        0,
+        1.1,
+        1.15
+      ],
+      "tail": [
+        0,
+        1.18,
+        0.86
+      ],
+      "parent": "TailBase"
+    },
+    {
+      "name": "TailTip",
+      "head": [
+        0,
+        1.18,
+        0.86
+      ],
+      "tail": [
+        0,
+        1.3,
+        0.56
+      ],
+      "parent": "TailMid"
+    },
+    {
+      "name": "RiderSocket",
+      "head": [
+        0,
+        0.06,
+        1.81
+      ],
+      "tail": [
+        0,
+        0.06,
+        1.96
+      ],
+      "parent": "Chest"
+    }
+  ],
+  "bone_count": 23,
+  "forward": {
+    "blender": "-Y",
+    "gltf": "+Z"
+  },
+  "root_motion": false,
+  "rider_socket": "RiderSocket",
+  "max_influences": 3,
+  "geometry": {
+    "Horse continuous body, neck and legs": {
+      "vertices": 386,
+      "polygons": 406,
+      "smooth_polygons": 406
+    },
+    "Fore hoof": {
+      "vertices": 52,
+      "polygons": 64,
+      "smooth_polygons": 0
+    },
+    "Hind hoof": {
+      "vertices": 52,
+      "polygons": 64,
+      "smooth_polygons": 0
+    },
+    "Horse long face and cheek": {
+      "vertices": 82,
+      "polygons": 96,
+      "smooth_polygons": 96
+    },
+    "Horse muzzle": {
+      "vertices": 50,
+      "polygons": 64,
+      "smooth_polygons": 64
+    },
+    "Forehead ivory blaze": {
+      "vertices": 15,
+      "polygons": 8,
+      "smooth_polygons": 8
+    },
+    "Pointed ears": {
+      "vertices": 16,
+      "polygons": 12,
+      "smooth_polygons": 12
+    },
+    "Recessed ear interiors": {
+      "vertices": 8,
+      "polygons": 2,
+      "smooth_polygons": 2
+    },
+    "Eye socket": {
+      "vertices": 168,
+      "polygons": 148,
+      "smooth_polygons": 148
+    },
+    "Eye whites": {
+      "vertices": 168,
+      "polygons": 148,
+      "smooth_polygons": 148
+    },
+    "Dark brown eyes": {
+      "vertices": 168,
+      "polygons": 148,
+      "smooth_polygons": 148
+    },
+    "Eye pupils": {
+      "vertices": 168,
+      "polygons": 148,
+      "smooth_polygons": 148
+    },
+    "Eye glints": {
+      "vertices": 80,
+      "polygons": 68,
+      "smooth_polygons": 68
+    },
+    "Nostrils": {
+      "vertices": 168,
+      "polygons": 148,
+      "smooth_polygons": 148
+    },
+    "Mouth crease": {
+      "vertices": 30,
+      "polygons": 24,
+      "smooth_polygons": 24
+    },
+    "Mane crest": {
+      "vertices": 98,
+      "polygons": 112,
+      "smooth_polygons": 0
+    },
+    "Mane lock 00": {
+      "vertices": 12,
+      "polygons": 12,
+      "smooth_polygons": 0
+    },
+    "Mane lock 01": {
+      "vertices": 12,
+      "polygons": 12,
+      "smooth_polygons": 0
+    },
+    "Mane lock 02": {
+      "vertices": 12,
+      "polygons": 12,
+      "smooth_polygons": 0
+    },
+    "Mane lock 03": {
+      "vertices": 12,
+      "polygons": 12,
+      "smooth_polygons": 0
+    },
+    "Forelock": {
+      "vertices": 7,
+      "polygons": 7,
+      "smooth_polygons": 0
+    },
+    "Swept faceted tail": {
+      "vertices": 98,
+      "polygons": 112,
+      "smooth_polygons": 0
+    },
+    "Blue saddlecloth": {
+      "vertices": 88,
+      "polygons": 86,
+      "smooth_polygons": 0
+    },
+    "Front gold saddlecloth border": {
+      "vertices": 44,
+      "polygons": 42,
+      "smooth_polygons": 0
+    },
+    "Rear gold saddlecloth border": {
+      "vertices": 44,
+      "polygons": 42,
+      "smooth_polygons": 0
+    },
+    "Lower gold saddlecloth border": {
+      "vertices": 16,
+      "polygons": 12,
+      "smooth_polygons": 0
+    },
+    "Shaped leather saddle seat": {
+      "vertices": 50,
+      "polygons": 48,
+      "smooth_polygons": 0
+    },
+    "Raised saddle pommel": {
+      "vertices": 40,
+      "polygons": 34,
+      "smooth_polygons": 0
+    },
+    "Raised saddle cantle": {
+      "vertices": 40,
+      "polygons": 34,
+      "smooth_polygons": 0
+    },
+    "Stirrup leathers": {
+      "vertices": 32,
+      "polygons": 28,
+      "smooth_polygons": 0
+    },
+    "Gold stirrup loops": {
+      "vertices": 72,
+      "polygons": 64,
+      "smooth_polygons": 0
+    },
+    "Stirrup treads": {
+      "vertices": 24,
+      "polygons": 16,
+      "smooth_polygons": 0
+    },
+    "Leather noseband": {
+      "vertices": 102,
+      "polygons": 98,
+      "smooth_polygons": 0
+    },
+    "Bridle cheek straps": {
+      "vertices": 32,
+      "polygons": 28,
+      "smooth_polygons": 0
+    },
+    "Bridle throat straps": {
+      "vertices": 32,
+      "polygons": 28,
+      "smooth_polygons": 0
+    },
+    "Browband": {
+      "vertices": 30,
+      "polygons": 26,
+      "smooth_polygons": 0
+    },
+    "Bit rings": {
+      "vertices": 130,
+      "polygons": 124,
+      "smooth_polygons": 0
+    },
+    "Relaxed reins": {
+      "vertices": 40,
+      "polygons": 36,
+      "smooth_polygons": 0
+    },
+    "Square bridle buckle": {
+      "vertices": 40,
+      "polygons": 44,
+      "smooth_polygons": 0
+    },
+    "Square bridle buckle.001": {
+      "vertices": 40,
+      "polygons": 44,
+      "smooth_polygons": 0
+    }
+  },
+  "weights": [
+    {
+      "name": "Horse continuous body, neck and legs",
+      "vertices": 386,
+      "max_influences": 3,
+      "anatomy": true
+    },
+    {
+      "name": "Fore hoof",
+      "vertices": 52,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Hind hoof",
+      "vertices": 52,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Horse long face and cheek",
+      "vertices": 82,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Horse muzzle",
+      "vertices": 50,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Forehead ivory blaze",
+      "vertices": 15,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Pointed ears",
+      "vertices": 16,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Recessed ear interiors",
+      "vertices": 8,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Eye socket",
+      "vertices": 168,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Eye whites",
+      "vertices": 168,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Dark brown eyes",
+      "vertices": 168,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Eye pupils",
+      "vertices": 168,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Eye glints",
+      "vertices": 80,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Nostrils",
+      "vertices": 168,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Mouth crease",
+      "vertices": 30,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Mane crest",
+      "vertices": 98,
+      "max_influences": 2,
+      "anatomy": true
+    },
+    {
+      "name": "Mane lock 00",
+      "vertices": 12,
+      "max_influences": 2,
+      "anatomy": true
+    },
+    {
+      "name": "Mane lock 01",
+      "vertices": 12,
+      "max_influences": 2,
+      "anatomy": true
+    },
+    {
+      "name": "Mane lock 02",
+      "vertices": 12,
+      "max_influences": 2,
+      "anatomy": true
+    },
+    {
+      "name": "Mane lock 03",
+      "vertices": 12,
+      "max_influences": 2,
+      "anatomy": true
+    },
+    {
+      "name": "Forelock",
+      "vertices": 7,
+      "max_influences": 1,
+      "anatomy": true
+    },
+    {
+      "name": "Swept faceted tail",
+      "vertices": 98,
+      "max_influences": 2,
+      "anatomy": true
+    },
+    {
+      "name": "Blue saddlecloth",
+      "vertices": 88,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Front gold saddlecloth border",
+      "vertices": 44,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Rear gold saddlecloth border",
+      "vertices": 44,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Lower gold saddlecloth border",
+      "vertices": 16,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Shaped leather saddle seat",
+      "vertices": 50,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Raised saddle pommel",
+      "vertices": 40,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Raised saddle cantle",
+      "vertices": 40,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Stirrup leathers",
+      "vertices": 32,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Gold stirrup loops",
+      "vertices": 72,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Stirrup treads",
+      "vertices": 24,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Leather noseband",
+      "vertices": 102,
+      "max_influences": 1,
+      "anatomy": false
+    },
+    {
+      "name": "Bridle cheek straps",
+      "vertices": 32,
+      "max_influences": 1,
+      "anatomy": false
+    },
+    {
+      "name": "Bridle throat straps",
+      "vertices": 32,
+      "max_influences": 1,
+      "anatomy": false
+    },
+    {
+      "name": "Browband",
+      "vertices": 30,
+      "max_influences": 1,
+      "anatomy": false
+    },
+    {
+      "name": "Bit rings",
+      "vertices": 130,
+      "max_influences": 1,
+      "anatomy": false
+    },
+    {
+      "name": "Relaxed reins",
+      "vertices": 40,
+      "max_influences": 2,
+      "anatomy": false
+    },
+    {
+      "name": "Square bridle buckle",
+      "vertices": 40,
+      "max_influences": 1,
+      "anatomy": false
+    },
+    {
+      "name": "Square bridle buckle.001",
+      "vertices": 40,
+      "max_influences": 1,
+      "anatomy": false
+    }
+  ],
+  "clips": [
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "frames": 36,
+      "speed": 0.65,
+      "stance": 0.68,
+      "lift": 0.12,
+      "lowering": -0.055,
+      "bob": 0.012,
+      "offsets": {
+        "LH": 0,
+        "LF": 0.25,
+        "RH": 0.5,
+        "RF": 0.75
+      },
+      "samples": 37,
+      "fps": 30,
+      "root_motion": false,
+      "stride_length": 0.78,
+      "contact_samples": [
+        {
+          "frame": 0,
+          "time": 0.0,
+          "feet": {
+            "LF": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.3158433139324188,
+                0.21829457581043243
+              ],
+              "hoof_pitch": 0.11268735491774197
+            },
+            "RF": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6101999878883362,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.30480000376701355,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.6948000192642212,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "time": 0.03333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.7777777777777778,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.3725019693374634,
+                0.2505212128162384
+              ],
+              "hoof_pitch": 0.18788282006559354
+            },
+            "RF": {
+              "phase": 0.2777777777777778,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.588533341884613,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.027777777777777776,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.3264666795730591,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5277777777777778,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.7164666652679443,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "time": 0.06666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.8055555555555556,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.4428746700286865,
+                0.27679306268692017
+              ],
+              "hoof_pitch": 0.24918382763300345
+            },
+            "RF": {
+              "phase": 0.3055555555555556,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.5668666958808899,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.05555555555555555,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.3481333255767822,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5555555555555556,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.7381333112716675,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "time": 0.1,
+          "feet": {
+            "LF": {
+              "phase": 0.8333333333333333,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.5208390951156616,
+                0.28948670625686646
+              ],
+              "hoof_pitch": 0.2788022805923335
+            },
+            "RF": {
+              "phase": 0.33333333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.545199990272522,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.08333333333333333,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.36980000138282776,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5833333333333333,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.7598000168800354,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "time": 0.13333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.8611111111111112,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.6002728939056396,
+                0.2849186956882477
+              ],
+              "hoof_pitch": 0.26814360707672263
+            },
+            "RF": {
+              "phase": 0.36111111111111116,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.5235333442687988,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.1111111111111111,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.3914666771888733,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.6111111111111112,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.7814666628837585,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "time": 0.16666666666666666,
+          "feet": {
+            "LF": {
+              "phase": 0.8888888888888888,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.6750537157058716,
+                0.26441457867622375
+              ],
+              "hoof_pitch": 0.2203007010891466
+            },
+            "RF": {
+              "phase": 0.38888888888888884,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.5018666386604309,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.1388888888888889,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.41313332319259644,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.6388888888888888,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.8031333088874817,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "feet": {
+            "LF": {
+              "phase": 0.9166666666666666,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.7390592098236084,
+                0.23392419517040253
+              ],
+              "hoof_pitch": 0.14915643809222023
+            },
+            "RF": {
+              "phase": 0.41666666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.48019999265670776,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.16666666666666666,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.43479999899864197,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.6666666666666666,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.8248000144958496,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "time": 0.23333333333333334,
+          "feet": {
+            "LF": {
+              "phase": 0.9444444444444444,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.7861669659614563,
+                0.20229507982730865
+              ],
+              "hoof_pitch": 0.07535519414709535
+            },
+            "RF": {
+              "phase": 0.4444444444444444,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.4585333466529846,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.19444444444444445,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.4564666748046875,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.6944444444444444,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.8418423533439636,
+                0.17239700257778168
+              ],
+              "hoof_pitch": 0.005593020385969933
+            }
+          }
+        },
+        {
+          "frame": 8,
+          "time": 0.26666666666666666,
+          "feet": {
+            "LF": {
+              "phase": 0.9722222222222222,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.810254693031311,
+                0.17870528995990753
+              ],
+              "hoof_pitch": 0.020312338105787482
+            },
+            "RF": {
+              "phase": 0.4722222222222222,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.4368666708469391,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.2222222222222222,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.47813332080841064,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.7222222222222222,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.8309789299964905,
+                0.18946458399295807
+              ],
+              "hoof_pitch": 0.04541737093380746
+            }
+          }
+        },
+        {
+          "frame": 9,
+          "time": 0.3,
+          "feet": {
+            "LF": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.8051999807357788,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.41519999504089355,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.4997999966144562,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.7941566705703735,
+                0.21829457581043243
+              ],
+              "hoof_pitch": 0.11268735491774197
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "time": 0.3333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.02777777777777779,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.7835333347320557,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5277777777777778,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.393533319234848,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.2777777777777778,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.5214666724205017,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.7777777777777778,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.7374980449676514,
+                0.2505212128162384
+              ],
+              "hoof_pitch": 0.18788282006559354
+            }
+          }
+        },
+        {
+          "frame": 11,
+          "time": 0.36666666666666664,
+          "feet": {
+            "LF": {
+              "phase": 0.05555555555555558,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.7618666887283325,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5555555555555556,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.3718666732311249,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.3055555555555556,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.5431333184242249,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.8055555555555556,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.6671253442764282,
+                0.27679306268692017
+              ],
+              "hoof_pitch": 0.24918382763300345
+            }
+          }
+        },
+        {
+          "frame": 12,
+          "time": 0.4,
+          "feet": {
+            "LF": {
+              "phase": 0.08333333333333331,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.7401999831199646,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5833333333333333,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.35019999742507935,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.3333333333333333,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.5648000240325928,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.8333333333333333,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.5891609191894531,
+                0.28948670625686646
+              ],
+              "hoof_pitch": 0.2788022805923335
+            }
+          }
+        },
+        {
+          "frame": 13,
+          "time": 0.43333333333333335,
+          "feet": {
+            "LF": {
+              "phase": 0.1111111111111111,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.7185333371162415,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.6111111111111112,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.3285333216190338,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.3611111111111111,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.5864666700363159,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.8611111111111112,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.5097271203994751,
+                0.2849186956882477
+              ],
+              "hoof_pitch": 0.26814360707672263
+            }
+          }
+        },
+        {
+          "frame": 14,
+          "time": 0.4666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.1388888888888889,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6968666911125183,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.6388888888888888,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.30686667561531067,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.3888888888888889,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.6081333160400391,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.8888888888888888,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.4349462687969208,
+                0.26441457867622375
+              ],
+              "hoof_pitch": 0.2203007010891466
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "feet": {
+            "LF": {
+              "phase": 0.16666666666666669,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6751999855041504,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.6666666666666667,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.28519999980926514,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.4166666666666667,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.629800021648407,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.9166666666666667,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.37094080448150635,
+                0.23392419517040253
+              ],
+              "hoof_pitch": 0.14915643809222
+            }
+          }
+        },
+        {
+          "frame": 16,
+          "time": 0.5333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.19444444444444442,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6535333395004272,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.6944444444444444,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.2681576609611511,
+                0.17239700257778168
+              ],
+              "hoof_pitch": 0.005593020385969933
+            },
+            "LH": {
+              "phase": 0.4444444444444444,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.6514666676521301,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.9444444444444444,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.32383304834365845,
+                0.20229507982730865
+              ],
+              "hoof_pitch": 0.07535519414709535
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "time": 0.5666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.2222222222222222,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6318666934967041,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.7222222222222222,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.27902108430862427,
+                0.18946458399295807
+              ],
+              "hoof_pitch": 0.04541737093380746
+            },
+            "LH": {
+              "phase": 0.4722222222222222,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.6731333136558533,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.9722222222222222,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.2997453212738037,
+                0.17870528995990753
+              ],
+              "hoof_pitch": 0.020312338105787482
+            }
+          }
+        },
+        {
+          "frame": 18,
+          "time": 0.6,
+          "feet": {
+            "LF": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6101999878883362,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.3158433139324188,
+                0.21829457581043243
+              ],
+              "hoof_pitch": 0.11268735491774197
+            },
+            "LH": {
+              "phase": 0.5,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.6948000192642212,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.30480000376701355,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 19,
+          "time": 0.6333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.2777777777777778,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.588533341884613,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.7777777777777778,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.3725019693374634,
+                0.2505212128162384
+              ],
+              "hoof_pitch": 0.18788282006559354
+            },
+            "LH": {
+              "phase": 0.5277777777777778,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.7164666652679443,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.02777777777777779,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.3264666795730591,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "time": 0.6666666666666666,
+          "feet": {
+            "LF": {
+              "phase": 0.3055555555555556,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.5668666958808899,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.8055555555555556,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.4428746700286865,
+                0.27679306268692017
+              ],
+              "hoof_pitch": 0.24918382763300345
+            },
+            "LH": {
+              "phase": 0.5555555555555556,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.7381333112716675,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.05555555555555558,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.3481333255767822,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 21,
+          "time": 0.7,
+          "feet": {
+            "LF": {
+              "phase": 0.33333333333333337,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.545199990272522,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.8333333333333334,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.5208390951156616,
+                0.28948670625686646
+              ],
+              "hoof_pitch": 0.2788022805923335
+            },
+            "LH": {
+              "phase": 0.5833333333333334,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.7598000168800354,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.08333333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.36980000138282776,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 22,
+          "time": 0.7333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.36111111111111116,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.5235333442687988,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.8611111111111112,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6002728939056396,
+                0.2849186956882477
+              ],
+              "hoof_pitch": 0.26814360707672263
+            },
+            "LH": {
+              "phase": 0.6111111111111112,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.7814666628837585,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.11111111111111116,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.3914666771888733,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "time": 0.7666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.38888888888888884,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.5018666386604309,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.8888888888888888,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6750537157058716,
+                0.26441457867622375
+              ],
+              "hoof_pitch": 0.2203007010891466
+            },
+            "LH": {
+              "phase": 0.6388888888888888,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.8031333088874817,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.13888888888888884,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.41313332319259644,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "feet": {
+            "LF": {
+              "phase": 0.41666666666666663,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.48019999265670776,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.9166666666666666,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7390592098236084,
+                0.23392419517040253
+              ],
+              "hoof_pitch": 0.14915643809222023
+            },
+            "LH": {
+              "phase": 0.6666666666666666,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.8248000144958496,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.16666666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.43479999899864197,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 25,
+          "time": 0.8333333333333334,
+          "feet": {
+            "LF": {
+              "phase": 0.4444444444444444,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.4585333466529846,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.9444444444444444,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7861669659614563,
+                0.20229507982730865
+              ],
+              "hoof_pitch": 0.07535519414709535
+            },
+            "LH": {
+              "phase": 0.6944444444444444,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.8418423533439636,
+                0.17239700257778168
+              ],
+              "hoof_pitch": 0.005593020385969933
+            },
+            "RH": {
+              "phase": 0.19444444444444442,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.4564666748046875,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 26,
+          "time": 0.8666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.4722222222222222,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.4368666708469391,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.9722222222222222,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.810254693031311,
+                0.17870528995990753
+              ],
+              "hoof_pitch": 0.020312338105787482
+            },
+            "LH": {
+              "phase": 0.7222222222222222,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.8309789299964905,
+                0.18946458399295807
+              ],
+              "hoof_pitch": 0.04541737093380746
+            },
+            "RH": {
+              "phase": 0.2222222222222222,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.47813332080841064,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 27,
+          "time": 0.9,
+          "feet": {
+            "LF": {
+              "phase": 0.5,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.41519999504089355,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.8051999807357788,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.7941566705703735,
+                0.21829457581043243
+              ],
+              "hoof_pitch": 0.11268735491774197
+            },
+            "RH": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.4997999966144562,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 28,
+          "time": 0.9333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.5277777777777778,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.393533319234848,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.02777777777777779,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7835333347320557,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.7777777777777778,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.7374980449676514,
+                0.2505212128162384
+              ],
+              "hoof_pitch": 0.18788282006559354
+            },
+            "RH": {
+              "phase": 0.2777777777777778,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.5214666724205017,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 29,
+          "time": 0.9666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.5555555555555556,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.3718666732311249,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.05555555555555558,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7618666887283325,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.8055555555555556,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.6671253442764282,
+                0.27679306268692017
+              ],
+              "hoof_pitch": 0.24918382763300345
+            },
+            "RH": {
+              "phase": 0.3055555555555556,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.5431333184242249,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 30,
+          "time": 1.0,
+          "feet": {
+            "LF": {
+              "phase": 0.5833333333333334,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.35019999742507935,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.08333333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7401999831199646,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.8333333333333334,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.5891609191894531,
+                0.28948670625686646
+              ],
+              "hoof_pitch": 0.2788022805923335
+            },
+            "RH": {
+              "phase": 0.33333333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.5648000240325928,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 31,
+          "time": 1.0333333333333334,
+          "feet": {
+            "LF": {
+              "phase": 0.6111111111111112,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.3285333216190338,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.11111111111111116,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7185333371162415,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.8611111111111112,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.5097271203994751,
+                0.2849186956882477
+              ],
+              "hoof_pitch": 0.26814360707672263
+            },
+            "RH": {
+              "phase": 0.36111111111111116,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.5864666700363159,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 32,
+          "time": 1.0666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.6388888888888888,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.30686667561531067,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.13888888888888884,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6968666911125183,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.8888888888888888,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.4349462687969208,
+                0.26441457867622375
+              ],
+              "hoof_pitch": 0.2203007010891466
+            },
+            "RH": {
+              "phase": 0.38888888888888884,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.6081333160400391,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 33,
+          "time": 1.1,
+          "feet": {
+            "LF": {
+              "phase": 0.6666666666666666,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.28519999980926514,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.16666666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6751999855041504,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.9166666666666666,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.37094080448150635,
+                0.23392419517040253
+              ],
+              "hoof_pitch": 0.14915643809222023
+            },
+            "RH": {
+              "phase": 0.41666666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.629800021648407,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 34,
+          "time": 1.1333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.6944444444444444,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.2681576609611511,
+                0.17239700257778168
+              ],
+              "hoof_pitch": 0.005593020385969933
+            },
+            "RF": {
+              "phase": 0.19444444444444442,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6535333395004272,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.9444444444444444,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.32383304834365845,
+                0.20229507982730865
+              ],
+              "hoof_pitch": 0.07535519414709535
+            },
+            "RH": {
+              "phase": 0.4444444444444444,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.6514666676521301,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 35,
+          "time": 1.1666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.7222222222222222,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.27902108430862427,
+                0.18946458399295807
+              ],
+              "hoof_pitch": 0.04541737093380746
+            },
+            "RF": {
+              "phase": 0.2222222222222222,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6318666934967041,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.9722222222222222,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.2997453212738037,
+                0.17870528995990753
+              ],
+              "hoof_pitch": 0.020312338105787482
+            },
+            "RH": {
+              "phase": 0.4722222222222222,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.6731333136558533,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 36,
+          "time": 1.2,
+          "feet": {
+            "LF": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.3158433139324188,
+                0.21829457581043243
+              ],
+              "hoof_pitch": 0.11268735491774197
+            },
+            "RF": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6101999878883362,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.30480000376701355,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.6948000192642212,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "frames": 24,
+      "speed": 1.25,
+      "stance": 0.48,
+      "lift": 0.2,
+      "lowering": -0.08,
+      "bob": 0.028,
+      "offsets": {
+        "LF": 0,
+        "RH": 0,
+        "RF": 0.5,
+        "LH": 0.5
+      },
+      "samples": 25,
+      "fps": 30,
+      "root_motion": false,
+      "stride_length": 1.0,
+      "contact_samples": [
+        {
+          "frame": 0,
+          "time": 0.0,
+          "feet": {
+            "LF": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.7799999713897705,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.2843240797519684,
+                0.1729058176279068
+              ],
+              "hoof_pitch": 0.004068145560352723
+            },
+            "LH": {
+              "phase": 0.5,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.825675904750824,
+                0.1729058176279068
+              ],
+              "hoof_pitch": 0.004068145560352723
+            },
+            "RH": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.33000001311302185,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 1,
+          "time": 0.03333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.041666666666666664,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.7383333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5416666666666667,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.27718833088874817,
+                0.19649943709373474
+              ],
+              "hoof_pitch": 0.037099211016514096
+            },
+            "LH": {
+              "phase": 0.5416666666666667,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.8328116536140442,
+                0.19649943709373474
+              ],
+              "hoof_pitch": 0.037099211016514096
+            },
+            "RH": {
+              "phase": 0.041666666666666664,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.37166666984558105,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 2,
+          "time": 0.06666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.08333333333333333,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6966666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5833333333333333,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.29943886399269104,
+                0.23833319544792175
+              ],
+              "hoof_pitch": 0.09566648086779377
+            },
+            "LH": {
+              "phase": 0.5833333333333333,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.8105611205101013,
+                0.23833319544792175
+              ],
+              "hoof_pitch": 0.09566648086779377
+            },
+            "RH": {
+              "phase": 0.08333333333333333,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.41333332657814026,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 3,
+          "time": 0.1,
+          "feet": {
+            "LF": {
+              "phase": 0.125,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6549999713897705,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.625,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.34490206837654114,
+                0.28802549839019775
+              ],
+              "hoof_pitch": 0.16523570529394682
+            },
+            "LH": {
+              "phase": 0.625,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.7650979161262512,
+                0.28802549839019775
+              ],
+              "hoof_pitch": 0.16523570529394682
+            },
+            "RH": {
+              "phase": 0.125,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.45500001311302185,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 4,
+          "time": 0.13333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.16666666666666666,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.6133333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.6666666666666666,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.407404363155365,
+                0.33324453234672546
+              ],
+              "hoof_pitch": 0.22854235258335276
+            },
+            "LH": {
+              "phase": 0.6666666666666666,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.7025956511497498,
+                0.33324453234672546
+              ],
+              "hoof_pitch": 0.22854235258335276
+            },
+            "RH": {
+              "phase": 0.16666666666666666,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.49666666984558105,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 5,
+          "time": 0.16666666666666666,
+          "feet": {
+            "LF": {
+              "phase": 0.20833333333333334,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.5716666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.7083333333333334,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.4807721972465515,
+                0.36276859045028687
+              ],
+              "hoof_pitch": 0.26987603313918007
+            },
+            "LH": {
+              "phase": 0.7083333333333334,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.6292278170585632,
+                0.36276859045028687
+              ],
+              "hoof_pitch": 0.26987603313918007
+            },
+            "RH": {
+              "phase": 0.20833333333333334,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.5383333563804626,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "feet": {
+            "LF": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.5299999713897705,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.5588319301605225,
+                0.3692708909511566
+              ],
+              "hoof_pitch": 0.2789792423737276
+            },
+            "LH": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.5511680841445923,
+                0.3692708909511566
+              ],
+              "hoof_pitch": 0.2789792423737276
+            },
+            "RH": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.5799999833106995,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 7,
+          "time": 0.23333333333333334,
+          "feet": {
+            "LF": {
+              "phase": 0.2916666666666667,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.4883333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.7916666666666667,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6354100108146667,
+                0.35113778710365295
+              ],
+              "hoof_pitch": 0.2535928973979202
+            },
+            "LH": {
+              "phase": 0.7916666666666667,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.474590003490448,
+                0.35113778710365295
+              ],
+              "hoof_pitch": 0.2535928973979202
+            },
+            "RH": {
+              "phase": 0.2916666666666667,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.621666669845581,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 8,
+          "time": 0.26666666666666666,
+          "feet": {
+            "LF": {
+              "phase": 0.3333333333333333,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.4466666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.8333333333333333,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7043328285217285,
+                0.31286925077438354
+              ],
+              "hoof_pitch": 0.20001695859642768
+            },
+            "LH": {
+              "phase": 0.8333333333333333,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.40566715598106384,
+                0.31286925077438354
+              ],
+              "hoof_pitch": 0.20001695859642768
+            },
+            "RH": {
+              "phase": 0.3333333333333333,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.6633333563804626,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 9,
+          "time": 0.3,
+          "feet": {
+            "LF": {
+              "phase": 0.375,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.4050000011920929,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.875,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7594268321990967,
+                0.26396214962005615
+              ],
+              "hoof_pitch": 0.13154701036088004
+            },
+            "LH": {
+              "phase": 0.875,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.3505731523036957,
+                0.26396214962005615
+              ],
+              "hoof_pitch": 0.13154701036088004
+            },
+            "RH": {
+              "phase": 0.375,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.7049999833106995,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 10,
+          "time": 0.3333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.4166666666666667,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.3633333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.9166666666666667,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7945184111595154,
+                0.21655341982841492
+              ],
+              "hoof_pitch": 0.06517478434210776
+            },
+            "LH": {
+              "phase": 0.9166666666666667,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.315481573343277,
+                0.21655341982841492
+              ],
+              "hoof_pitch": 0.06517478434210776
+            },
+            "RH": {
+              "phase": 0.4166666666666667,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.746666669845581,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 11,
+          "time": 0.36666666666666664,
+          "feet": {
+            "LF": {
+              "phase": 0.4583333333333333,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.3216666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.9583333333333333,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.8034340143203735,
+                0.1824081689119339
+              ],
+              "hoof_pitch": 0.017371434420635802
+            },
+            "LH": {
+              "phase": 0.9583333333333333,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.3065659999847412,
+                0.1824081689119339
+              ],
+              "hoof_pitch": 0.017371434420635802
+            },
+            "RH": {
+              "phase": 0.4583333333333333,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.7883333563804626,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        },
+        {
+          "frame": 12,
+          "time": 0.4,
+          "feet": {
+            "LF": {
+              "phase": 0.5,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.2843240797519684,
+                0.1729058176279068
+              ],
+              "hoof_pitch": 0.004068145560352723
+            },
+            "RF": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7799999713897705,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.0,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.33000001311302185,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.825675904750824,
+                0.1729058176279068
+              ],
+              "hoof_pitch": 0.004068145560352723
+            }
+          }
+        },
+        {
+          "frame": 13,
+          "time": 0.43333333333333335,
+          "feet": {
+            "LF": {
+              "phase": 0.5416666666666666,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.27718833088874817,
+                0.19649943709373474
+              ],
+              "hoof_pitch": 0.03709921101651397
+            },
+            "RF": {
+              "phase": 0.04166666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.7383333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.04166666666666663,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.37166666984558105,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5416666666666666,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.8328116536140442,
+                0.19649943709373474
+              ],
+              "hoof_pitch": 0.03709921101651397
+            }
+          }
+        },
+        {
+          "frame": 14,
+          "time": 0.4666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.5833333333333334,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.29943886399269104,
+                0.23833319544792175
+              ],
+              "hoof_pitch": 0.09566648086779395
+            },
+            "RF": {
+              "phase": 0.08333333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6966666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.08333333333333337,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.41333332657814026,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.5833333333333334,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.8105611205101013,
+                0.23833319544792175
+              ],
+              "hoof_pitch": 0.09566648086779395
+            }
+          }
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "feet": {
+            "LF": {
+              "phase": 0.625,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.34490206837654114,
+                0.28802549839019775
+              ],
+              "hoof_pitch": 0.16523570529394682
+            },
+            "RF": {
+              "phase": 0.125,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6549999713897705,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.125,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.45500001311302185,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.625,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.7650979161262512,
+                0.28802549839019775
+              ],
+              "hoof_pitch": 0.16523570529394682
+            }
+          }
+        },
+        {
+          "frame": 16,
+          "time": 0.5333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.6666666666666666,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.407404363155365,
+                0.33324453234672546
+              ],
+              "hoof_pitch": 0.22854235258335276
+            },
+            "RF": {
+              "phase": 0.16666666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.6133333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.16666666666666663,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.49666666984558105,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.6666666666666666,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.7025956511497498,
+                0.33324453234672546
+              ],
+              "hoof_pitch": 0.22854235258335276
+            }
+          }
+        },
+        {
+          "frame": 17,
+          "time": 0.5666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.7083333333333334,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.4807721972465515,
+                0.36276859045028687
+              ],
+              "hoof_pitch": 0.26987603313918007
+            },
+            "RF": {
+              "phase": 0.20833333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.5716666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.20833333333333337,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.5383333563804626,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.7083333333333334,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.6292278170585632,
+                0.36276859045028687
+              ],
+              "hoof_pitch": 0.26987603313918007
+            }
+          }
+        },
+        {
+          "frame": 18,
+          "time": 0.6,
+          "feet": {
+            "LF": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.5588319301605225,
+                0.3692708909511566
+              ],
+              "hoof_pitch": 0.2789792423737276
+            },
+            "RF": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.5299999713897705,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.25,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.5799999833106995,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.75,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.5511680841445923,
+                0.3692708909511566
+              ],
+              "hoof_pitch": 0.2789792423737276
+            }
+          }
+        },
+        {
+          "frame": 19,
+          "time": 0.6333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.7916666666666666,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.6354100108146667,
+                0.35113778710365295
+              ],
+              "hoof_pitch": 0.25359289739792024
+            },
+            "RF": {
+              "phase": 0.29166666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.4883333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.29166666666666663,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.621666669845581,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.7916666666666666,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.474590003490448,
+                0.35113778710365295
+              ],
+              "hoof_pitch": 0.25359289739792024
+            }
+          }
+        },
+        {
+          "frame": 20,
+          "time": 0.6666666666666666,
+          "feet": {
+            "LF": {
+              "phase": 0.8333333333333334,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.7043328285217285,
+                0.31286925077438354
+              ],
+              "hoof_pitch": 0.2000169585964276
+            },
+            "RF": {
+              "phase": 0.33333333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.4466666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.33333333333333337,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.6633333563804626,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.8333333333333334,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.40566715598106384,
+                0.31286925077438354
+              ],
+              "hoof_pitch": 0.2000169585964276
+            }
+          }
+        },
+        {
+          "frame": 21,
+          "time": 0.7,
+          "feet": {
+            "LF": {
+              "phase": 0.875,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.7594268321990967,
+                0.26396214962005615
+              ],
+              "hoof_pitch": 0.13154701036088004
+            },
+            "RF": {
+              "phase": 0.375,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.4050000011920929,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.375,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.7049999833106995,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.875,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.3505731523036957,
+                0.26396214962005615
+              ],
+              "hoof_pitch": 0.13154701036088004
+            }
+          }
+        },
+        {
+          "frame": 22,
+          "time": 0.7333333333333333,
+          "feet": {
+            "LF": {
+              "phase": 0.9166666666666666,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.7945184111595154,
+                0.21655341982841492
+              ],
+              "hoof_pitch": 0.06517478434210797
+            },
+            "RF": {
+              "phase": 0.41666666666666663,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.3633333444595337,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.41666666666666663,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.746666669845581,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.9166666666666666,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.315481573343277,
+                0.21655341982841492
+              ],
+              "hoof_pitch": 0.06517478434210797
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "time": 0.7666666666666667,
+          "feet": {
+            "LF": {
+              "phase": 0.9583333333333334,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                -0.8034340143203735,
+                0.1824081689119339
+              ],
+              "hoof_pitch": 0.017371434420635684
+            },
+            "RF": {
+              "phase": 0.45833333333333337,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                -0.3216666579246521,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "LH": {
+              "phase": 0.45833333333333337,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                0.7883333563804626,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RH": {
+              "phase": 0.9583333333333334,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                0.3065659999847412,
+                0.1824081689119339
+              ],
+              "hoof_pitch": 0.017371434420635684
+            }
+          }
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "feet": {
+            "LF": {
+              "phase": 0,
+              "contact": true,
+              "ankle": [
+                0.28999999165534973,
+                -0.7799999713897705,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            },
+            "RF": {
+              "phase": 0.5,
+              "contact": false,
+              "ankle": [
+                -0.28999999165534973,
+                -0.2843240797519684,
+                0.1729058176279068
+              ],
+              "hoof_pitch": 0.004068145560352723
+            },
+            "LH": {
+              "phase": 0.5,
+              "contact": false,
+              "ankle": [
+                0.28999999165534973,
+                0.825675904750824,
+                0.1729058176279068
+              ],
+              "hoof_pitch": 0.004068145560352723
+            },
+            "RH": {
+              "phase": 0,
+              "contact": true,
+              "ankle": [
+                -0.28999999165534973,
+                0.33000001311302185,
+                0.17000000178813934
+              ],
+              "hoof_pitch": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

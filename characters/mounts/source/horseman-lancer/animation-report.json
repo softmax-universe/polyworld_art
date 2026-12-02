@@ -1,0 +1,471 @@
+{
+  "format": 1,
+  "input": "characters/mounts/source/horseman/horseman-animated.blend",
+  "input_sha256": "d1439e0bce907a08221882f200e34cde45d8b8b6732105116e24a8f9ca6b6c96",
+  "runtime_scale": 0.5,
+  "bone_count": 46,
+  "clips": [
+    {
+      "name": "Idle_Loop",
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "loop": true,
+      "speed_authored": 0.65
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "loop": true,
+      "speed_authored": 1.25
+    },
+    {
+      "name": "Thrust",
+      "duration": 0.7333333333333333,
+      "loop": false,
+      "strike_time": 0.26666666666666666
+    },
+    {
+      "name": "Death",
+      "duration": 1.6,
+      "loop": false,
+      "hold_last": true
+    }
+  ],
+  "spear": {
+    "node": "Lancer Spear",
+    "hand_bone": "Rider_RightHand",
+    "tip_bone": "SpearTip",
+    "grip_blender": [
+      -0.49596336483955383,
+      -0.05290016159415245,
+      2.2265303134918213
+    ],
+    "length": 3.19,
+    "tip_samples": [
+      {
+        "frame": 0,
+        "time": 0.0,
+        "tip_blender": [
+          -0.09788164496421814,
+          -2.142828941345215,
+          3.5202956199645996
+        ],
+        "tip_gltf": [
+          -0.09788164496421814,
+          3.5202956199645996,
+          2.142828941345215
+        ],
+        "forward_world_at_scale_half": 1.0714144706726074
+      },
+      {
+        "frame": 1,
+        "time": 0.03333333333333333,
+        "tip_blender": [
+          -0.08487924933433533,
+          -2.334174394607544,
+          3.112277030944824
+        ],
+        "tip_gltf": [
+          -0.08487924933433533,
+          3.112277030944824,
+          2.334174394607544
+        ],
+        "forward_world_at_scale_half": 1.167087197303772
+      },
+      {
+        "frame": 2,
+        "time": 0.06666666666666667,
+        "tip_blender": [
+          -0.09750642627477646,
+          -2.484008550643921,
+          2.2877919673919678
+        ],
+        "tip_gltf": [
+          -0.09750642627477646,
+          2.2877919673919678,
+          2.484008550643921
+        ],
+        "forward_world_at_scale_half": 1.2420042753219604
+      },
+      {
+        "frame": 3,
+        "time": 0.1,
+        "tip_blender": [
+          -0.12393944710493088,
+          -2.4486565589904785,
+          1.8350048065185547
+        ],
+        "tip_gltf": [
+          -0.12393944710493088,
+          1.8350048065185547,
+          2.4486565589904785
+        ],
+        "forward_world_at_scale_half": 1.2243282794952393
+      },
+      {
+        "frame": 4,
+        "time": 0.13333333333333333,
+        "tip_blender": [
+          -0.10879706591367722,
+          -2.476255416870117,
+          1.8324522972106934
+        ],
+        "tip_gltf": [
+          -0.10879706591367722,
+          1.8324522972106934,
+          2.476255416870117
+        ],
+        "forward_world_at_scale_half": 1.2381277084350586
+      },
+      {
+        "frame": 5,
+        "time": 0.16666666666666666,
+        "tip_blender": [
+          -0.07268824428319931,
+          -2.5418331623077393,
+          1.8239498138427734
+        ],
+        "tip_gltf": [
+          -0.07268824428319931,
+          1.8239498138427734,
+          2.5418331623077393
+        ],
+        "forward_world_at_scale_half": 1.2709165811538696
+      },
+      {
+        "frame": 6,
+        "time": 0.2,
+        "tip_blender": [
+          -0.029590658843517303,
+          -2.6195127964019775,
+          1.8093609809875488
+        ],
+        "tip_gltf": [
+          -0.029590658843517303,
+          1.8093609809875488,
+          2.6195127964019775
+        ],
+        "forward_world_at_scale_half": 1.3097563982009888
+      },
+      {
+        "frame": 7,
+        "time": 0.23333333333333334,
+        "tip_blender": [
+          0.006518162786960602,
+          -2.6839396953582764,
+          1.793440341949463
+        ],
+        "tip_gltf": [
+          0.006518162786960602,
+          1.793440341949463,
+          2.6839396953582764
+        ],
+        "forward_world_at_scale_half": 1.3419698476791382
+      },
+      {
+        "frame": 8,
+        "time": 0.26666666666666666,
+        "tip_blender": [
+          0.021660543978214264,
+          -2.7107441425323486,
+          1.7857666015625
+        ],
+        "tip_gltf": [
+          0.021660543978214264,
+          1.7857666015625,
+          2.7107441425323486
+        ],
+        "forward_world_at_scale_half": 1.3553720712661743
+      },
+      {
+        "frame": 9,
+        "time": 0.3,
+        "tip_blender": [
+          0.021660543978214264,
+          -2.7107441425323486,
+          1.7857666015625
+        ],
+        "tip_gltf": [
+          0.021660543978214264,
+          1.7857666015625,
+          2.7107441425323486
+        ],
+        "forward_world_at_scale_half": 1.3553720712661743
+      },
+      {
+        "frame": 10,
+        "time": 0.3333333333333333,
+        "tip_blender": [
+          0.021660543978214264,
+          -2.7107441425323486,
+          1.7857666015625
+        ],
+        "tip_gltf": [
+          0.021660543978214264,
+          1.7857666015625,
+          2.7107441425323486
+        ],
+        "forward_world_at_scale_half": 1.3553720712661743
+      },
+      {
+        "frame": 11,
+        "time": 0.36666666666666664,
+        "tip_blender": [
+          0.021405309438705444,
+          -2.7111077308654785,
+          1.8094974756240845
+        ],
+        "tip_gltf": [
+          0.021405309438705444,
+          1.8094974756240845,
+          2.7111077308654785
+        ],
+        "forward_world_at_scale_half": 1.3555538654327393
+      },
+      {
+        "frame": 12,
+        "time": 0.4,
+        "tip_blender": [
+          0.020143210887908936,
+          -2.710583209991455,
+          1.8989977836608887
+        ],
+        "tip_gltf": [
+          0.020143210887908936,
+          1.8989977836608887,
+          2.710583209991455
+        ],
+        "forward_world_at_scale_half": 1.3552916049957275
+      },
+      {
+        "frame": 13,
+        "time": 0.43333333333333335,
+        "tip_blender": [
+          0.01711130142211914,
+          -2.7034718990325928,
+          2.043060779571533
+        ],
+        "tip_gltf": [
+          0.01711130142211914,
+          2.043060779571533,
+          2.7034718990325928
+        ],
+        "forward_world_at_scale_half": 1.3517359495162964
+      },
+      {
+        "frame": 14,
+        "time": 0.4666666666666667,
+        "tip_blender": [
+          0.011362925171852112,
+          -2.682955741882324,
+          2.228381395339966
+        ],
+        "tip_gltf": [
+          0.011362925171852112,
+          2.228381395339966,
+          2.682955741882324
+        ],
+        "forward_world_at_scale_half": 1.341477870941162
+      },
+      {
+        "frame": 15,
+        "time": 0.5,
+        "tip_blender": [
+          0.0021287202835083008,
+          -2.6435298919677734,
+          2.4407248497009277
+        ],
+        "tip_gltf": [
+          0.0021287202835083008,
+          2.4407248497009277,
+          2.6435298919677734
+        ],
+        "forward_world_at_scale_half": 1.3217649459838867
+      },
+      {
+        "frame": 16,
+        "time": 0.5333333333333333,
+        "tip_blender": [
+          -0.010880552232265472,
+          -2.5828027725219727,
+          2.665114641189575
+        ],
+        "tip_gltf": [
+          -0.010880552232265472,
+          2.665114641189575,
+          2.5828027725219727
+        ],
+        "forward_world_at_scale_half": 1.2914013862609863
+      },
+      {
+        "frame": 17,
+        "time": 0.5666666666666667,
+        "tip_blender": [
+          -0.027266595512628555,
+          -2.5025928020477295,
+          2.8865444660186768
+        ],
+        "tip_gltf": [
+          -0.027266595512628555,
+          2.8865444660186768,
+          2.5025928020477295
+        ],
+        "forward_world_at_scale_half": 1.2512964010238647
+      },
+      {
+        "frame": 18,
+        "time": 0.6,
+        "tip_blender": [
+          -0.04585626348853111,
+          -2.4092180728912354,
+          3.090951919555664
+        ],
+        "tip_gltf": [
+          -0.04585626348853111,
+          3.090951919555664,
+          2.4092180728912354
+        ],
+        "forward_world_at_scale_half": 1.2046090364456177
+      },
+      {
+        "frame": 19,
+        "time": 0.6333333333333333,
+        "tip_blender": [
+          -0.06475093215703964,
+          -2.3129987716674805,
+          3.2660460472106934
+        ],
+        "tip_gltf": [
+          -0.06475093215703964,
+          3.2660460472106934,
+          2.3129987716674805
+        ],
+        "forward_world_at_scale_half": 1.1564993858337402
+      },
+      {
+        "frame": 20,
+        "time": 0.6666666666666666,
+        "tip_blender": [
+          -0.08150502294301987,
+          -2.2270894050598145,
+          3.401623249053955
+        ],
+        "tip_gltf": [
+          -0.08150502294301987,
+          3.401623249053955,
+          2.2270894050598145
+        ],
+        "forward_world_at_scale_half": 1.1135447025299072
+      },
+      {
+        "frame": 21,
+        "time": 0.7,
+        "tip_blender": [
+          -0.09341311454772949,
+          -2.165839195251465,
+          3.4891135692596436
+        ],
+        "tip_gltf": [
+          -0.09341311454772949,
+          3.4891135692596436,
+          2.165839195251465
+        ],
+        "forward_world_at_scale_half": 1.0829195976257324
+      },
+      {
+        "frame": 22,
+        "time": 0.7333333333333333,
+        "tip_blender": [
+          -0.09788164496421814,
+          -2.142828941345215,
+          3.5202956199645996
+        ],
+        "tip_gltf": [
+          -0.09788164496421814,
+          3.5202956199645996,
+          2.142828941345215
+        ],
+        "forward_world_at_scale_half": 1.0714144706726074
+      }
+    ]
+  },
+  "faction_cloth": {
+    "node": "Blue saddlecloth",
+    "material": "Faction cloth | Horse",
+    "texture": "horse-faction-cloth.png",
+    "neutral": true
+  },
+  "rider_faction_regions": [
+    {
+      "node": "Rider Ears_Round_Left",
+      "primitive": 0,
+      "material": "Material.006",
+      "value": 1
+    },
+    {
+      "node": "Rider Ears_Round_Right",
+      "primitive": 0,
+      "material": "Material.007",
+      "value": 1
+    },
+    {
+      "node": "Rider Gota_vanguard_knight_BluePlume31",
+      "primitive": 0,
+      "material": "Material.009",
+      "value": 1
+    },
+    {
+      "node": "Rider Gota_vanguard_knight_Cape26",
+      "primitive": 0,
+      "material": "Material.023",
+      "value": 1
+    },
+    {
+      "node": "Rider Gota_vanguard_knight_Cape26",
+      "primitive": 1,
+      "material": "Material.024",
+      "value": 0.8
+    },
+    {
+      "node": "Rider GotaHand.Left",
+      "primitive": 0,
+      "material": "Material.001",
+      "value": 1
+    },
+    {
+      "node": "Rider GotaHand.Right",
+      "primitive": 0,
+      "material": "Material.002",
+      "value": 1
+    },
+    {
+      "node": "Rider GotaSkinUpper",
+      "primitive": 0,
+      "material": "Material",
+      "value": 1
+    },
+    {
+      "node": "Rider GotaWeapon_vanguard_knight_left_hand",
+      "primitive": 1,
+      "material": "Material.052",
+      "value": 1
+    },
+    {
+      "node": "Rider Head",
+      "primitive": 0,
+      "material": "Material.062",
+      "value": 1
+    },
+    {
+      "node": "Rider Nose_Tiny",
+      "primitive": 0,
+      "material": "Material.005",
+      "value": 1
+    }
+  ],
+  "preserved": "All horse meshes and Walk/Trot channels; current rider except replaced right-hand sword. No edits to approved sources."
+}

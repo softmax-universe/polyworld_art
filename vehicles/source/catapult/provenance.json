@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "title": "Light vs Dark timber catapult",
+  "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "vehicles/source/catapult/license.md",
+  "request": "Model the catapult from the project four-view turnaround using the Polyworld art skills.",
+  "inputs": [
+    {
+      "path": "vehicles/source/catapult/concept.png",
+      "sha256": "259512d42df6211d39c70f9dac4b49d5d44d0d5a87a98434dff73206db3d513f",
+      "bytes": 1892394
+    },
+    {
+      "path": "vehicles/source/catapult/concept-prompt.txt",
+      "sha256": "095cf640ed829b9d6dfb4634d81093666699f99e5518e05b558bee9bccf477e8",
+      "bytes": 2757
+    }
+  ],
+  "input_origin": "Original project catapult turnaround generated with built-in imagegen from the exact saved prompt on 2026-12-01 and selected for modeling by the user. No new image generation was required for this modeling task.",
+  "texture_dependencies": [
+    {
+      "path": "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87",
+      "bytes": 496831,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "creator": "Softmax / Polyworld contributors",
+      "notices": [
+        "LICENSE",
+        "terrain/lvd_buildings/license.md"
+      ],
+      "use": "Shared painted wood and blue faction cloth color tiles; embedded into the runtime GLB.",
+      "modified": false
+    }
+  ],
+  "external_models_rigs_animations_textures": [],
+  "process": [
+    "Authored original low-poly geometry using Blender Python and the Polyworld Blender and building-modeling workflows.",
+    "Built a compact timber chassis, four wheels on two axles, braced supports, a single raised throwing arm with stone, a padded stop, a rope windlass and faction cloth.",
+    "Mapped painted components to the existing building atlas and used original solid-color materials for stone, fittings and rope.",
+    "Preserved editable component geometry in the Blender source and exported the model as a self-contained GLB without reference planes."
+  ],
+  "authoring": {
+    "path": "skills/scripts/modeling_buildings/props/build_catapult.py",
+    "sha256": "603b62c4a5bc25091304110c84e0a9bf271852d552b3c5c88248212ad25efe83",
+    "bytes": 20465,
+    "license": "MIT"
+  },
+  "outputs": [
+    {
+      "path": "vehicles/catapult.glb",
+      "sha256": "757288230353c1d09355702f3d9e0272013ed6cb0378b92a6df6bbc778ae39d5",
+      "bytes": 800576
+    },
+    {
+      "path": "vehicles/source/catapult/catapult.blend",
+      "sha256": "c7abc72807ecd24bb15d0d4f5a662a8f27859f0d214683eac6f651fe356a6e4f",
+      "bytes": 2421248
+    },
+    {
+      "path": "vehicles/source/catapult/build-report.json",
+      "sha256": "2854f3d40677267d795c41e74f4eebcdbf26cec4b956973139695c9d09838fe4",
+      "bytes": 11413
+    }
+  ],
+  "model_state": {
+    "static": true,
+    "animations": [],
+    "game_integration": false,
+    "blender_up": "+Z",
+    "blender_forward": "-Y",
+    "gltf_up": "+Y",
+    "gltf_forward": "+Z",
+    "triangles": 5921,
+    "wheel_count": 4,
+    "chassis_axles": 2,
+    "editable_mechanism_pivots": [
+      "Catapult",
+      "Frame",
+      "Throwing arm pivot",
+      "Winch axle pivot",
+      "Front chassis axle",
+      "Rear chassis axle",
+      "Left front wheel pivot",
+      "Left rear wheel pivot",
+      "Right front wheel pivot",
+      "Right rear wheel pivot"
+    ]
+  }
+}

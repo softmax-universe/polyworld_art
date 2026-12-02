@@ -1,0 +1,5692 @@
+{
+  "format": 1,
+  "source": "Original mechanical rig and procedural animation",
+  "static_inputs": {
+    "vehicles/catapult.glb": "757288230353c1d09355702f3d9e0272013ed6cb0378b92a6df6bbc778ae39d5",
+    "vehicles/source/catapult/catapult.blend": "c7abc72807ecd24bb15d0d4f5a662a8f27859f0d214683eac6f651fe356a6e4f",
+    "skills/scripts/modeling_buildings/props/build_catapult.py": "603b62c4a5bc25091304110c84e0a9bf271852d552b3c5c88248212ad25efe83",
+    "terrain/lvd_buildings/textures/buildings-atlas.png": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87"
+  },
+  "bones": [
+    {
+      "name": "Root",
+      "head": [
+        0,
+        0,
+        0
+      ],
+      "tail": [
+        0,
+        0,
+        0.2
+      ],
+      "parent": null
+    },
+    {
+      "name": "Frame",
+      "head": [
+        0,
+        0,
+        0.6
+      ],
+      "tail": [
+        0,
+        0,
+        0.8
+      ],
+      "parent": "Root"
+    },
+    {
+      "name": "Arm",
+      "head": [
+        0.0,
+        0.0,
+        1.659999966621399
+      ],
+      "tail": [
+        0.25,
+        0.0,
+        1.659999966621399
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Winch",
+      "head": [
+        0.0,
+        0.8500000238418579,
+        1.0399999618530273
+      ],
+      "tail": [
+        0.25,
+        0.8500000238418579,
+        1.0399999618530273
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Wheel_Left_front_wheel",
+      "head": [
+        -0.9200000166893005,
+        -0.8199999928474426,
+        0.4399999976158142
+      ],
+      "tail": [
+        -0.6700000166893005,
+        -0.8199999928474426,
+        0.4399999976158142
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Wheel_Left_rear_wheel",
+      "head": [
+        -0.9200000166893005,
+        0.8199999928474426,
+        0.4399999976158142
+      ],
+      "tail": [
+        -0.6700000166893005,
+        0.8199999928474426,
+        0.4399999976158142
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Wheel_Right_front_wheel",
+      "head": [
+        0.9200000166893005,
+        -0.8199999928474426,
+        0.4399999976158142
+      ],
+      "tail": [
+        1.1700000762939453,
+        -0.8199999928474426,
+        0.4399999976158142
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Wheel_Right_rear_wheel",
+      "head": [
+        0.9200000166893005,
+        0.8199999928474426,
+        0.4399999976158142
+      ],
+      "tail": [
+        1.1700000762939453,
+        0.8199999928474426,
+        0.4399999976158142
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Projectile",
+      "head": [
+        0.0,
+        0.8822047114372253,
+        2.9108192920684814
+      ],
+      "tail": [
+        0.0,
+        0.8822047114372253,
+        3.1608192920684814
+      ],
+      "parent": "Root"
+    },
+    {
+      "name": "Rope0",
+      "head": [
+        0.36500000953674316,
+        0.8500000238418579,
+        1.2300000190734863
+      ],
+      "tail": [
+        0.2199999988079071,
+        0.7300000190734863,
+        1.4199999570846558
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Rope1",
+      "head": [
+        0.2199999988079071,
+        0.7300000190734863,
+        1.4199999570846558
+      ],
+      "tail": [
+        0.10000000149011612,
+        0.6299999952316284,
+        1.659999966621399
+      ],
+      "parent": "Frame"
+    },
+    {
+      "name": "Rope2",
+      "head": [
+        0.10000000149011612,
+        0.6299999952316284,
+        1.659999966621399
+      ],
+      "tail": [
+        0.0,
+        0.574999988079071,
+        1.9769999980926514
+      ],
+      "parent": "Frame"
+    }
+  ],
+  "bone_count": 12,
+  "forward": {
+    "blender": "-Y",
+    "gltf": "+Z"
+  },
+  "geometry": [
+    {
+      "name": "Mirrored longitudinal chassis rails",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Front chassis crossmember",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Rear chassis crossmember",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Central chassis crossmember",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Front axle shaft",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Frame"
+    },
+    {
+      "name": "Front axle bearing",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Front axle bearing.001",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Rear axle shaft",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Frame"
+    },
+    {
+      "name": "Rear axle bearing",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Rear axle bearing.001",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Left front wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "group": "Wheel_Left_front_wheel"
+    },
+    {
+      "name": "Left rear wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "group": "Wheel_Left_rear_wheel"
+    },
+    {
+      "name": "Right front wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "group": "Wheel_Right_front_wheel"
+    },
+    {
+      "name": "Right rear wheel",
+      "triangles": 616,
+      "vertices": 336,
+      "group": "Wheel_Right_rear_wheel"
+    },
+    {
+      "name": "Mirrored front A-frame brace",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored rear A-frame brace",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored central A-frame upright",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Main throwing arm axle",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Arm"
+    },
+    {
+      "name": "Mirrored axle bearing plate",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored axle pin head",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored chassis end strap",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored frame rivet",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored frame rivet.001",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored chassis end strap.001",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored frame rivet.002",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored frame rivet.003",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored outer frame iron strap",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Mirrored outer frame bolt",
+      "triangles": 56,
+      "vertices": 32,
+      "group": "Frame"
+    },
+    {
+      "name": "Single raised throwing arm",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Arm"
+    },
+    {
+      "name": "Arm spoon-neck iron collar",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Arm"
+    },
+    {
+      "name": "Arm collar rivet",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Arm"
+    },
+    {
+      "name": "Arm collar rivet.001",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Arm"
+    },
+    {
+      "name": "Open wooden throwing spoon",
+      "triangles": 214,
+      "vertices": 109,
+      "group": "Arm"
+    },
+    {
+      "name": "Removable stone projectile",
+      "triangles": 80,
+      "vertices": 42,
+      "group": "Projectile"
+    },
+    {
+      "name": "Front wooden stop beam",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Blue padded arm stop",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Frame"
+    },
+    {
+      "name": "Stop padding rope binding",
+      "triangles": 126,
+      "vertices": 65,
+      "group": "Frame"
+    },
+    {
+      "name": "Stop padding rope binding.001",
+      "triangles": 126,
+      "vertices": 65,
+      "group": "Frame"
+    },
+    {
+      "name": "Front stop vertical support",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Front stop vertical support.001",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Gold-edged faction banner",
+      "triangles": 24,
+      "vertices": 14,
+      "group": "Frame"
+    },
+    {
+      "name": "Blue banner cloth",
+      "triangles": 5,
+      "vertices": 7,
+      "group": "Frame"
+    },
+    {
+      "name": "Gold banner diamond",
+      "triangles": 4,
+      "vertices": 5,
+      "group": "Frame"
+    },
+    {
+      "name": "Rear winch bearing post",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Rear winch bearing post.001",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Winch cross shaft",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Winch"
+    },
+    {
+      "name": "Wooden winch drum",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Winch"
+    },
+    {
+      "name": "Winch drum flange",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Winch"
+    },
+    {
+      "name": "Winch drum flange.001",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Winch"
+    },
+    {
+      "name": "Continuous rope wrapped on drum",
+      "triangles": 846,
+      "vertices": 425,
+      "group": "Winch"
+    },
+    {
+      "name": "Winch rope to throwing arm",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Rope"
+    },
+    {
+      "name": "Arm rope anchor collar",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Arm"
+    },
+    {
+      "name": "Rear toothed winch ratchet",
+      "triangles": 220,
+      "vertices": 112,
+      "group": "Winch"
+    },
+    {
+      "name": "Ratchet bolt",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Winch"
+    },
+    {
+      "name": "Ratchet pawl",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Frame"
+    },
+    {
+      "name": "Winch crank offset",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Winch"
+    },
+    {
+      "name": "Crank handgrip spindle",
+      "triangles": 44,
+      "vertices": 24,
+      "group": "Winch"
+    },
+    {
+      "name": "Wooden crank handgrip",
+      "triangles": 28,
+      "vertices": 16,
+      "group": "Winch"
+    }
+  ],
+  "clips": [
+    {
+      "name": "Move_Loop",
+      "duration": 2.0,
+      "fps": 30,
+      "samples": 61,
+      "loop": true,
+      "hold_last_frame": false,
+      "root_motion": false,
+      "frame_samples": [
+        {
+          "frame": 0,
+          "time": 0.0,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 1,
+          "time": 0.03333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 2,
+          "time": 0.06666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 3,
+          "time": 0.1,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 4,
+          "time": 0.13333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 5,
+          "time": 0.16666666666666666,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 7,
+          "time": 0.23333333333333334,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 8,
+          "time": 0.26666666666666666,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 9,
+          "time": 0.3,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 10,
+          "time": 0.3333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 11,
+          "time": 0.36666666666666664,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 12,
+          "time": 0.4,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 13,
+          "time": 0.43333333333333335,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 14,
+          "time": 0.4666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 16,
+          "time": 0.5333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 17,
+          "time": 0.5666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 18,
+          "time": 0.6,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 19,
+          "time": 0.6333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 20,
+          "time": 0.6666666666666666,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 21,
+          "time": 0.7,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 22,
+          "time": 0.7333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 23,
+          "time": 0.7666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 25,
+          "time": 0.8333333333333334,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 26,
+          "time": 0.8666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 27,
+          "time": 0.9,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 28,
+          "time": 0.9333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 29,
+          "time": 0.9666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 30,
+          "time": 1.0,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 31,
+          "time": 1.0333333333333334,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 32,
+          "time": 1.0666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 33,
+          "time": 1.1,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 34,
+          "time": 1.1333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 35,
+          "time": 1.1666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 36,
+          "time": 1.2,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 37,
+          "time": 1.2333333333333334,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 38,
+          "time": 1.2666666666666666,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 39,
+          "time": 1.3,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 40,
+          "time": 1.3333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 41,
+          "time": 1.3666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 42,
+          "time": 1.4,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 43,
+          "time": 1.4333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 44,
+          "time": 1.4666666666666666,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 45,
+          "time": 1.5,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 46,
+          "time": 1.5333333333333334,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 47,
+          "time": 1.5666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 48,
+          "time": 1.6,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 49,
+          "time": 1.6333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 50,
+          "time": 1.6666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 51,
+          "time": 1.7,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 52,
+          "time": 1.7333333333333334,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 53,
+          "time": 1.7666666666666666,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 54,
+          "time": 1.8,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 55,
+          "time": 1.8333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 56,
+          "time": 1.8666666666666667,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 57,
+          "time": 1.9,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 58,
+          "time": 1.9333333333333333,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 59,
+          "time": 1.9666666666666666,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 60,
+          "time": 2.0,
+          "arm_angle": 0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        }
+      ]
+    },
+    {
+      "name": "Fire",
+      "duration": 2.6,
+      "fps": 30,
+      "samples": 79,
+      "loop": false,
+      "hold_last_frame": true,
+      "root_motion": false,
+      "frame_samples": [
+        {
+          "frame": 0,
+          "time": 0.0,
+          "arm_angle": -0.0,
+          "winch_angle": 0.0,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2199999988079071,
+              0.7300000190734863,
+              1.4199999570846558
+            ],
+            [
+              0.10000000149011612,
+              0.6299999952316284,
+              1.659999966621399
+            ],
+            [
+              0.0,
+              0.574999988079071,
+              1.9769999980926514
+            ]
+          ],
+          "rope_length": 0.8907164027453714,
+          "projectile_center": [
+            0.0,
+            0.8822047114372253,
+            2.9108192920684814
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 1,
+          "time": 0.03333333333333333,
+          "arm_angle": -0.004447357501378144,
+          "winch_angle": -0.013577571034300252,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22001683712005615,
+              0.7304298877716064,
+              1.419204831123352
+            ],
+            [
+              0.1000092625617981,
+              0.630882978439331,
+              1.6583836078643799
+            ],
+            [
+              0.0,
+              0.5764041543006897,
+              1.9744396209716797
+            ]
+          ],
+          "rope_length": 0.8881366642488544,
+          "projectile_center": [
+            0.0,
+            0.8877589702606201,
+            2.9068832397460938
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 2,
+          "time": 0.06666666666666667,
+          "arm_angle": -0.016962014656418965,
+          "winch_angle": -0.05177117420042822,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.220066636800766,
+              0.7316226363182068,
+              1.4169533252716064
+            ],
+            [
+              0.1000378206372261,
+              0.6333311200141907,
+              1.6538100242614746
+            ],
+            [
+              0.0,
+              0.5802940130233765,
+              1.9672017097473145
+            ]
+          ],
+          "rope_length": 0.8808798796472901,
+          "projectile_center": [
+            0.0,
+            0.903293251991272,
+            2.8956761360168457
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 3,
+          "time": 0.1,
+          "arm_angle": -0.03630284844148206,
+          "winch_angle": -0.11074899321092782,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.220150887966156,
+              0.7334169149398804,
+              1.4134334325790405
+            ],
+            [
+              0.10008951276540756,
+              0.6370081901550293,
+              1.6466683149337769
+            ],
+            [
+              0.0,
+              0.5861266255378723,
+              1.9559216499328613
+            ]
+          ],
+          "rope_length": 0.8696740940352952,
+          "projectile_center": [
+            0.0,
+            0.9270217418670654,
+            2.8779757022857666
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 4,
+          "time": 0.13333333333333333,
+          "arm_angle": -0.061228735832927005,
+          "winch_angle": -0.18663559916588873,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22027313709259033,
+              0.7356409430503845,
+              1.408826231956482
+            ],
+            [
+              0.10017043352127075,
+              0.6415544152259827,
+              1.637336254119873
+            ],
+            [
+              0.0,
+              0.5933198928833008,
+              1.9412214756011963
+            ]
+          ],
+          "rope_length": 0.8552556389038526,
+          "projectile_center": [
+            0.0,
+            0.9570897817611694,
+            2.8544929027557373
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 5,
+          "time": 0.16666666666666666,
+          "arm_angle": -0.09049855380711337,
+          "winch_angle": -0.2755009445858275,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22043776512145996,
+              0.7381241917610168,
+              1.4033163785934448
+            ],
+            [
+              0.1002875417470932,
+              0.6466134190559387,
+              1.62619948387146
+            ],
+            [
+              0.0,
+              0.6012958288192749,
+              1.9237371683120728
+            ]
+          ],
+          "rope_length": 0.8383712232740642,
+          "projectile_center": [
+            0.0,
+            0.9916372299194336,
+            2.8259713649749756
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 6,
+          "time": 0.2,
+          "arm_angle": -0.12287117934040083,
+          "winch_angle": -0.3733687537758116,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2206486016511917,
+              0.74070805311203,
+              1.3971003293991089
+            ],
+            [
+              0.10044737160205841,
+              0.651853084564209,
+              1.6136656999588013
+            ],
+            [
+              0.0,
+              0.6095172166824341,
+              1.9041367769241333
+            ]
+          ],
+          "rope_length": 0.8197763395279672,
+          "projectile_center": [
+            0.0,
+            1.0288567543029785,
+            2.793264389038086
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 7,
+          "time": 0.23333333333333334,
+          "arm_angle": -0.15710548940914884,
+          "winch_angle": -0.4762389623154614,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22090750932693481,
+              0.7432533502578735,
+              1.390391230583191
+            ],
+            [
+              0.1006544828414917,
+              0.6569833755493164,
+              1.6001745462417603
+            ],
+            [
+              0.0,
+              0.617516279220581,
+              1.8831313848495483
+            ]
+          ],
+          "rope_length": 0.8002309999054338,
+          "projectile_center": [
+            0.0,
+            1.0670428276062012,
+            2.757384777069092
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 8,
+          "time": 0.26666666666666666,
+          "arm_angle": -0.19196036098971705,
+          "winch_angle": -0.5801378667453548,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22121290862560272,
+              0.7456461787223816,
+              1.3834223747253418
+            ],
+            [
+              0.10090988874435425,
+              0.6617689728736877,
+              1.5862010717391968
+            ],
+            [
+              0.0,
+              0.6249168515205383,
+              1.8614767789840698
+            ]
+          ],
+          "rope_length": 0.780490208063754,
+          "projectile_center": [
+            0.0,
+            1.1046361923217773,
+            2.719534158706665
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 9,
+          "time": 0.3,
+          "arm_angle": -0.2261946710584651,
+          "winch_angle": -0.6811763135931663,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22155806422233582,
+              0.7478010654449463,
+              1.3764469623565674
+            ],
+            [
+              0.10120925307273865,
+              0.6660363078117371,
+              1.5722547769546509
+            ],
+            [
+              0.0,
+              0.6314467191696167,
+              1.8399693965911865
+            ]
+          ],
+          "rope_length": 0.7612929031626698,
+          "projectile_center": [
+            0.0,
+            1.1402543783187866,
+            2.6811041831970215
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 10,
+          "time": 0.3333333333333333,
+          "arm_angle": -0.2585672965917525,
+          "winch_angle": -0.7756178995341849,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22192978858947754,
+              0.7496609687805176,
+              1.3697361946105957
+            ],
+            [
+              0.10154124349355698,
+              0.6696749329566956,
+              1.5588760375976562
+            ],
+            [
+              0.0,
+              0.6369409561157227,
+              1.819437026977539
+            ]
+          ],
+          "rope_length": 0.7433490018338763,
+          "projectile_center": [
+            0.0,
+            1.1727070808410645,
+            2.643662691116333
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 11,
+          "time": 0.36666666666666664,
+          "arm_angle": -0.28783711456593886,
+          "winch_angle": -0.8599295388022778,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22230735421180725,
+              0.7511945962905884,
+              1.3635765314102173
+            ],
+            [
+              0.10188643634319305,
+              0.6726319789886475,
+              1.5466289520263672
+            ],
+            [
+              0.0,
+              0.6413341760635376,
+              1.8007283210754395
+            ]
+          ],
+          "rope_length": 0.7273297903729387,
+          "projectile_center": [
+            0.0,
+            1.200992226600647,
+            2.608921527862549
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 12,
+          "time": 0.4,
+          "arm_angle": -0.3127630019573839,
+          "winch_angle": -0.9308105739150904,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22266247868537903,
+              0.752390444278717,
+              1.358264684677124
+            ],
+            [
+              0.10221707820892334,
+              0.6749008893966675,
+              1.5360926389694214
+            ],
+            [
+              0.0,
+              0.6446424126625061,
+              1.7847003936767578
+            ]
+          ],
+          "rope_length": 0.7138623937015043,
+          "projectile_center": [
+            0.0,
+            1.2242693901062012,
+            2.5786938667297363
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 13,
+          "time": 0.43333333333333335,
+          "arm_angle": -0.33210383574244695,
+          "winch_angle": -0.9851650370199229,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22296079993247986,
+              0.7532490491867065,
+              1.3541024923324585
+            ],
+            [
+              0.1024986207485199,
+              0.676503598690033,
+              1.5278528928756714
+            ],
+            [
+              0.0,
+              0.6469335556030273,
+              1.772209644317627
+            ]
+          ],
+          "rope_length": 0.7035350457115861,
+          "projectile_center": [
+            0.0,
+            1.2418076992034912,
+            2.554844856262207
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 14,
+          "time": 0.4666666666666667,
+          "arm_angle": -0.34461849289748775,
+          "winch_angle": -1.0200095640242794,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22316497564315796,
+              0.7537726759910583,
+              1.3513911962509155
+            ],
+            [
+              0.10269305109977722,
+              0.6774672269821167,
+              1.5224928855895996
+            ],
+            [
+              0.0,
+              0.6482870578765869,
+              1.7641050815582275
+            ]
+          ],
+          "rope_length": 0.6969145855807584,
+          "projectile_center": [
+            0.0,
+            1.2529088258743286,
+            2.5392343997955322
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 15,
+          "time": 0.5,
+          "arm_angle": -0.3490658503988659,
+          "winch_angle": -1.0323272301366022,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2232396900653839,
+              0.7539527416229248,
+              1.3504245281219482
+            ],
+            [
+              0.1027645394206047,
+              0.6777957677841187,
+              1.5205830335617065
+            ],
+            [
+              0.0,
+              0.6487436294555664,
+              1.761221170425415
+            ]
+          ],
+          "rope_length": 0.694574229019417,
+          "projectile_center": [
+            0.0,
+            1.2568066120147705,
+            2.53365421295166
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 16,
+          "time": 0.5333333333333333,
+          "arm_angle": -0.3490658503988659,
+          "winch_angle": -1.0323272301366022,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2232396900653839,
+              0.7539527416229248,
+              1.3504245281219482
+            ],
+            [
+              0.1027645394206047,
+              0.6777957677841187,
+              1.5205830335617065
+            ],
+            [
+              0.0,
+              0.6487436294555664,
+              1.761221170425415
+            ]
+          ],
+          "rope_length": 0.694574229019417,
+          "projectile_center": [
+            0.0,
+            1.2568066120147705,
+            2.53365421295166
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 17,
+          "time": 0.5666666666666667,
+          "arm_angle": -0.3490658503988659,
+          "winch_angle": -1.0323272301366022,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2232396900653839,
+              0.7539527416229248,
+              1.3504245281219482
+            ],
+            [
+              0.1027645394206047,
+              0.6777957677841187,
+              1.5205830335617065
+            ],
+            [
+              0.0,
+              0.6487436294555664,
+              1.761221170425415
+            ]
+          ],
+          "rope_length": 0.694574229019417,
+          "projectile_center": [
+            0.0,
+            1.2568066120147705,
+            2.53365421295166
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 18,
+          "time": 0.6,
+          "arm_angle": -0.3490658503988659,
+          "winch_angle": -1.0323272301366022,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2232396900653839,
+              0.7539527416229248,
+              1.3504245281219482
+            ],
+            [
+              0.1027645394206047,
+              0.6777957677841187,
+              1.5205830335617065
+            ],
+            [
+              0.0,
+              0.6487436294555664,
+              1.761221170425415
+            ]
+          ],
+          "rope_length": 0.694574229019417,
+          "projectile_center": [
+            0.0,
+            1.2568066120147705,
+            2.53365421295166
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 19,
+          "time": 0.6333333333333333,
+          "arm_angle": -0.3490658503988659,
+          "winch_angle": -1.0323272301366022,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2232396900653839,
+              0.7539527416229248,
+              1.3504245281219482
+            ],
+            [
+              0.1027645394206047,
+              0.6777957677841187,
+              1.5205830335617065
+            ],
+            [
+              0.0,
+              0.6487436294555664,
+              1.761221170425415
+            ]
+          ],
+          "rope_length": 0.694574229019417,
+          "projectile_center": [
+            0.0,
+            1.2568066120147705,
+            2.53365421295166
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 20,
+          "time": 0.6666666666666666,
+          "arm_angle": -0.32951816277652946,
+          "winch_angle": -0.9779320124771399,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22291971743106842,
+              0.7531377077102661,
+              1.354660987854004
+            ],
+            [
+              0.10245966166257858,
+              0.6762973070144653,
+              1.528957724571228
+            ],
+            [
+              0.0,
+              0.646641194820404,
+              1.773882269859314
+            ]
+          ],
+          "rope_length": 0.7049093203747149,
+          "projectile_center": [
+            0.0,
+            1.2394896745681763,
+            2.5580532550811768
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 21,
+          "time": 0.7,
+          "arm_angle": -0.27087509990952,
+          "winch_angle": -0.811204664670349,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22208355367183685,
+              0.7503229379653931,
+              1.3671565055847168
+            ],
+            [
+              0.10168095678091049,
+              0.6709569096565247,
+              1.5537430047988892
+            ],
+            [
+              0.0,
+              0.6388550400733948,
+              1.8115856647491455
+            ]
+          ],
+          "rope_length": 0.7365875164580051,
+          "projectile_center": [
+            0.0,
+            1.1847248077392578,
+            2.629154920578003
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 22,
+          "time": 0.7333333333333333,
+          "arm_angle": -0.17313666179783768,
+          "winch_angle": -0.5241420580714738,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2210424840450287,
+              0.7443788647651672,
+              1.3872030973434448
+            ],
+            [
+              0.10076607763767242,
+              0.6592395305633545,
+              1.5937767028808594
+            ],
+            [
+              0.0,
+              0.621013879776001,
+              1.8732037544250488
+            ]
+          ],
+          "rope_length": 0.7911294117117914,
+          "projectile_center": [
+            0.0,
+            1.0844974517822266,
+            2.740138530731201
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 23,
+          "time": 0.7666666666666667,
+          "arm_angle": -0.036302848441481905,
+          "winch_angle": -0.11074899321092782,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.220150887966156,
+              0.7334169149398804,
+              1.4134334325790405
+            ],
+            [
+              0.10008951276540756,
+              0.6370081901550293,
+              1.6466683149337769
+            ],
+            [
+              0.0,
+              0.5861266255378723,
+              1.9559216499328613
+            ]
+          ],
+          "rope_length": 0.8696740940352952,
+          "projectile_center": [
+            0.0,
+            0.9270217418670654,
+            2.8779757022857666
+          ],
+          "projectile_released": false,
+          "projectile_landed": false
+        },
+        {
+          "frame": 24,
+          "time": 0.8,
+          "arm_angle": 0.1396263401595464,
+          "winch_angle": 0.4258381592831937,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.21967081725597382,
+              0.714952290058136,
+              1.4435784816741943
+            ],
+            [
+              0.0999148041009903,
+              0.598919153213501,
+              1.7081773281097412
+            ],
+            [
+              0.0,
+              0.5252862572669983,
+              2.0539395809173584
+            ]
+          ],
+          "rope_length": 0.9716256530091782,
+          "projectile_center": [
+            0.0,
+            0.6995388269424438,
+            3.021425485610962
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 25,
+          "time": 0.8333333333333334,
+          "arm_angle": 0.3101032163829112,
+          "winch_angle": 0.937306696053292,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.21967117488384247,
+              0.6927735805511475,
+              1.4684282541275024
+            ],
+            [
+              0.10021831095218658,
+              0.5527603030204773,
+              1.7595150470733643
+            ],
+            [
+              0.0,
+              0.45083898305892944,
+              2.1373450756073
+            ]
+          ],
+          "rope_length": 1.068804674995497,
+          "projectile_center": [
+            0.0,
+            0.4334115982055664,
+            3.152719259262085
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 26,
+          "time": 0.8666666666666667,
+          "arm_angle": 0.43058009260627594,
+          "winch_angle": 1.287613361174174,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.21985802054405212,
+              0.6748809218406677,
+              1.4831228256225586
+            ],
+            [
+              0.10061752051115036,
+              0.5153571367263794,
+              1.7902075052261353
+            ],
+            [
+              0.0,
+              0.3902009129524231,
+              2.1880693435668945
+            ]
+          ],
+          "rope_length": 1.1353629413684645,
+          "projectile_center": [
+            0.0,
+            0.16728436946868896,
+            3.2731127738952637
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 27,
+          "time": 0.9,
+          "arm_angle": 0.5010569688296408,
+          "winch_angle": 1.4867898228405134,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22002148628234863,
+              0.6636782884597778,
+              1.4905434846878052
+            ],
+            [
+              0.10090368986129761,
+              0.49188700318336487,
+              1.805835485458374
+            ],
+            [
+              0.0,
+              0.35204654932022095,
+              2.214235782623291
+            ]
+          ],
+          "rope_length": 1.173206469085069,
+          "projectile_center": [
+            0.0,
+            -0.0988427996635437,
+            3.382606267929077
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 28,
+          "time": 0.9333333333333333,
+          "arm_angle": 0.5546401455841065,
+          "winch_angle": 1.6349633211387722,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22016829252243042,
+              0.6548401713371277,
+              1.4955824613571167
+            ],
+            [
+              0.10114291310310364,
+              0.473347008228302,
+              1.816514492034912
+            ],
+            [
+              0.0,
+              0.3218576908111572,
+              2.232295036315918
+            ]
+          ],
+          "rope_length": 1.2013594337617381,
+          "projectile_center": [
+            0.0,
+            -0.3649700880050659,
+            3.4812002182006836
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 29,
+          "time": 0.9666666666666667,
+          "arm_angle": 0.6232307977223048,
+          "winch_angle": 1.8201492659341216,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22038127481937408,
+              0.6431673765182495,
+              1.5012530088424683
+            ],
+            [
+              0.10147307068109512,
+              0.44883158802986145,
+              1.8286210298538208
+            ],
+            [
+              0.0,
+              0.2818775177001953,
+              2.2530083656311035
+            ]
+          ],
+          "rope_length": 1.2365447632728546,
+          "projectile_center": [
+            0.0,
+            -0.6310971975326538,
+            3.5688939094543457
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 30,
+          "time": 1.0,
+          "arm_angle": 0.7050212367265332,
+          "winch_angle": 2.033848687589383,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22066780924797058,
+              0.6287936568260193,
+              1.5068440437316895
+            ],
+            [
+              0.10189762711524963,
+              0.4186014235019684,
+              1.8406983613967896
+            ],
+            [
+              0.0,
+              0.23248684406280518,
+              2.274055242538452
+            ]
+          ],
+          "rope_length": 1.2771476533873543,
+          "projectile_center": [
+            0.0,
+            -0.8972244262695312,
+            3.6456875801086426
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 31,
+          "time": 1.0333333333333334,
+          "arm_angle": 0.7982037740790887,
+          "winch_angle": 2.26708606061524,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.221032053232193,
+              0.611935019493103,
+              1.5116262435913086
+            ],
+            [
+              0.10241693258285522,
+              0.38308820128440857,
+              1.8512442111968994
+            ],
+            [
+              0.0,
+              0.17434191703796387,
+              2.2930235862731934
+            ]
+          ],
+          "rope_length": 1.321462754262267,
+          "projectile_center": [
+            0.0,
+            -1.1633516550064087,
+            3.711580991744995
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 32,
+          "time": 1.0666666666666667,
+          "arm_angle": 0.9009707212622673,
+          "winch_angle": 2.5106885130043537,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.2214745283126831,
+              0.5929195880889893,
+              1.5149030685424805
+            ],
+            [
+              0.10302790999412537,
+              0.34295934438705444,
+              1.8588134050369263
+            ],
+            [
+              0.0,
+              0.1084824800491333,
+              2.3075690269470215
+            ]
+          ],
+          "rope_length": 1.3677472202161987,
+          "projectile_center": [
+            0.0,
+            -1.4294790029525757,
+            3.7665746212005615
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 33,
+          "time": 1.1,
+          "arm_angle": 1.0115143897583674,
+          "winch_angle": 2.7556117568941367,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22199249267578125,
+              0.5722009539604187,
+              1.516060709953308
+            ],
+            [
+              0.10372450202703476,
+              0.2991463243961334,
+              1.8621212244033813
+            ],
+            [
+              0.0,
+              0.036381423473358154,
+              2.3155839443206787
+            ]
+          ],
+          "rope_length": 1.4142826365552574,
+          "projectile_center": [
+            0.0,
+            -1.6956061124801636,
+            3.810668468475342
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 34,
+          "time": 1.1333333333333333,
+          "arm_angle": 1.1280270910496841,
+          "winch_angle": 2.9933214411789453,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.22258061170578003,
+              0.5503500699996948,
+              1.514617919921875
+            ],
+            [
+              0.10449832677841187,
+              0.25282928347587585,
+              1.8601490259170532
+            ],
+            [
+              0.0,
+              -0.040076494216918945,
+              2.315368413925171
+            ]
+          ],
+          "rope_length": 1.459447476569371,
+          "projectile_center": [
+            0.0,
+            -1.9617332220077515,
+            3.8438620567321777
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 35,
+          "time": 1.1666666666666667,
+          "arm_angle": 1.2487011366185168,
+          "winch_angle": 3.219768520289829,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.21980321407318115,
+              0.5066207051277161,
+              1.5258605480194092
+            ],
+            [
+              0.10713165998458862,
+              0.2034807801246643,
+              1.846737027168274
+            ],
+            [
+              0.0,
+              -0.11867916584014893,
+              2.3057780265808105
+            ]
+          ],
+          "rope_length": 1.502472421600439,
+          "projectile_center": [
+            0.0,
+            -2.227860450744629,
+            3.8661556243896484
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 36,
+          "time": 1.2,
+          "arm_angle": 1.3717288379471602,
+          "winch_angle": 3.4325442265183694,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.19356925785541534,
+              0.33596864342689514,
+              1.6369831562042236
+            ],
+            [
+              0.12175298482179642,
+              0.15771856904029846,
+              1.8069827556610107
+            ],
+            [
+              0.0,
+              -0.19703064858913422,
+              2.286332845687866
+            ]
+          ],
+          "rope_length": 1.5428998057838617,
+          "projectile_center": [
+            0.0,
+            -2.493987560272217,
+            3.877549171447754
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 37,
+          "time": 1.2333333333333334,
+          "arm_angle": 1.4953025065179129,
+          "winch_angle": 3.595951049413646,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.15985096991062164,
+              0.15959112346172333,
+              1.7730458974838257
+            ],
+            [
+              0.13957521319389343,
+              0.13923656940460205,
+              1.7892500162124634
+            ],
+            [
+              0.0,
+              -0.27272936701774597,
+              2.2572710514068604
+            ]
+          ],
+          "rope_length": 1.5739471021339642,
+          "projectile_center": [
+            0.0,
+            -2.7601146697998047,
+            3.8780431747436523
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 38,
+          "time": 1.2666666666666666,
+          "arm_angle": 1.6176144538130701,
+          "winch_angle": 3.810121088059091,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.14838360249996185,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1458524465560913,
+              0.1262177973985672,
+              1.8020178079605103
+            ],
+            [
+              0.0,
+              -0.3435632884502411,
+              2.219533920288086
+            ]
+          ],
+          "rope_length": 1.6146394094765988,
+          "projectile_center": [
+            0.0,
+            -3.026242256164551,
+            3.8676366806030273
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 39,
+          "time": 1.3,
+          "arm_angle": 1.7368569913149308,
+          "winch_angle": 3.814418774397227,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.148498997092247,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1457747370004654,
+              0.10842710733413696,
+              1.8160241842269897
+            ],
+            [
+              0.0,
+              -0.40768569707870483,
+              2.1746904850006104
+            ]
+          ],
+          "rope_length": 1.6154559698808446,
+          "projectile_center": [
+            0.0,
+            -3.2923693656921387,
+            3.846330165863037
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 40,
+          "time": 1.3333333333333333,
+          "arm_angle": 1.8512224305057905,
+          "winch_angle": 3.9256533860286735,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.15144218504428864,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1437930315732956,
+              0.08991384506225586,
+              1.827378273010254
+            ],
+            [
+              0.0,
+              -0.46375715732574463,
+              2.1248044967651367
+            ]
+          ],
+          "rope_length": 1.6365905460908194,
+          "projectile_center": [
+            0.0,
+            -3.5584969520568848,
+            3.8141238689422607
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 41,
+          "time": 1.3666666666666667,
+          "arm_angle": 1.9589030828679475,
+          "winch_angle": 4.029947969467335,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.15412825345993042,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.14198443293571472,
+              0.07140448689460754,
+              1.8360720872879028
+            ],
+            [
+              0.0,
+              -0.5110248327255249,
+              2.0722711086273193
+            ]
+          ],
+          "rope_length": 1.656406516944165,
+          "projectile_center": [
+            0.0,
+            -3.8246235847473145,
+            3.771017551422119
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 42,
+          "time": 1.4,
+          "arm_angle": 2.058091259883697,
+          "winch_angle": 4.12537327500997,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.15652596950531006,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.14037001132965088,
+              0.05361786112189293,
+              1.8422775268554688
+            ],
+            [
+              0.0,
+              -0.5493385791778564,
+              2.0196402072906494
+            ]
+          ],
+          "rope_length": 1.6745373249972657,
+          "projectile_center": [
+            0.0,
+            -4.0907511711120605,
+            3.7170114517211914
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 43,
+          "time": 1.4333333333333333,
+          "arm_angle": 2.146979273035337,
+          "winch_angle": 4.210163388833898,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.15861012041568756,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13896672427654266,
+              0.03722520172595978,
+              1.8463176488876343
+            ],
+            [
+              0.0,
+              -0.5790955424308777,
+              1.9694550037384033
+            ]
+          ],
+          "rope_length": 1.6906474466238122,
+          "projectile_center": [
+            0.0,
+            -4.356878280639648,
+            3.6521048545837402
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 44,
+          "time": 1.4666666666666666,
+          "arm_angle": 2.223759433805165,
+          "winch_angle": 4.282715120188525,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.16035990417003632,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1377885639667511,
+              0.022824112325906754,
+              1.8486241102218628
+            ],
+            [
+              0.0,
+              -0.6011260747909546,
+              1.924124002456665
+            ]
+          ],
+          "rope_length": 1.7044322755811914,
+          "projectile_center": [
+            0.0,
+            -4.623005390167236,
+            3.576298952102661
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 45,
+          "time": 1.5,
+          "arm_angle": 2.286624053675477,
+          "winch_angle": 4.341563072026565,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.16175703704357147,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1368478536605835,
+              0.010929025709629059,
+              1.8496853113174438
+            ],
+            [
+              0.0,
+              -0.6165318489074707,
+              1.8858375549316406
+            ]
+          ],
+          "rope_length": 1.7156133864304188,
+          "projectile_center": [
+            0.0,
+            -4.889132499694824,
+            3.4895925521850586
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 46,
+          "time": 1.5333333333333334,
+          "arm_angle": 2.3337654441285705,
+          "winch_angle": 4.385325282318739,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1627834439277649,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13615675270557404,
+              0.001978248357772827,
+              1.849989652633667
+            ],
+            [
+              0.0,
+              -0.6264891624450684,
+              1.8565335273742676
+            ]
+          ],
+          "rope_length": 1.7239282063859318,
+          "projectile_center": [
+            0.0,
+            -5.15526008605957,
+            3.391986131668091
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 47,
+          "time": 1.5666666666666667,
+          "arm_angle": 2.3633759166467416,
+          "winch_angle": 4.412639961866511,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1634187251329422,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13572895526885986,
+              -0.003647550940513611,
+              1.84996497631073
+            ],
+            [
+              0.0,
+              -0.6320330500602722,
+              1.8378992080688477
+            ]
+          ],
+          "rope_length": 1.7291179955000087,
+          "projectile_center": [
+            0.0,
+            -5.42138671875,
+            3.283479690551758
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 48,
+          "time": 1.6,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -5.687514305114746,
+            3.1640732288360596
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 49,
+          "time": 1.6333333333333333,
+          "arm_angle": 2.3709427842621635,
+          "winch_angle": 4.419598106520951,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.16357991099357605,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13562043011188507,
+              -0.005084909498691559,
+              1.8499319553375244
+            ],
+            [
+              0.0,
+              -0.6333611011505127,
+              1.8331115245819092
+            ]
+          ],
+          "rope_length": 1.730440042984352,
+          "projectile_center": [
+            0.0,
+            -5.953641414642334,
+            3.033766746520996
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 50,
+          "time": 1.6666666666666667,
+          "arm_angle": 2.363945746700261,
+          "winch_angle": 4.413164729364239,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.16343089938163757,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13572078943252563,
+              -0.003755781799554825,
+              1.849962830543518
+            ],
+            [
+              0.0,
+              -0.6321344375610352,
+              1.8375390768051147
+            ]
+          ],
+          "rope_length": 1.7292177013245769,
+          "projectile_center": [
+            0.0,
+            -6.219768524169922,
+            2.8925602436065674
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 51,
+          "time": 1.7,
+          "arm_angle": 2.355548498906628,
+          "winch_angle": 4.405433278906725,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.16325151920318604,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13584159314632416,
+              -0.002160400152206421,
+              1.8499877452850342
+            ],
+            [
+              0.0,
+              -0.6306213140487671,
+              1.8428412675857544
+            ]
+          ],
+          "rope_length": 1.7277487257376491,
+          "projectile_center": [
+            0.0,
+            -6.48589563369751,
+            2.7404537200927734
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 52,
+          "time": 1.7333333333333334,
+          "arm_angle": 2.349221567295867,
+          "winch_angle": 4.399600182332985,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1631159633398056,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13593284785747528,
+              -0.0009583979845046997,
+              1.8499975204467773
+            ],
+            [
+              0.0,
+              -0.6294518113136292,
+              1.8468272686004639
+            ]
+          ],
+          "rope_length": 1.7266404373886386,
+          "projectile_center": [
+            0.0,
+            -6.752023220062256,
+            2.5774478912353516
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 53,
+          "time": 1.7666666666666666,
+          "arm_angle": 2.347579830435117,
+          "winch_angle": 4.3980853437024265,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.16308072209358215,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1359565407037735,
+              -0.0006465315818786621,
+              1.8499988317489624
+            ],
+            [
+              0.0,
+              -0.6291441917419434,
+              1.8478602170944214
+            ]
+          ],
+          "rope_length": 1.7263526180488324,
+          "projectile_center": [
+            0.0,
+            -7.0181498527526855,
+            2.4035415649414062
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 54,
+          "time": 1.8,
+          "arm_angle": 2.3513018072011675,
+          "winch_angle": 4.40151844508113,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1631605625152588,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1359027922153473,
+              -0.001353725790977478,
+              1.8499951362609863
+            ],
+            [
+              0.0,
+              -0.6298390626907349,
+              1.8455171585083008
+            ]
+          ],
+          "rope_length": 1.7270049073107863,
+          "projectile_center": [
+            0.0,
+            -7.284277439117432,
+            2.2187352180480957
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 55,
+          "time": 1.8333333333333333,
+          "arm_angle": 2.358849229461583,
+          "winch_angle": 4.40847344104603,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1633220911026001,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.1357940435409546,
+              -0.002787623554468155,
+              1.8499795198440552
+            ],
+            [
+              0.0,
+              -0.631221354007721,
+              1.8407583236694336
+            ]
+          ],
+          "rope_length": 1.7283263565441171,
+          "projectile_center": [
+            0.0,
+            -7.550404071807861,
+            2.02302885055542
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 56,
+          "time": 1.8666666666666667,
+          "arm_angle": 2.3671027980173096,
+          "winch_angle": 4.416068669363722,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1634981781244278,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13567547500133514,
+              -0.004355505108833313,
+              1.8499500751495361
+            ],
+            [
+              0.0,
+              -0.6326917409896851,
+              1.8355424404144287
+            ]
+          ],
+          "rope_length": 1.7297694499244787,
+          "projectile_center": [
+            0.0,
+            -7.816532611846924,
+            1.816422462463379
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 57,
+          "time": 1.9,
+          "arm_angle": 2.372651368122912,
+          "winch_angle": 4.421168365137714,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.16361624002456665,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13559599220752716,
+              -0.00540938600897789,
+              1.8499228954315186
+            ],
+            [
+              0.0,
+              -0.6336560249328613,
+              1.8320292234420776
+            ]
+          ],
+          "rope_length": 1.7307383921215371,
+          "projectile_center": [
+            0.0,
+            -8.082658767700195,
+            1.5989160537719727
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 58,
+          "time": 1.9333333333333333,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -8.348785400390625,
+            1.3705096244812012
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 59,
+          "time": 1.9666666666666666,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -8.614912986755371,
+            1.1312031745910645
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 60,
+          "time": 2.0,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -8.881040573120117,
+            0.8809976577758789
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 61,
+          "time": 2.033333333333333,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.147167205810547,
+            0.6198911666870117
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 62,
+          "time": 2.066666666666667,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.413294792175293,
+            0.3478846549987793
+          ],
+          "projectile_released": true,
+          "projectile_landed": false
+        },
+        {
+          "frame": 63,
+          "time": 2.1,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 64,
+          "time": 2.1333333333333333,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 65,
+          "time": 2.1666666666666665,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 66,
+          "time": 2.2,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 67,
+          "time": 2.2333333333333334,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 68,
+          "time": 2.2666666666666666,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 69,
+          "time": 2.3,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 70,
+          "time": 2.3333333333333335,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 71,
+          "time": 2.3666666666666667,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 72,
+          "time": 2.4,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 73,
+          "time": 2.433333333333333,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 74,
+          "time": 2.466666666666667,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 75,
+          "time": 2.5,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 76,
+          "time": 2.533333333333333,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 77,
+          "time": 2.566666666666667,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        },
+        {
+          "frame": 78,
+          "time": 2.6,
+          "arm_angle": 2.3736477827122884,
+          "winch_angle": 4.422084098267233,
+          "rope_points": [
+            [
+              0.36500000953674316,
+              0.8500000238418579,
+              1.2300000190734863
+            ],
+            [
+              0.1636374294757843,
+              0.11786046624183655,
+              1.8090264797210693
+            ],
+            [
+              0.13558173179626465,
+              -0.005598690360784531,
+              1.8499174118041992
+            ],
+            [
+              0.0,
+              -0.6338272094726562,
+              1.831397533416748
+            ]
+          ],
+          "rope_length": 1.7309123814161458,
+          "projectile_center": [
+            0.0,
+            -9.45188045501709,
+            0.3075418472290039
+          ],
+          "projectile_released": true,
+          "projectile_landed": true
+        }
+      ]
+    }
+  ],
+  "move": {
+    "speed": 1.382300767579509,
+    "wheel_radius": 0.44,
+    "duration": 2.0,
+    "world_rotation_axis": "+X",
+    "wheel_angle_per_cycle": 6.283185307179586,
+    "wheel_bones": [
+      "Wheel_Left_front_wheel",
+      "Wheel_Left_rear_wheel",
+      "Wheel_Right_front_wheel",
+      "Wheel_Right_rear_wheel"
+    ]
+  },
+  "fire": {
+    "one_shot": true,
+    "release_time": 0.8,
+    "release_angle": 0.13962634015954636,
+    "release_angular_speed": 5.864306286700945,
+    "release_position_blender": [
+      0.0,
+      0.6995388269424438,
+      3.021425485610962
+    ],
+    "release_velocity_blender": [
+      0.0,
+      -7.983816146850586,
+      4.102309703826904
+    ],
+    "gravity": 9.81,
+    "impact_time": 2.0714996381176505,
+    "impact_position_blender": [
+      0.0,
+      -9.45188045501709,
+      0.3075418472290039
+    ],
+    "arm_stop_time": 1.6,
+    "arm_stop_angle": 2.3736477827122884,
+    "release_brake_end": 0.9,
+    "release_brake_acceleration": -45.0,
+    "arm_pivot_blender": [
+      0.0,
+      0.0,
+      1.659999966621399
+    ],
+    "projectile_bone": "Projectile",
+    "projectile_mesh": "Removable stone projectile",
+    "end_state": "Unloaded; projectile resting at impact."
+  },
+  "rope": {
+    "bone_names": [
+      "Rope0",
+      "Rope1",
+      "Rope2"
+    ],
+    "bind_centers": [
+      [
+        0.36500000953674316,
+        0.8500000238418579,
+        1.2300000190734863
+      ],
+      [
+        0.2199999988079071,
+        0.7300000190734863,
+        1.4199999570846558
+      ],
+      [
+        0.10000000149011612,
+        0.6299999952316284,
+        1.659999966621399
+      ],
+      [
+        0.0,
+        0.574999988079071,
+        1.9769999980926514
+      ]
+    ],
+    "arm_socket_bind": [
+      0.0,
+      0.574999988079071,
+      1.9769999980926514
+    ],
+    "spool_exit_bind": [
+      0.36500000953674316,
+      0.8500000238418579,
+      1.2300000190734863
+    ],
+    "spool_exit_mode": "Fixed tangent departure from rotating wound rope surface",
+    "rest_length": 0.8907164027453714,
+    "payout_radius": 0.19,
+    "shaft_clearance_radius": 0.19,
+    "shaft_minimum_centerline_clearance": 0.165,
+    "description": "Visible rope pays out as winch turns and passes over the axle via tangent routing; longitudinal bone scale preserves radial gauge."
+  }
+}

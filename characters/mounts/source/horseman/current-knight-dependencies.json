@@ -1,0 +1,432 @@
+{
+  "title": "Exact current LvD PeterRiver Knight runtime assembly",
+  "status": "PASS",
+  "recipe": "Read current lvd.json KnightUnit via readCharacterRoster([PeterRiver]); readPresetCharacter with no clips; apply exact runtime skin tint; mark facial materials unlit; omit runtime-hidden mesh nodes; writeGLB embedded; verify exact reload round trip.",
+  "coordinateSystem": "glTF Y-up facing +Z; Blender Z-up facing -Y. Authored rest scale; runtime body target 1.5.",
+  "artDependencies": [
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/body/gota_base.json",
+      "sha256": "2cbf355fb1039159d48ac35c98b3fdbbaf7cf90db5b9564b2f82c3cdc96752fd",
+      "bytes": 577,
+      "artPath": "characters/chargen/body/gota_base.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/body/gota_foot_left.glb",
+      "sha256": "a511518248a0a32eb8ea5eded8c5bacd49fa7a19c09c2c72beb4792ed9dabb4a",
+      "bytes": 27356,
+      "artPath": "characters/chargen/body/gota_foot_left.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/body/gota_foot_right.glb",
+      "sha256": "56016e5d28ff2a7e7fbf5ba06c4910aa82d06edb649b2bae6fcd33f244e48fbe",
+      "bytes": 27360,
+      "artPath": "characters/chargen/body/gota_foot_right.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/body/gota_hand_left.glb",
+      "sha256": "783f6c13d610c6f6e96e90b2513ddbc037359d21bc65e6c1e9258dc9e53baf80",
+      "bytes": 32148,
+      "artPath": "characters/chargen/body/gota_hand_left.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/body/gota_hand_right.glb",
+      "sha256": "d0e419afef1078abb65ca80079779127253d9cb55abbe7f2def31bba22eeb31f",
+      "bytes": 31788,
+      "artPath": "characters/chargen/body/gota_hand_right.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/body/gota_skin.glb",
+      "sha256": "6aae155e2260a4af34149d75b4847e67fc738df0217d6124614d5fab0e2b460e",
+      "bytes": 100480,
+      "artPath": "characters/chargen/body/gota_skin.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/belts/gota_vanguard_knight_belt.glb",
+      "sha256": "f00772407575231525f3c5f6188b05af09968803cfa0c4a87e5c7130d38b8459",
+      "bytes": 20328,
+      "artPath": "characters/chargen/clothing/belts/gota_vanguard_knight_belt.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/belts/gota_vanguard_knight_belt.json",
+      "sha256": "695a21ab4eb903f22bd2aad941370a236ef0e06f3755f5c858c8de5fd0ae9c4c",
+      "bytes": 382,
+      "artPath": "characters/chargen/clothing/belts/gota_vanguard_knight_belt.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/boots/gota_vanguard_knight_foot.glb",
+      "sha256": "dac7786812941107465258f207db7532f99b093fb93d2bcddafd76f33e85f79b",
+      "bytes": 193268,
+      "artPath": "characters/chargen/clothing/boots/gota_vanguard_knight_foot.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/boots/gota_vanguard_knight_foot.json",
+      "sha256": "47d77fd5eb9c9bdd5911578bee9e8dc8e77a3c661e0a2d16402863c7fe54b3d5",
+      "bytes": 555,
+      "artPath": "characters/chargen/clothing/boots/gota_vanguard_knight_foot.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/pants/gota_vanguard_knight_leg.glb",
+      "sha256": "d736f6128d33588f57548be9c668c77afab2edecf4365b85d08aa5ac10b92913",
+      "bytes": 215560,
+      "artPath": "characters/chargen/clothing/pants/gota_vanguard_knight_leg.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/pants/gota_vanguard_knight_leg.json",
+      "sha256": "91e1d2be87217e330f3e505e1ce3e363df74e182bef470c90f534adc9120525a",
+      "bytes": 848,
+      "artPath": "characters/chargen/clothing/pants/gota_vanguard_knight_leg.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/torsos/gota_vanguard_knight_chest.glb",
+      "sha256": "1886c5f74ed858e64b22e60d16cb25947fd4f74e419057e5fb219dd5259508c9",
+      "bytes": 217420,
+      "artPath": "characters/chargen/clothing/torsos/gota_vanguard_knight_chest.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/clothing/torsos/gota_vanguard_knight_chest.json",
+      "sha256": "dc03177d782b54c5cad302677e2732a4c60de6b6592f6f0449fabf66a52c9aef",
+      "bytes": 1403,
+      "artPath": "characters/chargen/clothing/torsos/gota_vanguard_knight_chest.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/colors/eyes.json",
+      "sha256": "fc43329b30549bf644205b26cb38c0e8fb7783bc93b1d08160ede827f845aea5",
+      "bytes": 831,
+      "artPath": "characters/chargen/colors/eyes.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/colors/hair.json",
+      "sha256": "7369e9f208e1bd1b85e33eb62d201b96d2258c6951ad4d760593102bde200a4b",
+      "bytes": 2266,
+      "artPath": "characters/chargen/colors/hair.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/colors/hats.json",
+      "sha256": "90a47579eb6b024d4904bd8edf19d7649ba3eb92fb73a9e802aeb031fa2cb50a",
+      "bytes": 1109,
+      "artPath": "characters/chargen/colors/hats.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/colors/skin.json",
+      "sha256": "9d72a99219c6b66d67e7aa21367b8dde3cb46aa1a28b8e3b5ecf163f06889cdd",
+      "bytes": 4068,
+      "artPath": "characters/chargen/colors/skin.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/ears/ears_round_left.glb",
+      "sha256": "40c0eda845112a57ccf45356a9f4ea211681c5d72c5868f8ed3193956109d11d",
+      "bytes": 20332,
+      "artPath": "characters/chargen/ears/ears_round_left.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/ears/ears_round_right.glb",
+      "sha256": "82c1b9924a53e8fd9c01d7f782545d6feab0c7b85a3159f092d6ee6727654839",
+      "bytes": 20336,
+      "artPath": "characters/chargen/ears/ears_round_right.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/ears/round.json",
+      "sha256": "e3708f7d2efccf024daa83e035e0915de7d43d9507a5ba31430d0b118c4670ed",
+      "bytes": 301,
+      "artPath": "characters/chargen/ears/round.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/eyebrows/02_confident.glb",
+      "sha256": "cd42613b0ef171732013143ef845438ac88b2c8c794e7472e1325d36e8e09240",
+      "bytes": 28100,
+      "artPath": "characters/chargen/eyebrows/02_confident.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/eyebrows/02_confident.json",
+      "sha256": "504fc410cce1c9fa7aeb99e456b4860506087f1e55fe1c321ab35cbfa116cb94",
+      "bytes": 271,
+      "artPath": "characters/chargen/eyebrows/02_confident.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/eyebrows/02_confident.png",
+      "sha256": "a2bac4005b71a59285cf9a5f613b86e1684ddbdc5ca0819a46353843bb7926e6",
+      "bytes": 11941,
+      "artPath": "characters/chargen/eyebrows/02_confident.png"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.glb",
+      "sha256": "5f1ae77a78365ffa4590f8d0a02d19a780fa9f216f0509d66a6ad0508956d20f",
+      "bytes": 28100,
+      "artPath": "characters/chargen/eyes/01_bright.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.json",
+      "sha256": "af09d3e3639f9413e99dbde3607ee56344ba3898dbe5dbb0fccfcb7e41c9e7ac",
+      "bytes": 271,
+      "artPath": "characters/chargen/eyes/01_bright.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.mask.png",
+      "sha256": "6d524d01dd27d101a2b70991f2d11b208067dd6b9ec5bf5035a12de2b534a072",
+      "bytes": 1307,
+      "artPath": "characters/chargen/eyes/01_bright.mask.png"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/eyes/01_bright.png",
+      "sha256": "4146a331f790bfa0a37a5c94537acab72e6a55e3771cbc609e9983839e82a391",
+      "bytes": 45965,
+      "artPath": "characters/chargen/eyes/01_bright.png"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/hats/gota_vanguard_knight_headgear.glb",
+      "sha256": "7265c8030d9301c1378748f610f6c85fb73324d8ba07bbd708d52d88030ae5eb",
+      "bytes": 34424,
+      "artPath": "characters/chargen/hats/gota_vanguard_knight_headgear.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/hats/gota_vanguard_knight_headgear.json",
+      "sha256": "65287f0f1eb9166a7937bbf3497f3f83fcd2b4fffc49f6fc9b14bd8da584851b",
+      "bytes": 680,
+      "artPath": "characters/chargen/hats/gota_vanguard_knight_headgear.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/heads/base.glb",
+      "sha256": "170f5b7059ccab9d7cb713fbbd1a1e82243775d88221e9911328e6bc563a6d5e",
+      "bytes": 19980,
+      "artPath": "characters/chargen/heads/base.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/heads/base.json",
+      "sha256": "763505c82f8ecddd8a73c9ac62c10853285e67a5e2bda4dd226f40d55edff426",
+      "bytes": 187,
+      "artPath": "characters/chargen/heads/base.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/lvd.json",
+      "sha256": "f37d01c5906919ef219644e0d709b1aa7b7c8a9e9e9a39b0f6aed3f9c118ab9d",
+      "bytes": 49510,
+      "artPath": "characters/chargen/lvd.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/manifest.json",
+      "sha256": "145d361a4c9f75c5377e0c4365065aebdc3f5c2d0a9322d6c7ab7ff34bdc855f",
+      "bytes": 65817,
+      "artPath": "characters/chargen/manifest.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/mouths/01_relaxed_smile.glb",
+      "sha256": "933a1aa31306c03abcbe6e7982375122730b6b60e3e1dcd55adb92ee0428b782",
+      "bytes": 9700,
+      "artPath": "characters/chargen/mouths/01_relaxed_smile.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/mouths/01_relaxed_smile.json",
+      "sha256": "122f9b0817c2b27759414e8a80432da34e408242a5021fd8209eb46059c95b41",
+      "bytes": 264,
+      "artPath": "characters/chargen/mouths/01_relaxed_smile.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/mouths/01_relaxed_smile.png",
+      "sha256": "b044cf613c8d74a85b8b2d52686fe92f65a0ce9059a72fa74952b16e6ccb540d",
+      "bytes": 7175,
+      "artPath": "characters/chargen/mouths/01_relaxed_smile.png"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/noses/tiny.glb",
+      "sha256": "5e348e20cd68a2e1fc9643cbf13d98e8416a60388e4ce9fa8edfe02b12d5cc06",
+      "bytes": 11304,
+      "artPath": "characters/chargen/noses/tiny.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/noses/tiny.json",
+      "sha256": "179f9e761186b48a077d4d359b50ae1ab3e81b9d05acd7b32f474a1e1cbcddeb",
+      "bytes": 197,
+      "artPath": "characters/chargen/noses/tiny.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/props/left/gota_vanguard_knight_left_hand.glb",
+      "sha256": "b9b4ebbbdd086421988d0d8f19b344729bc9c5f101bde1c71e04a525367cd2bf",
+      "bytes": 109856,
+      "artPath": "characters/chargen/props/left/gota_vanguard_knight_left_hand.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/props/left/gota_vanguard_knight_left_hand.json",
+      "sha256": "2e50a3aec2f8d8a3d2c09a7a5dcd975cf6f401c6235f31a57ebe2e85f01a43b1",
+      "bytes": 531,
+      "artPath": "characters/chargen/props/left/gota_vanguard_knight_left_hand.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/props/right/gota_vanguard_knight_right_hand.glb",
+      "sha256": "27d404305476a5f9f7efd29d8f4e7a1652ea5c8fc646b2285e7a950648c15838",
+      "bytes": 57224,
+      "artPath": "characters/chargen/props/right/gota_vanguard_knight_right_hand.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/props/right/gota_vanguard_knight_right_hand.json",
+      "sha256": "512891d50ad61c4094ac97e63b907d537bb2b3c1dae6fbdbaa0b5d2cdffb4b34",
+      "bytes": 566,
+      "artPath": "characters/chargen/props/right/gota_vanguard_knight_right_hand.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/rig/humanoid.glb",
+      "sha256": "9d738f2c70349c1daafd327da0a1557d00ea4e1a9d9cb7c7c21acfeda1be8a8c",
+      "bytes": 4544,
+      "artPath": "characters/chargen/rig/humanoid.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/chargen/rig/skeleton.json",
+      "sha256": "3ef78a06b6327c439c34db83a2b6e2cc89e8f4f0a3f96e9686895773acfa378e",
+      "bytes": 6160,
+      "artPath": "characters/chargen/rig/skeleton.json"
+    }
+  ],
+  "codeDependencies": [
+    {
+      "path": "/Users/me/p/gltf/src/gltf/animations.nim",
+      "sha256": "f408af1a63599b8473bbbd15313cbcc4b8e4a6fe51b9df9fae6c58ba18086f9e",
+      "bytes": 11693,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/gltf/src/gltf/common.nim",
+      "sha256": "3170b8640715a4511e4a79bed081a230f6e8b507d860af9050996a1dc53b29b3",
+      "bytes": 15404,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/gltf/src/gltf/models.nim",
+      "sha256": "7e2209404315c1157e3edcd9fb6f67ea3839dbe6962111054c617e2932ca7875",
+      "bytes": 14278,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/gltf/src/gltf/reader.nim",
+      "sha256": "04cc9284d63e2e0b91bd7441a07f9845194ca7ba906c1f98aa0982abb0b9dde3",
+      "bytes": 118849,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/gltf/src/gltf/writer.nim",
+      "sha256": "95029a35697bfcf9438d55693cd9a9923702236fd999c0d91558a8e275dbda05",
+      "bytes": 38034,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/config.nims",
+      "sha256": "24682a4ddd206ee5b160540be7a0170b077cfe7291915b6b9a00ee6d6c033279",
+      "bytes": 1054,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/games/light_vs_dark/appearances.nim",
+      "sha256": "c7c77889540fec885f3456ec148de6e1840ab579eea63cd9c8263eb7918ff6c1",
+      "bytes": 9036,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/games/light_vs_dark/assets.nim",
+      "sha256": "12ff60d4b9d0a752ff423cc289fbdb97bcff67cf761962244152bc1a0a564b1c",
+      "bytes": 11359,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/games/light_vs_dark/content.nim",
+      "sha256": "64fbdf72284535c4c7804e61eb199267be7cf6e3ba161ce3e70f0057b67af1a3",
+      "bytes": 26422,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/games/light_vs_dark/factions.nim",
+      "sha256": "58b20dd8b2bf5dd24ddc3642661d8e221b7dd7eec8143f0426bd2c690e88a91b",
+      "bytes": 1285,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/nimby.lock",
+      "sha256": "6d78726558620746512fc909ec8979f148b7f3f941f4b4bc896cf3c01dcf95a5",
+      "bytes": 2898,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/characters.nim",
+      "sha256": "55f41dda23a9f9e931f11d1b59c0eb425f31356e9607abab40ffc8ded86fb32f",
+      "bytes": 17301,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/brows.nim",
+      "sha256": "d3bb835dcfbe17d22d5a2c2080bca907c0a47112ea8710466617afe73c5b4397",
+      "bytes": 914,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/clothes.nim",
+      "sha256": "0def8a30e1b3ca18a872ac69d845e28a53a24a050dbe208eb08ddf0667ee0019",
+      "bytes": 2406,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/eyes.nim",
+      "sha256": "f3298ecae98d367b5a04284fbc0944803691373b190b28238db3ae0fe4afd46b",
+      "bytes": 2842,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/hairs.nim",
+      "sha256": "7badf3a2e4c287c6178eee99f47a3fcfce03687eb392ecc4734e341e22f6a2e7",
+      "bytes": 1715,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/models.nim",
+      "sha256": "e7aee9886c06bc9b484fb385d18804ccdf6ba273e70515a584ccc07041647a40",
+      "bytes": 5876,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/parts.nim",
+      "sha256": "9153f3c5551eb9e66999bdb4a2c3e51a947952b208bf73b7ebd79c961449c83d",
+      "bytes": 11643,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/presets.nim",
+      "sha256": "bcb7478950543c200227580a29f4395bce788876d572a94d4764e24a6c70d7bc",
+      "bytes": 1730,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen/teamcolors.nim",
+      "sha256": "670755ef4b3b41f202e29dbee5da5492afb8cea3f14285488ba9038aefd69e5c",
+      "bytes": 759,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/chargen.nim",
+      "sha256": "45d50c90e4f27ff62232845599b3084ac3b1ea5fddfebfbb37e058aee2ab6135",
+      "bytes": 423,
+      "artPath": null
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/skills/scripts/modeling_animals/export_current_knight.nim",
+      "sha256": "ecd50ba05824e570f5d3a41a51ceda1a265bd59dc55f3be41dff3ac22a518dc9",
+      "bytes": 7145,
+      "artPath": "skills/scripts/modeling_animals/export_current_knight.nim"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/Users/me/p/polyworld_art/characters/mounts/source/horseman/current-knight-blue.glb",
+      "sha256": "7a24ac01eea141a087fba606b4b225eff845de4af12701a1a76a3febb9e0d9ba",
+      "bytes": 1159068,
+      "artPath": "characters/mounts/source/horseman/current-knight-blue.glb"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/mounts/source/horseman/current-knight-blue.json",
+      "sha256": "d3b6335defafd18e1c212a553c82f0a6c9b785c2030e1c9a4ec44c6cda547dad",
+      "bytes": 15313,
+      "artPath": "characters/mounts/source/horseman/current-knight-blue.json"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/characters/mounts/source/horseman/current-knight-roundtrip.json",
+      "sha256": "a8f27144a1f51a05424f34423a37232781538c13f176bf8eae20dd802e722473",
+      "bytes": 455,
+      "artPath": "characters/mounts/source/horseman/current-knight-roundtrip.json"
+    }
+  ]
+}

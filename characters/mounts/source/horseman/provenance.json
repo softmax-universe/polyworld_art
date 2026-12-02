@@ -1,0 +1,611 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "title": "Light vs Dark mounted current Vanguard Knight",
+  "creator": "Softmax / Polyworld contributors, with Codex procedural assembly and Blender animation",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "characters/mounts/source/horseman/license.md",
+  "knight_snapshot": [
+    {
+      "path": "characters/mounts/source/horseman/current-knight-blue.glb",
+      "sha256": "7a24ac01eea141a087fba606b4b225eff845de4af12701a1a76a3febb9e0d9ba",
+      "bytes": 1159068
+    },
+    {
+      "path": "characters/mounts/source/horseman/current-knight-blue.json",
+      "sha256": "d3b6335defafd18e1c212a553c82f0a6c9b785c2030e1c9a4ec44c6cda547dad",
+      "bytes": 15313
+    },
+    {
+      "path": "characters/mounts/source/horseman/current-knight-dependencies.json",
+      "sha256": "473465087124d1472d0e94d27fe4a1d2b146acd2363b337576b5141815816b96",
+      "bytes": 18435
+    },
+    {
+      "path": "characters/mounts/source/horseman/current-knight-roundtrip.json",
+      "sha256": "a8f27144a1f51a05424f34423a37232781538c13f176bf8eae20dd802e722473",
+      "bytes": 455
+    }
+  ],
+  "knight_art_dependencies": [
+    {
+      "path": "characters/chargen/body/gota_base.json",
+      "sha256": "2cbf355fb1039159d48ac35c98b3fdbbaf7cf90db5b9564b2f82c3cdc96752fd",
+      "bytes": 577,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/body/gota_foot_left.glb",
+      "sha256": "a511518248a0a32eb8ea5eded8c5bacd49fa7a19c09c2c72beb4792ed9dabb4a",
+      "bytes": 27356,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/body/gota_foot_right.glb",
+      "sha256": "56016e5d28ff2a7e7fbf5ba06c4910aa82d06edb649b2bae6fcd33f244e48fbe",
+      "bytes": 27360,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/body/gota_hand_left.glb",
+      "sha256": "783f6c13d610c6f6e96e90b2513ddbc037359d21bc65e6c1e9258dc9e53baf80",
+      "bytes": 32148,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/body/gota_hand_right.glb",
+      "sha256": "d0e419afef1078abb65ca80079779127253d9cb55abbe7f2def31bba22eeb31f",
+      "bytes": 31788,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/body/gota_skin.glb",
+      "sha256": "6aae155e2260a4af34149d75b4847e67fc738df0217d6124614d5fab0e2b460e",
+      "bytes": 100480,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_vanguard_knight_belt.glb",
+      "sha256": "f00772407575231525f3c5f6188b05af09968803cfa0c4a87e5c7130d38b8459",
+      "bytes": 20328,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_vanguard_knight_belt.json",
+      "sha256": "695a21ab4eb903f22bd2aad941370a236ef0e06f3755f5c858c8de5fd0ae9c4c",
+      "bytes": 382,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_vanguard_knight_foot.glb",
+      "sha256": "dac7786812941107465258f207db7532f99b093fb93d2bcddafd76f33e85f79b",
+      "bytes": 193268,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_vanguard_knight_foot.json",
+      "sha256": "47d77fd5eb9c9bdd5911578bee9e8dc8e77a3c661e0a2d16402863c7fe54b3d5",
+      "bytes": 555,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_vanguard_knight_leg.glb",
+      "sha256": "d736f6128d33588f57548be9c668c77afab2edecf4365b85d08aa5ac10b92913",
+      "bytes": 215560,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_vanguard_knight_leg.json",
+      "sha256": "91e1d2be87217e330f3e505e1ce3e363df74e182bef470c90f534adc9120525a",
+      "bytes": 848,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_vanguard_knight_chest.glb",
+      "sha256": "1886c5f74ed858e64b22e60d16cb25947fd4f74e419057e5fb219dd5259508c9",
+      "bytes": 217420,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_vanguard_knight_chest.json",
+      "sha256": "dc03177d782b54c5cad302677e2732a4c60de6b6592f6f0449fabf66a52c9aef",
+      "bytes": 1403,
+      "license": "CC0-1.0",
+      "inventory_source": "chargenKnightColors",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/colors/eyes.json",
+      "sha256": "fc43329b30549bf644205b26cb38c0e8fb7783bc93b1d08160ede827f845aea5",
+      "bytes": 831,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/colors/hair.json",
+      "sha256": "7369e9f208e1bd1b85e33eb62d201b96d2258c6951ad4d760593102bde200a4b",
+      "bytes": 2266,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/colors/hats.json",
+      "sha256": "90a47579eb6b024d4904bd8edf19d7649ba3eb92fb73a9e802aeb031fa2cb50a",
+      "bytes": 1109,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/colors/skin.json",
+      "sha256": "9d72a99219c6b66d67e7aa21367b8dde3cb46aa1a28b8e3b5ecf163f06889cdd",
+      "bytes": 4068,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/ears/ears_round_left.glb",
+      "sha256": "40c0eda845112a57ccf45356a9f4ea211681c5d72c5868f8ed3193956109d11d",
+      "bytes": 20332,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/ears/ears_round_right.glb",
+      "sha256": "82c1b9924a53e8fd9c01d7f782545d6feab0c7b85a3159f092d6ee6727654839",
+      "bytes": 20336,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/ears/round.json",
+      "sha256": "e3708f7d2efccf024daa83e035e0915de7d43d9507a5ba31430d0b118c4670ed",
+      "bytes": 301,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/eyebrows/02_confident.glb",
+      "sha256": "cd42613b0ef171732013143ef845438ac88b2c8c794e7472e1325d36e8e09240",
+      "bytes": 28100,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/eyebrows/02_confident.json",
+      "sha256": "504fc410cce1c9fa7aeb99e456b4860506087f1e55fe1c321ab35cbfa116cb94",
+      "bytes": 271,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/eyebrows/02_confident.png",
+      "sha256": "a2bac4005b71a59285cf9a5f613b86e1684ddbdc5ca0819a46353843bb7926e6",
+      "bytes": 11941,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/eyes/01_bright.glb",
+      "sha256": "5f1ae77a78365ffa4590f8d0a02d19a780fa9f216f0509d66a6ad0508956d20f",
+      "bytes": 28100,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/eyes/01_bright.json",
+      "sha256": "af09d3e3639f9413e99dbde3607ee56344ba3898dbe5dbb0fccfcb7e41c9e7ac",
+      "bytes": 271,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/eyes/01_bright.mask.png",
+      "sha256": "6d524d01dd27d101a2b70991f2d11b208067dd6b9ec5bf5035a12de2b534a072",
+      "bytes": 1307,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/eyes/01_bright.png",
+      "sha256": "4146a331f790bfa0a37a5c94537acab72e6a55e3771cbc609e9983839e82a391",
+      "bytes": 45965,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/hats/gota_vanguard_knight_headgear.glb",
+      "sha256": "7265c8030d9301c1378748f610f6c85fb73324d8ba07bbd708d52d88030ae5eb",
+      "bytes": 34424,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/hats/gota_vanguard_knight_headgear.json",
+      "sha256": "65287f0f1eb9166a7937bbf3497f3f83fcd2b4fffc49f6fc9b14bd8da584851b",
+      "bytes": 680,
+      "license": "CC0-1.0",
+      "inventory_source": "chargenKnightColors",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/heads/base.glb",
+      "sha256": "170f5b7059ccab9d7cb713fbbd1a1e82243775d88221e9911328e6bc563a6d5e",
+      "bytes": 19980,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/heads/base.json",
+      "sha256": "763505c82f8ecddd8a73c9ac62c10853285e67a5e2bda4dd226f40d55edff426",
+      "bytes": 187,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/lvd.json",
+      "sha256": "f37d01c5906919ef219644e0d709b1aa7b7c8a9e9e9a39b0f6aed3f9c118ab9d",
+      "bytes": 49510,
+      "license": "CC0-1.0",
+      "inventory_source": "chargenElemental",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/manifest.json",
+      "sha256": "145d361a4c9f75c5377e0c4365065aebdc3f5c2d0a9322d6c7ab7ff34bdc855f",
+      "bytes": 65817,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/mouths/01_relaxed_smile.glb",
+      "sha256": "933a1aa31306c03abcbe6e7982375122730b6b60e3e1dcd55adb92ee0428b782",
+      "bytes": 9700,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/mouths/01_relaxed_smile.json",
+      "sha256": "122f9b0817c2b27759414e8a80432da34e408242a5021fd8209eb46059c95b41",
+      "bytes": 264,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/mouths/01_relaxed_smile.png",
+      "sha256": "b044cf613c8d74a85b8b2d52686fe92f65a0ce9059a72fa74952b16e6ccb540d",
+      "bytes": 7175,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/noses/tiny.glb",
+      "sha256": "5e348e20cd68a2e1fc9643cbf13d98e8416a60388e4ce9fa8edfe02b12d5cc06",
+      "bytes": 11304,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/noses/tiny.json",
+      "sha256": "179f9e761186b48a077d4d359b50ae1ab3e81b9d05acd7b32f474a1e1cbcddeb",
+      "bytes": 197,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/props/left/gota_vanguard_knight_left_hand.glb",
+      "sha256": "b9b4ebbbdd086421988d0d8f19b344729bc9c5f101bde1c71e04a525367cd2bf",
+      "bytes": 109856,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/props/left/gota_vanguard_knight_left_hand.json",
+      "sha256": "2e50a3aec2f8d8a3d2c09a7a5dcd975cf6f401c6235f31a57ebe2e85f01a43b1",
+      "bytes": 531,
+      "license": "CC0-1.0",
+      "inventory_source": "chargenKnightColors",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/props/right/gota_vanguard_knight_right_hand.glb",
+      "sha256": "27d404305476a5f9f7efd29d8f4e7a1652ea5c8fc646b2285e7a950648c15838",
+      "bytes": 57224,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/props/right/gota_vanguard_knight_right_hand.json",
+      "sha256": "512891d50ad61c4094ac97e63b907d537bb2b3c1dae6fbdbaa0b5d2cdffb4b34",
+      "bytes": 566,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/rig/humanoid.glb",
+      "sha256": "9d738f2c70349c1daafd327da0a1557d00ea4e1a9d9cb7c7c21acfeda1be8a8c",
+      "bytes": 4544,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    },
+    {
+      "path": "characters/chargen/rig/skeleton.json",
+      "sha256": "3ef78a06b6327c439c34db83a2b6e2cc89e8f4f0a3f96e9686895773acfa378e",
+      "bytes": 6160,
+      "license": "CC0-1.0",
+      "inventory_source": "project",
+      "notice": "LICENSE",
+      "modified": false
+    }
+  ],
+  "horse_dependencies": [
+    {
+      "path": "characters/mounts/horse-animated.glb",
+      "sha256": "cf505794d5295a5a8271c2ec480fd87e6db76c9c25cfcc5e618ef320b1cde3e6",
+      "bytes": 2569028,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorseAnimation",
+      "notice": "characters/mounts/source/horse/animation-license.md",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/source/horse/horse-animated.blend",
+      "sha256": "7c5f1c74dcc37559922c177b3a0434951f82f8c2d76010bb1b43b5ce45794a95",
+      "bytes": 3720037,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorseAnimation",
+      "notice": "characters/mounts/source/horse/animation-license.md",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/textures/horse-atlas.png",
+      "sha256": "a35c3e3eab25edf6c62372723ddc3f4c50e4060ee59dd80f33eb36cf1d2a3d17",
+      "bytes": 1917124,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorse",
+      "notice": "characters/mounts/source/horse/license.md",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/source/horse/animation-provenance.json",
+      "sha256": "9adb161cda5322d4c12c6e2f612db7e6c70da6d4c568617e88ea4d1d10b2777f",
+      "bytes": 5344,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorseAnimation",
+      "notice": "characters/mounts/source/horse/animation-license.md",
+      "modified": false
+    },
+    {
+      "path": "characters/mounts/source/horse/provenance.json",
+      "sha256": "92dcf15dcccf3f321e6a6b98139dc03eb434a5cdb2abd68fc5eab944967fd3a8",
+      "bytes": 3989,
+      "license": "CC0-1.0",
+      "inventory_source": "lvdHorse",
+      "notice": "characters/mounts/source/horse/license.md",
+      "modified": false
+    }
+  ],
+  "input_origin": "Existing registered CC0 Polyworld character and mount artwork. The knight snapshot is assembled from the current runtime preset, with its exact skin/faction tints, hidden meshes, facial materials and equipment socket corrections, and contains no imported animation clips.",
+  "toolchain": {
+    "dependency_manifest": "characters/mounts/source/horseman/current-knight-dependencies.json",
+    "recorded_code_dependencies": 22,
+    "repositories": [
+      {
+        "name": "polyworld",
+        "license": "MIT",
+        "notice": "../polyworld/LICENSE"
+      },
+      {
+        "name": "gltf",
+        "license": "MIT",
+        "notice": "../gltf/LICENSE"
+      }
+    ],
+    "note": "The manifest records generation-time code hashes. These external runtime libraries are used as tools; their source is not copied into the model asset."
+  },
+  "external_art_or_motion_inputs": [],
+  "process": [
+    "Exported the current LvD PeterRiver Vanguard Knight through the native runtime loader, preserving selected meshes, rig, skinning, facial pixels, materials, visibility and equipment attachments.",
+    "Verified the retained standalone knight export against a fresh runtime assembly and preserved its exact input dependency manifest.",
+    "Loaded the original saddled animated horse and posed a uniformly scaled copy of the current knight into the saddle with original procedural seated limb placement.",
+    "Attached the rider hierarchy at RiderSocket and fitted the mounted-only cape, stirrups and reins without changing the standalone knight or horse assets.",
+    "Exported a self-contained combined model with the project Walk_Loop and Trot_Loop and saved a separate editable Blender source."
+  ],
+  "authoring": [
+    {
+      "path": "skills/scripts/modeling_animals/animate_horseman.py",
+      "sha256": "ca5f7b66e7ffa43dd6b1a8dbceca1ce727f086ba22fba97ecd1b878cacc7503d",
+      "bytes": 11970,
+      "license": "MIT"
+    },
+    {
+      "path": "skills/scripts/modeling_animals/export_current_knight.nim",
+      "sha256": "ecd50ba05824e570f5d3a41a51ceda1a265bd59dc55f3be41dff3ac22a518dc9",
+      "bytes": 7145,
+      "license": "MIT"
+    },
+    {
+      "path": "characters/mounts/source/horseman/current-knight-assembly.txt",
+      "sha256": "4bfe3ec81ac137090bc05faa12fe969d9e79f7655c8b2c5543a7d2e7fdd172a9",
+      "bytes": 3225,
+      "license": "MIT"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "characters/mounts/horseman-animated.glb",
+      "sha256": "6fb19e916ee93171085951afe212580465600e576926ec8bab55a66211c31ce0",
+      "bytes": 3636040
+    },
+    {
+      "path": "characters/mounts/source/horseman/horseman-animated.blend",
+      "sha256": "d1439e0bce907a08221882f200e34cde45d8b8b6732105116e24a8f9ca6b6c96",
+      "bytes": 4600811
+    },
+    {
+      "path": "characters/mounts/source/horseman/animation-report.json",
+      "sha256": "0459d0ca9ec5a68f2d881b953be5471f8ac480e179e046830875684dc40a5c9d",
+      "bytes": 10735
+    }
+  ],
+  "exported_animation_metadata": {
+    "path": "characters/mounts/horseman-animated.glb",
+    "clips": [
+      {
+        "name": "Trot_Loop",
+        "start_seconds": 0,
+        "end_seconds": 0.8,
+        "duration_seconds": 0.8,
+        "channels": 135,
+        "animated_nodes": 45
+      },
+      {
+        "name": "Walk_Loop",
+        "start_seconds": 0,
+        "end_seconds": 1.2,
+        "duration_seconds": 1.2,
+        "channels": 135,
+        "animated_nodes": 45
+      }
+    ],
+    "skin_joint_counts": [
+      45
+    ]
+  },
+  "authored_clip_metadata": [
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "fps": 30,
+      "samples": 37,
+      "speed": 0.65,
+      "loop": true
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "fps": 30,
+      "samples": 25,
+      "speed": 1.25,
+      "loop": true
+    }
+  ],
+  "model_state": {
+    "rigged": true,
+    "bone_count": 45,
+    "knight_preset": "LvD Armored knight A",
+    "faction": "PeterRiver",
+    "rider_scale": 0.56,
+    "attachment": "Rider_Hips parented to RiderSocket",
+    "mounted_only_tack_adjustments": [
+      "Stirrup leathers",
+      "Gold stirrup loops",
+      "Stirrup treads",
+      "Relaxed reins"
+    ],
+    "cape_adjustment": "Lower cape swept rearward and raised to clear saddle cantle",
+    "standalone_inputs_preserved": true,
+    "game_integration": false,
+    "blender_up": "+Z",
+    "blender_forward": "-Y",
+    "gltf_up": "+Y",
+    "gltf_forward": "+Z"
+  }
+}
