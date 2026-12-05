@@ -31,13 +31,13 @@
   "outputs": [
     {
       "path": "characters/mounts/source/lizard-rider/lizard-rider.blend",
-      "sha256": "f17ce1990e355b8e17acf66d6401a5559d3eeb6d23360092b1ed4e316bad0217",
-      "bytes": 4597806
+      "sha256": "baf7607dd6f1af8337969858ecc4f0eb3a01a2123497a7e53f528f5b014a4537",
+      "bytes": 4659148
     },
     {
       "path": "characters/mounts/lizard-rider.glb",
-      "sha256": "54ad2274d51327e067428d9ab3736411f972c580c24804ff873a458f5a9cbe97",
-      "bytes": 3855692
+      "sha256": "3e2183b623089e63c3ed21b4075361b3d59d9d4a1a180ea00085b76c7aa1d562",
+      "bytes": 3890364
     }
   ],
   "assembly": {
@@ -75,25 +75,50 @@
       "loop": false
     }
   ],
-  "changes": "Seated existing modular parts; local armor recolor; original spear mesh socket transform; rider compensation, fitted reins/stirrups and adapted thrust.",
+  "changes": "Seated existing modular parts; local armor recolor; original spear mesh socket transform; rider compensation, fitted reins/stirrups and adapted thrust. Stabilized the spear carry during idle, walk and trot by bracing the weapon arm against the gait. The lizard folds its forelegs and lowers its chin as the rider falls onto the spear side and settles with both hands below the shoulders. The spear comes to rest on the ground beside the rider.",
   "preservation": "Input source hashes checked after build; separate bare/saddled lizard preserved; canonical parts and horse/lancer files unchanged.",
   "validation": {
     "canonical_export": "rider-parts-roundtrip.json",
     "source_spear_clearance": "spear-clearance.json",
-    "minimum_surface_clearance": 0.06153743968921915
+    "minimum_surface_clearance": 0.06153743968921915,
+    "braced_carry_at_120hz": {
+      "Idle_Loop": {
+        "shaft_swing_degrees": 0.05061910872145736,
+        "tip_excursion_model_units": 0.0024470524765461228
+      },
+      "Walk_Loop": {
+        "shaft_swing_degrees": 0.12611375347604448,
+        "tip_excursion_model_units": 0.0070312982578658026
+      },
+      "Trot_Loop": {
+        "shaft_swing_degrees": 0.19894326880513025,
+        "tip_excursion_model_units": 0.010170466264168834
+      }
+    },
+    "death": {
+      "script": "skills/scripts/modeling_animals/verify_lizard_rider.py",
+      "sample_rate_hz": 60,
+      "grounded_hold_frame": 40,
+      "fps": 30,
+      "checks": [
+        "ground clearance throughout the fall",
+        "rider hands below the shoulders and forefeet near the ground at rest",
+        "joint transforms hold from frame 40 through frame 48"
+      ]
+    }
   },
   "runtime_portraits": [
     {
       "path": "characters/chargen/portraits/lvd/0_4.png",
       "sha256": "5a4daf698ab7ce5971cc663682ff2d0088e7cc40770e1e8a757e013c1777d33c",
       "bytes": 14058,
-      "process": "Rendered from the final mounted lizard GLB using the Polyworld native portrait renderer for the two roster slots."
+      "process": "Rendered from the original mounted lizard GLB using the Polyworld native portrait renderer."
     },
     {
       "path": "characters/chargen/portraits/lvd/1_4.png",
       "sha256": "fd135334d03d4ebab53c1b6dca8eef7d572fdf357fcadf3a392b46f361fa4266",
       "bytes": 14033,
-      "process": "Rendered from the final mounted lizard GLB using the Polyworld native portrait renderer for the two roster slots."
+      "process": "Rendered from the original mounted lizard GLB using the Polyworld native portrait renderer."
     }
   ]
 }

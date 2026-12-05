@@ -56,7 +56,56 @@ for obj in scene.objects:
         assert all(math.isfinite(x) for x in vertex.co),(obj.name,vertex.index,'nonfinite vertex')
         assert all(obj.vertex_groups[g.group].name in rig.data.bones for g in groups)
 result={'required_actions':sorted(required),'bones':len(rig.data.bones),'mesh_count':mesh_count,'triangles':triangles,'strike_frame':8,'sampled_attack_frames':23,'clearance_method':'nearest-surface distance of shaft centerline sampled every0.015 authoring units minus interpolated shaft radius; all spearhead vertices; against body, head and eyelid surfaces','minimum_clearance':minimum,'samples':report}
+# Sample between keys as well. The elbow and wrist interpolate separately,
+# so an exactly steady spear at authored frames can still wobble on screen.
+gaits = {}
+for clip in ('Idle_Loop', 'Walk_Loop', 'Trot_Loop'):
+    action = bpy.data.actions[clip]
+    rig.animation_data.action = action
+    rig.animation_data.action_slot = action.slots[0]
+    tips, axes = [], []
+    for step in range(int(action.frame_range.y) * 4 + 1):
+        scene.frame_set(step // 4, subframe=(step % 4) / 4)
+        mesh = spear.evaluated_get(bpy.context.evaluated_depsgraph_get()).data
+        butt, head = [sum((mesh.vertices[ring * 8 + i].co for i in range(8)), Vector()) / 8
+                      for ring in (0, 8)]
+        axes.append((head - butt).normalized())
+        tips.append(mesh.vertices[spear['tip_vertex']].co.copy())
+    swing = max(math.degrees(math.atan2(a.cross(b).length, a.dot(b))) for a in axes for b in axes)
+    excursion = max((a - b).length for a in tips for b in tips)
+    assert swing < .35 and excursion < .015, (clip, swing, excursion)
+    assert (tips[-1] - tips[0]).length < 1e-5 and (axes[-1] - axes[0]).length < 1e-5, clip
+    gaits[clip] = {'shaft_swing_degrees': swing, 'tip_excursion_model_units': excursion}
+result['braced_carry_at_120hz'] = gaits
 (SOURCE/'spear-clearance.json').write_text(json.dumps(result,indent=2)+'\n')
 print('SPEAR HEAD MINIMUM CLEARANCE',minimum)
 print('SOURCE CHECK',mesh_count,'meshes',triangles,'triangles',len(rig.data.bones),'bones')
 assert minimum>.015, 'Spear needs at least0.015 authoring units clearance from the mount'
+
+# The final silhouette must stay low on both sides of the mount. Sample the
+# skinned bounds between keys too, including the ears, reins and spear blade.
+death = bpy.data.actions['Death']
+rig.animation_data.action = death
+rig.animation_data.action_slot = death.slots[0]
+meshes = [obj for obj in scene.objects if obj.type == 'MESH'
+          and any(m.type == 'ARMATURE' and m.object == rig for m in obj.modifiers)]
+assert tuple(death.frame_range) == (0, 48) and death['hold_last_frame']
+hold_matrices = {}
+for half_frame in range(97):
+    scene.frame_set(half_frame // 2, subframe=(half_frame % 2) / 2)
+    deps = bpy.context.evaluated_depsgraph_get()
+    floor = min((obj.matrix_world @ Vector(corner)).z for mesh in meshes
+                for obj in (mesh.evaluated_get(deps),) for corner in obj.bound_box)
+    assert floor >= -.002, ('Death penetrated ground', half_frame / 2, floor)
+    if half_frame == 80:
+        hold_matrices = {bone.name: bone.matrix.copy() for bone in rig.pose.bones}
+    if half_frame >= 80:
+        for bone in rig.pose.bones:
+            delta = bone.matrix - hold_matrices[bone.name]
+            assert max(abs(value) for row in delta for value in row) < .0001, bone.name
+for side, suffix in [('Right', 'R'), ('Left', 'L')]:
+    hand = rig.pose.bones['Rider_' + side + 'Hand'].head
+    shoulder = rig.pose.bones['Rider_' + side + 'Arm'].head
+    assert hand.z < shoulder.z and hand.z < .40, (side, hand.z, shoulder.z)
+    assert rig.pose.bones['ForeFoot.' + suffix].head.z < .20, suffix
+print('DEATH CHECK: grounded fall, lowered arms and forefeet, held final pose')

@@ -17,6 +17,8 @@ SPEAR_SOURCE = ROOT / 'source/horseman-lancer/horseman-lancer.blend'
 SCALE = .62
 HIP = Vector((0, .10, 1.60))
 FPS = 30
+WRIST_GAIT_FOLLOW = .05
+SPEAR_GAIT_FOLLOW = .03
 INPUTS = [MOUNT, PARTS, SPEAR_SOURCE]
 HASHES = {str(p.relative_to(ART)): hashlib.sha256(p.read_bytes()).hexdigest() for p in INPUTS}
 metadata = json.loads((SOURCE / 'rider-parts.json').read_text())
@@ -363,6 +365,41 @@ def aim_bone(name,head,old_vector,new_vector):
     return matrix
 
 
+def brace_riding_spear():
+    # Let the elbow absorb the gait. Keep a little natural carry in the wrist
+    # and aim the shaft in mount space so turning still turns the whole lance.
+    upper, forearm, hand = [rig.pose.bones['Rider_Right' + part]
+                            for part in ('Arm', 'ForeArm', 'Hand')]
+    rest_hand = rest_all[hand.name]
+    rest_wrist = rest_hand.translation
+    upper_length = (rest_all[forearm.name].translation - rest_all[upper.name].translation).length
+    forearm_length = (rest_wrist - rest_all[forearm.name].translation).length
+    for clip in ('Idle_Loop', 'Walk_Loop', 'Trot_Loop'):
+        action = bpy.data.actions[clip]
+        rig.animation_data.action = action
+        rig.animation_data.action_slot = action.slots[0]
+        for frame in range(int(action.frame_range.y) + 1):
+            scene.frame_set(frame)
+            shoulder, elbow, wrist = (bone.matrix.translation for bone in (upper, forearm, hand))
+            target = rest_wrist.lerp(wrist, WRIST_GAIT_FOLLOW)
+            joint = two_bone(shoulder, target, upper_length, forearm_length, elbow - shoulder)
+            upper_pose = rot_map(elbow - shoulder, joint - shoulder) @ upper.matrix
+            upper_pose.translation = shoulder
+            fore_pose = rot_map(wrist - elbow, target - joint) @ forearm.matrix
+            fore_pose.translation = joint
+            grip = rest_hand.to_quaternion().slerp(hand.matrix.to_quaternion(), SPEAR_GAIT_FOLLOW)
+            hand_pose = grip.to_matrix().to_4x4()
+            hand_pose.translation = target
+            parent_pose = upper.parent.matrix.copy()
+            for bone, pose in ((upper, upper_pose), (forearm, fore_pose), (hand, hand_pose)):
+                local_rest = rest_all[bone.parent.name].inverted() @ rest_all[bone.name]
+                local_pose = parent_pose.inverted() @ pose
+                bone.rotation_quaternion = (local_rest.inverted() @ local_pose).to_quaternion()
+                bone.keyframe_insert('rotation_quaternion', frame=frame, group=bone.name)
+                parent_pose = pose
+
+
+brace_riding_spear()
 action=bpy.data.actions.new('Thrust')
 rig.animation_data.action=action
 hand='Rider_RightHand'
@@ -388,23 +425,111 @@ for frame in range(23):
     tip_samples.append({'frame':frame,'time':t,'tip_blender':list(point),'tip_gltf':[point.x,point.z,-point.y]})
 action['loop']=False;action['strike_time']=8/30
 
-# Replace the mount-only collapse with a whole-unit grounded knockdown.
-old=bpy.data.actions.get('Death')
-if old:bpy.data.actions.remove(old)
-action=bpy.data.actions.new('Death');rig.animation_data.action=action
-for frame in range(49):
-    q=smooth(frame/FPS/1.20);fall=Matrix.Rotation(math.radians(82)*q,4,'Y')
-    desired={n:fall @ m for n,m in rest_all.items()}
-    # Compute the actual posed geometry before applying the ground offset.
+# The forelegs give first. The rider slips off the spear side as the belly
+# meets the ground, with the tail and weapon settling after the initial impact.
+old = bpy.data.actions.get('Death')
+if old:
+    bpy.data.actions.remove(old)
+action = bpy.data.actions.new('Death')
+rig.animation_data.action = action
+
+
+def fold_mount_leg(pose, prefix, side, sign, amount):
+    upper, lower, foot = [prefix + joint + '.' + side for joint in ('Upper', 'Lower', 'Foot')]
+    a, b, c = [rest_all[n].translation for n in (upper, lower, foot)]
+    hip = pose[upper].translation
+    front = prefix == 'Fore'
+    ankle = c + Vector((sign * (.22 if front else .15), -.13 if front else .22, -.017)) * amount
+    pole = (b - a).lerp(Vector((sign * .68, .8, -.26)), amount)
+    knee = two_bone(hip, ankle, (b - a).length, (c - b).length, pole)
+    pose[upper] = aim_bone(upper, hip, b - a, knee - hip)
+    pose[lower] = aim_bone(lower, knee, c - b, ankle - knee)
+    pose[foot] = Matrix.Rotation(sign * .18 * amount, 4, 'Z') @ rest_all[foot]
+    pose[foot].translation = ankle
+
+
+def reach_low(start, old_direction, heading, height, amount):
+    # Set the endpoint near the floor without stretching or shortening a limb.
+    length = old_direction.length
+    drop = max(-.85 * length, min(.5 * length, height - start.z))
+    forward = Vector((*heading, 0)).normalized() * math.sqrt(length * length - drop * drop)
+    forward.z = drop
+    turn = old_direction.rotation_difference(forward)
+    return start + Quaternion().slerp(turn, amount) @ old_direction
+
+
+def settle_rider_limb(pose, side, names, headings, heights, amount):
+    upper, lower, end = ['Rider_' + side + name for name in names]
+    start, joint, tip = [pose[n].translation for n in (upper, lower, end)]
+    first = reach_low(start, joint - start, headings[0], heights[0], amount)
+    last = reach_low(first, tip - joint, headings[1], heights[1], amount)
+    first_turn = rot_map(joint - start, first - start)
+    last_turn = rot_map(tip - joint, last - first)
+    pose[upper] = transform_at(start, first_turn, pose[upper])
+    pose[lower] = transform_at(first, last_turn, pose[lower])
+    follow = Matrix.Translation(last) @ last_turn @ Matrix.Translation(-tip)
     for n in bones:
-        p=parents_all[n];a=rest_all[p].inverted() @ rest_all[n] if p else rest_all[n];b=desired[p].inverted() @ desired[n] if p else desired[n]
-        rig.pose.bones[n].matrix_basis=a.inverted() @ b
-    bpy.context.view_layer.update()
-    deps=bpy.context.evaluated_depsgraph_get()
-    minz=min((obj.matrix_world @ vertex.co).z for obj in all_meshes for vertex in obj.evaluated_get(deps).data.vertices)
-    correction=Matrix.Translation((.20*q,0,max(0,-minz)))
-    key_pose(frame,{n:correction @ m for n,m in desired.items()})
-action['loop']=False;action['hold_last_frame']=True
+        if descendant(n, end):
+            pose[n] = follow @ pose[n]
+
+
+# Keep the blade in one plane as it falls, independent of the elbow bend.
+carried_grip = rest_all[hand].to_quaternion()
+ground_grip = spear_axis.rotation_difference(Vector((-.12, -1, -.012)).normalized()) @ carried_grip
+for frame in range(49):
+    knees = smooth(frame / 17)
+    hips = smooth((frame - 5) / 20)
+    slip = smooth((frame - 6) / 24)
+    settle = smooth((frame - 16) / 24)
+    chest_drop = .17 * knees
+    pelvis = Matrix.Translation((-.10 * hips, -.07 * hips, -.31 * hips)) @ around(
+        rest_all['Hips'].translation, Matrix.Rotation(-.20 * hips, 4, 'Y'))
+    chest = pelvis @ around(rest_all['Hips'].translation, Matrix.Rotation(chest_drop, 4, 'X'))
+    pose = {n: (chest if descendant(n, 'Chest') else pelvis) @ m for n, m in rest_all.items()}
+    neck = chest @ around(rest_all['Neck'].translation, Matrix.Rotation(.32 * knees + .064 * settle, 4, 'X'))
+    pose['Neck'] = neck @ rest_all['Neck']
+    pose['Head'] = neck @ around(rest_all['Head'].translation,
+        Matrix.Rotation(-.16 * knees - .045 * settle, 4, 'X') @ Matrix.Rotation(-.16 * settle, 4, 'Z')) @ rest_all['Head']
+    for side, sign in [('L', 1), ('R', -1)]:
+        fold_mount_leg(pose, 'Fore', side, sign, knees)
+        fold_mount_leg(pose, 'Hind', side, sign, hips)
+
+    # Curl the tail to the far side, letting each segment land in sequence.
+    tail = pelvis
+    for i, n in enumerate(('TailBase', 'TailMid', 'TailTip', 'TailEnd')):
+        curl = smooth((frame - 9 - i * 3) / 18)
+        pitch = (.02, .14, .10, .06)[i]
+        tail = tail @ around(rest_all[n].translation,
+            Matrix.Rotation(-.17 * curl, 4, 'Z') @ Matrix.Rotation(pitch * curl, 4, 'X'))
+        pose[n] = tail @ rest_all[n]
+
+    seat = rest_all['Rider_Hips'].translation
+    seat_position = (chest @ seat).lerp(Vector((-1.40, .22, .518)), slip)
+    tumble = Matrix.Rotation(-1.28 * slip, 4, 'Y') @ Matrix.Rotation(.42 * slip, 4, 'X')
+    rider = Matrix.Translation(seat_position) @ tumble @ chest.to_quaternion().to_matrix().to_4x4() @ Matrix.Translation(-seat)
+    for n in bones:
+        if descendant(n, 'Rider_Hips'):
+            pose[n] = rider @ rest_all[n]
+    for side, sign in [('Left', 1), ('Right', -1)]:
+        elbow_wrist_height = (.16, .08) if side == 'Right' else (.23, .21)
+        settle_rider_limb(pose, side, ('Arm', 'ForeArm', 'Hand'),
+            ((sign * .60, .65), (-.28, -.90)), elbow_wrist_height, slip)
+        settle_rider_limb(pose, side, ('UpLeg', 'Leg', 'Foot'),
+            ((sign * .55, .80), (.30, .95)), (.22, .15), slip)
+    # As the reins slide out, turn the rein hand back toward the bridle.
+    # This also keeps the slack leather draped above the ground.
+    rein_hand = 'Rider_LeftHand'
+    open_palm = Matrix.Rotation(-.60, 4, 'X') @ rest_all[rein_hand]
+    palm = pose[rein_hand].to_quaternion().slerp(open_palm.to_quaternion(), slip)
+    pose[rein_hand] = Matrix.Translation(pose[rein_hand].translation) @ palm.to_matrix().to_4x4()
+    grip = carried_grip.slerp(ground_grip, slip).to_matrix().to_4x4()
+    grip.translation = pose[hand].translation
+    pose[hand] = grip
+    pose['SpearTip'] = grip @ rest_all[hand].inverted() @ rest_all['SpearTip']
+    key_pose(frame, pose)
+
+action['loop'] = False
+action['hold_last_frame'] = True
 
 for action in bpy.data.actions:
     action.use_fake_user=True
@@ -426,6 +551,15 @@ out=ROOT/'.building-lizard-rider.glb'
 bpy.ops.export_scene.gltf(filepath=str(out),export_format='GLB',use_selection=True,export_apply=False,export_materials='EXPORT',export_normals=True,export_texcoords=True,export_yup=True,export_extras=True,export_animations=True,export_animation_mode='ACTIONS',export_frame_range=False,export_force_sampling=True,export_skins=True,export_all_influences=False,export_rest_position_armature=True)
 out.replace(ROOT/'lizard-rider.glb')
 report={'format':1,'input_hashes':HASHES,'rider_scale':SCALE,'rider_hip':list(HIP),'runtime_scale':.7,'bones':len(bones),'triangles':sum(sum(len(p.vertices)-2 for p in obj.data.polygons) for obj in all_meshes),'skin_nodes':skin_nodes,'faction_nodes':faction_nodes,'unlit_nodes':unlit_nodes,'rider_meshes':mesh_report,'stirrup_fit':stirrup_adjustments,'left_grip':list(left_grip),'spear':{'node':'Lancer Spear','hand_bone':hand,'tip_bone':'SpearTip','source':'characters/mounts/source/horseman-lancer/horseman-lancer.blend','tip_samples':tip_samples},'clips':[{'name':'Idle_Loop','duration':2,'loop':True},{'name':'Walk_Loop','duration':1.2,'speed':.65,'loop':True},{'name':'Trot_Loop','duration':.8,'speed':1.25,'loop':True},{'name':'Thrust','duration':22/30,'strike_time':8/30,'loop':False},{'name':'Death','duration':1.6,'loop':False}],'changes':'Seated existing modular parts; local armor recolor; original spear mesh socket transform; rider compensation, fitted reins/stirrups and adapted thrust.'}
+report['spear']['riding_carry'] = {
+    'wrist_translation_follow': WRIST_GAIT_FOLLOW,
+    'grip_rotation_follow': SPEAR_GAIT_FOLLOW,
+    'method': 'Solve the right elbow against the braced wrist during idle, walk and trot.'
+}
+report['death'] = {
+    'grounded_hold_frame': 40,
+    'motion': 'Front knees buckle, hips drop, rider slips onto the spear side, tail and spear settle.'
+}
 (SOURCE/'animation-report.json').write_text(json.dumps(report,indent=2)+'\n')
 for path in INPUTS:assert hashlib.sha256(path.read_bytes()).hexdigest()==HASHES[str(path.relative_to(ART))]
 print('LIZARD RIDER READY',len(bones),'bones',report['triangles'],'triangles')

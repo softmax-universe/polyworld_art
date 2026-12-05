@@ -698,7 +698,12 @@
           2.118157386779785
         ]
       }
-    ]
+    ],
+    "riding_carry": {
+      "wrist_translation_follow": 0.05,
+      "grip_rotation_follow": 0.03,
+      "method": "Solve the right elbow against the braced wrist during idle, walk and trot."
+    }
   },
   "clips": [
     {
@@ -730,5 +735,9 @@
       "loop": false
     }
   ],
-  "changes": "Seated existing modular parts; local armor recolor; original spear mesh socket transform; rider compensation, fitted reins/stirrups and adapted thrust."
+  "changes": "Seated existing modular parts; local armor recolor; original spear mesh socket transform; rider compensation, fitted reins/stirrups and adapted thrust.",
+  "death": {
+    "grounded_hold_frame": 40,
+    "motion": "Front knees buckle, hips drop, rider slips onto the spear side, tail and spear settle."
+  }
 }

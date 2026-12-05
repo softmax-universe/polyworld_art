@@ -290,5 +290,19 @@
       "segment": 0,
       "t": 0.0
     }
-  ]
+  ],
+  "braced_carry_at_120hz": {
+    "Idle_Loop": {
+      "shaft_swing_degrees": 0.05061910872145736,
+      "tip_excursion_model_units": 0.0024470524765461228
+    },
+    "Walk_Loop": {
+      "shaft_swing_degrees": 0.12611375347604448,
+      "tip_excursion_model_units": 0.0070312982578658026
+    },
+    "Trot_Loop": {
+      "shaft_swing_degrees": 0.19894326880513025,
+      "tip_excursion_model_units": 0.010170466264168834
+    }
+  }
 }

@@ -541,7 +541,7 @@
       "creator": "Softmax / Polyworld contributors, with Codex",
       "title": "Polyworld mounted lizard lancer",
       "origin": "Original lizard mount plus existing project CC0 modular character, armor, facial parts and spear. Exact dependencies and modifications in characters/mounts/source/lizard-rider/provenance.json.",
-      "changes": "Assembled a blue monster rider with pointed ears and viper eyes, fitted existing armor and spear, and authored mounted pose and combat animation.",
+      "changes": "Assembled a blue monster rider with pointed ears and viper eyes, fitted existing armor and spear, and authored mounted pose and combat animation. Stabilized the spear grip and shaft during travel by animating the rider's weapon arm. The lizard folds its forelegs and lowers its chin as the rider falls onto the spear side and settles with both hands below the shoulders. The spear comes to rest on the ground beside the rider.",
       "notice": "characters/mounts/source/lizard-rider/license.md"
     }
   },
@@ -10259,8 +10259,8 @@
       "path": "characters/mounts/lizard-rider.glb",
       "license": "CC0-1.0",
       "source": "lvdLizardRider",
-      "sha256": "54ad2274d51327e067428d9ab3736411f972c580c24804ff873a458f5a9cbe97",
-      "bytes": 3855692
+      "sha256": "3e2183b623089e63c3ed21b4075361b3d59d9d4a1a180ea00085b76c7aa1d562",
+      "bytes": 3890364
     },
     {
       "path": "characters/mounts/lizard-saddle.glb",
@@ -10455,8 +10455,8 @@
       "path": "characters/mounts/source/lizard-rider/animation-report.json",
       "license": "CC0-1.0",
       "source": "lvdLizardRider",
-      "sha256": "d4aac3fbfc68ceba9f304593a26d5bd85d44bcd7493604c78658aae68ad0a75a",
-      "bytes": 17910
+      "sha256": "d85d85f75c2f6cadeeb71beabb26548d99ddb8404fa0367dd9a0fd51ae37854e",
+      "bytes": 18260
     },
     {
       "path": "characters/mounts/source/lizard-rider/license.md",
@@ -10469,15 +10469,15 @@
       "path": "characters/mounts/source/lizard-rider/lizard-rider.blend",
       "license": "CC0-1.0",
       "source": "lvdLizardRider",
-      "sha256": "f17ce1990e355b8e17acf66d6401a5559d3eeb6d23360092b1ed4e316bad0217",
-      "bytes": 4597806
+      "sha256": "baf7607dd6f1af8337969858ecc4f0eb3a01a2123497a7e53f528f5b014a4537",
+      "bytes": 4659148
     },
     {
       "path": "characters/mounts/source/lizard-rider/provenance.json",
       "license": "CC0-1.0",
       "source": "lvdLizardRider",
-      "sha256": "6006ca1baa4a1559100ed3d8d33892539e58b1691e1b0f987c4e8b42a1b1bae4",
-      "bytes": 3427
+      "sha256": "68e6257b6c9ed25bfb5ae615e5a5a9fb87b80ebc824dc337e0fa2825475214e9",
+      "bytes": 4525
     },
     {
       "path": "characters/mounts/source/lizard-rider/rider-dependencies.json",
@@ -10518,8 +10518,8 @@
       "path": "characters/mounts/source/lizard-rider/spear-clearance.json",
       "license": "CC0-1.0",
       "source": "lvdLizardRider",
-      "sha256": "656c5aafa01dde83190427fcd63a77a1f9adc2256d328083b1b78a1a21bc3d49",
-      "bytes": 6859
+      "sha256": "5f00da0f56d94510d3e697cbb30eedd433141b42b3c6ec8f97b70036ce63f0aa",
+      "bytes": 7290
     },
     {
       "path": "characters/mounts/source/lizard/animation-report.json",
@@ -15985,8 +15985,8 @@
       "path": "skills/scripts/modeling_animals/assemble_lizard_rider.py",
       "license": "MIT",
       "source": "code",
-      "sha256": "5cba7b4361fecc9c995bc4b5c887d049a7a93af3aa359b02c941e5d9503af923",
-      "bytes": 22200
+      "sha256": "896667d35bb31230e78d7f861800fb75a4ba22caa087dce5ca9ad17ca91095e1",
+      "bytes": 29233
     },
     {
       "path": "skills/scripts/modeling_animals/build_horse.py",
@@ -16034,8 +16034,8 @@
       "path": "skills/scripts/modeling_animals/verify_lizard_rider.py",
       "license": "MIT",
       "source": "code",
-      "sha256": "37ce71493e26d67ec123ec2f3fa58f9714d82ac809a75f87a6045ba7213768d6",
-      "bytes": 4088
+      "sha256": "67d67a9f49f44cdaea40a3a1c1f6deca56395f0468d39da981203d6b69cd611e",
+      "bytes": 6952
     },
     {
       "path": "skills/scripts/modeling_buildings/build_heartleaf_details.py",
