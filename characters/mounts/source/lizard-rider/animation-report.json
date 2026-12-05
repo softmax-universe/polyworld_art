@@ -1,0 +1,734 @@
+{
+  "format": 1,
+  "input_hashes": {
+    "characters/mounts/source/lizard/lizard-animated.blend": "2091a8fc04edf42ed45c18e30c88ff0e8e70bda3ebc19652b65e54a082e11eee",
+    "characters/mounts/source/lizard-rider/rider-parts.glb": "9bbe870203264aa93c63ece701441d09516e6011413cff702386cae4c60d435e",
+    "characters/mounts/source/horseman-lancer/horseman-lancer.blend": "3979f6277688e1946c71fdd51b4ed62f35077f9207027edbe6c4d2fbd690d2d3"
+  },
+  "rider_scale": 0.62,
+  "rider_hip": [
+    0.0,
+    0.10000000149011612,
+    1.600000023841858
+  ],
+  "runtime_scale": 0.7,
+  "bones": 45,
+  "triangles": 18642,
+  "skin_nodes": [
+    "Rider Skin Ears_Elf_Left",
+    "Rider Skin Ears_Elf_Right",
+    "Rider Skin GotaHand.Left",
+    "Rider Skin GotaHand.Right",
+    "Rider Skin GotaSkinUpper",
+    "Rider Skin Head",
+    "Rider Skin Nose_Tiny"
+  ],
+  "faction_nodes": [
+    "Rider Faction Gota_demon_hunter_RedTabard"
+  ],
+  "unlit_nodes": [
+    "Rider Brow_Atlas02",
+    "Rider Eyes_Monster05",
+    "Rider Mouth_Atlas02"
+  ],
+  "rider_meshes": [
+    {
+      "name": "Rider Brow_Atlas02",
+      "source_node": "Brow_Atlas02",
+      "vertices": 325,
+      "triangles": 576
+    },
+    {
+      "name": "Rider Skin Ears_Elf_Left",
+      "source_node": "Ears_Elf_Left",
+      "vertices": 142,
+      "triangles": 156
+    },
+    {
+      "name": "Rider Skin Ears_Elf_Right",
+      "source_node": "Ears_Elf_Right",
+      "vertices": 142,
+      "triangles": 156
+    },
+    {
+      "name": "Rider Eyes_Monster05",
+      "source_node": "Eyes_Monster05",
+      "vertices": 325,
+      "triangles": 576
+    },
+    {
+      "name": "Rider Gota_arcanist_circlet",
+      "source_node": "Gota_arcanist_circlet",
+      "vertices": 336,
+      "triangles": 208
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Belt",
+      "source_node": "Gota_demon_hunter_Belt",
+      "vertices": 1008,
+      "triangles": 504
+    },
+    {
+      "name": "Rider Gota_demon_hunter_BootCuffs",
+      "source_node": "Gota_demon_hunter_BootCuffs",
+      "vertices": 1920,
+      "triangles": 960
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Boots",
+      "source_node": "Gota_demon_hunter_Boots",
+      "vertices": 7854,
+      "triangles": 2620
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip-1Back0",
+      "source_node": "Gota_demon_hunter_Hip-1Back0",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip-1Back1",
+      "source_node": "Gota_demon_hunter_Hip-1Back1",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip-1Front0",
+      "source_node": "Gota_demon_hunter_Hip-1Front0",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip-1Front1",
+      "source_node": "Gota_demon_hunter_Hip-1Front1",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip1Back0",
+      "source_node": "Gota_demon_hunter_Hip1Back0",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip1Back1",
+      "source_node": "Gota_demon_hunter_Hip1Back1",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip1Front0",
+      "source_node": "Gota_demon_hunter_Hip1Front0",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Hip1Front1",
+      "source_node": "Gota_demon_hunter_Hip1Front1",
+      "vertices": 40,
+      "triangles": 16
+    },
+    {
+      "name": "Rider Faction Gota_demon_hunter_RedTabard",
+      "source_node": "Gota_demon_hunter_RedTabard",
+      "vertices": 70,
+      "triangles": 28
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Trousers",
+      "source_node": "Gota_demon_hunter_Trousers",
+      "vertices": 3712,
+      "triangles": 1856
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Trousers_BootCut2",
+      "source_node": "Gota_demon_hunter_Trousers_BootCut2",
+      "vertices": 768,
+      "triangles": 384
+    },
+    {
+      "name": "Rider Gota_demon_hunter_Trousers_BootCut3",
+      "source_node": "Gota_demon_hunter_Trousers_BootCut3",
+      "vertices": 1152,
+      "triangles": 576
+    },
+    {
+      "name": "Rider Gota_druid_warden_bark_body",
+      "source_node": "Gota_druid_warden_bark_body",
+      "vertices": 3124,
+      "triangles": 1490
+    },
+    {
+      "name": "Rider Gota_druid_warden_bark_center_False",
+      "source_node": "Gota_druid_warden_bark_center_False",
+      "vertices": 36,
+      "triangles": 12
+    },
+    {
+      "name": "Rider Gota_druid_warden_bark_center_True",
+      "source_node": "Gota_druid_warden_bark_center_True",
+      "vertices": 36,
+      "triangles": 12
+    },
+    {
+      "name": "Rider Gota_druid_warden_bark_cross_left",
+      "source_node": "Gota_druid_warden_bark_cross_left",
+      "vertices": 30,
+      "triangles": 10
+    },
+    {
+      "name": "Rider Gota_druid_warden_bark_cross_right",
+      "source_node": "Gota_druid_warden_bark_cross_right",
+      "vertices": 30,
+      "triangles": 10
+    },
+    {
+      "name": "Rider Gota_druid_warden_cuff_-1",
+      "source_node": "Gota_druid_warden_cuff_-1",
+      "vertices": 120,
+      "triangles": 192
+    },
+    {
+      "name": "Rider Gota_druid_warden_cuff_1",
+      "source_node": "Gota_druid_warden_cuff_1",
+      "vertices": 121,
+      "triangles": 192
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_back_leaf",
+      "source_node": "Gota_druid_warden_mantle_back_leaf",
+      "vertices": 30,
+      "triangles": 10
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_False_-1_0",
+      "source_node": "Gota_druid_warden_mantle_False_-1_0",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_False_-1_1",
+      "source_node": "Gota_druid_warden_mantle_False_-1_1",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_False_-1_2",
+      "source_node": "Gota_druid_warden_mantle_False_-1_2",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_False_1_0",
+      "source_node": "Gota_druid_warden_mantle_False_1_0",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_False_1_1",
+      "source_node": "Gota_druid_warden_mantle_False_1_1",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_False_1_2",
+      "source_node": "Gota_druid_warden_mantle_False_1_2",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_True_-1_0",
+      "source_node": "Gota_druid_warden_mantle_True_-1_0",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_True_-1_1",
+      "source_node": "Gota_druid_warden_mantle_True_-1_1",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_True_-1_2",
+      "source_node": "Gota_druid_warden_mantle_True_-1_2",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_True_1_0",
+      "source_node": "Gota_druid_warden_mantle_True_1_0",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_True_1_1",
+      "source_node": "Gota_druid_warden_mantle_True_1_1",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Gota_druid_warden_mantle_True_1_2",
+      "source_node": "Gota_druid_warden_mantle_True_1_2",
+      "vertices": 24,
+      "triangles": 8
+    },
+    {
+      "name": "Rider Skin GotaHand.Left",
+      "source_node": "GotaHand.Left",
+      "vertices": 411,
+      "triangles": 540
+    },
+    {
+      "name": "Rider Skin GotaHand.Right",
+      "source_node": "GotaHand.Right",
+      "vertices": 404,
+      "triangles": 540
+    },
+    {
+      "name": "Rider Skin GotaSkinUpper",
+      "source_node": "GotaSkinUpper",
+      "vertices": 951,
+      "triangles": 1824
+    },
+    {
+      "name": "Rider Skin Head",
+      "source_node": "Head",
+      "vertices": 206,
+      "triangles": 284
+    },
+    {
+      "name": "Rider Mouth_Atlas02",
+      "source_node": "Mouth_Atlas02",
+      "vertices": 325,
+      "triangles": 576
+    },
+    {
+      "name": "Rider Skin Nose_Tiny",
+      "source_node": "Nose_Tiny",
+      "vertices": 65,
+      "triangles": 60
+    }
+  ],
+  "stirrup_fit": [
+    {
+      "node": "Lizard stirrup leather -1",
+      "ankle": [
+        -0.5071489810943604,
+        0.11172014474868774,
+        1.2472177743911743
+      ],
+      "tread_z": 1.1672177743911742
+    },
+    {
+      "node": "Lizard stirrup -1",
+      "ankle": [
+        -0.5071489810943604,
+        0.11172014474868774,
+        1.2472177743911743
+      ],
+      "tread_z": 1.1672177743911742
+    },
+    {
+      "node": "Lizard stirrup tread -1",
+      "ankle": [
+        -0.5071489810943604,
+        0.11172014474868774,
+        1.2472177743911743
+      ],
+      "tread_z": 1.1672177743911742
+    },
+    {
+      "node": "Lizard stirrup leather 1",
+      "ankle": [
+        0.5071489810943604,
+        0.11172014474868774,
+        1.2472177743911743
+      ],
+      "tread_z": 1.1672177743911742
+    },
+    {
+      "node": "Lizard stirrup 1",
+      "ankle": [
+        0.5071489810943604,
+        0.11172014474868774,
+        1.2472177743911743
+      ],
+      "tread_z": 1.1672177743911742
+    },
+    {
+      "node": "Lizard stirrup tread 1",
+      "ankle": [
+        0.5071489810943604,
+        0.11172014474868774,
+        1.2472177743911743
+      ],
+      "tread_z": 1.1672177743911742
+    }
+  ],
+  "left_grip": [
+    0.22538462281227112,
+    -0.1309872418642044,
+    1.7695094347000122
+  ],
+  "spear": {
+    "node": "Lancer Spear",
+    "hand_bone": "Rider_RightHand",
+    "tip_bone": "SpearTip",
+    "source": "characters/mounts/source/horseman-lancer/horseman-lancer.blend",
+    "tip_samples": [
+      {
+        "frame": 0,
+        "time": 0.0,
+        "tip_blender": [
+          -0.14361552894115448,
+          -2.118157386779785,
+          3.244271993637085
+        ],
+        "tip_gltf": [
+          -0.14361552894115448,
+          3.244271993637085,
+          2.118157386779785
+        ]
+      },
+      {
+        "frame": 1,
+        "time": 0.03333333333333333,
+        "tip_blender": [
+          -0.32405775785446167,
+          -2.2982215881347656,
+          2.916409730911255
+        ],
+        "tip_gltf": [
+          -0.32405775785446167,
+          2.916409730911255,
+          2.2982215881347656
+        ]
+      },
+      {
+        "frame": 2,
+        "time": 0.06666666666666667,
+        "tip_blender": [
+          -0.6705572605133057,
+          -2.45882511138916,
+          2.245208501815796
+        ],
+        "tip_gltf": [
+          -0.6705572605133057,
+          2.245208501815796,
+          2.45882511138916
+        ]
+      },
+      {
+        "frame": 3,
+        "time": 0.1,
+        "tip_blender": [
+          -0.8538534641265869,
+          -2.4468889236450195,
+          1.8688536882400513
+        ],
+        "tip_gltf": [
+          -0.8538534641265869,
+          1.8688536882400513,
+          2.4468889236450195
+        ]
+      },
+      {
+        "frame": 4,
+        "time": 0.13333333333333333,
+        "tip_blender": [
+          -0.8410407304763794,
+          -2.474884271621704,
+          1.866183876991272
+        ],
+        "tip_gltf": [
+          -0.8410407304763794,
+          1.866183876991272,
+          2.474884271621704
+        ]
+      },
+      {
+        "frame": 5,
+        "time": 0.16666666666666666,
+        "tip_blender": [
+          -0.8104871511459351,
+          -2.5414018630981445,
+          1.8573814630508423
+        ],
+        "tip_gltf": [
+          -0.8104871511459351,
+          1.8573814630508423,
+          2.5414018630981445
+        ]
+      },
+      {
+        "frame": 6,
+        "time": 0.2,
+        "tip_blender": [
+          -0.7740199565887451,
+          -2.6201913356781006,
+          1.8424010276794434
+        ],
+        "tip_gltf": [
+          -0.7740199565887451,
+          1.8424010276794434,
+          2.6201913356781006
+        ]
+      },
+      {
+        "frame": 7,
+        "time": 0.23333333333333334,
+        "tip_blender": [
+          -0.743466317653656,
+          -2.6855382919311523,
+          1.8261239528656006
+        ],
+        "tip_gltf": [
+          -0.743466317653656,
+          1.8261239528656006,
+          2.6855382919311523
+        ]
+      },
+      {
+        "frame": 8,
+        "time": 0.26666666666666666,
+        "tip_blender": [
+          -0.7306535243988037,
+          -2.7127254009246826,
+          1.8182936906814575
+        ],
+        "tip_gltf": [
+          -0.7306535243988037,
+          1.8182936906814575,
+          2.7127254009246826
+        ]
+      },
+      {
+        "frame": 9,
+        "time": 0.3,
+        "tip_blender": [
+          -0.7306535243988037,
+          -2.7127254009246826,
+          1.8182936906814575
+        ],
+        "tip_gltf": [
+          -0.7306535243988037,
+          1.8182936906814575,
+          2.7127254009246826
+        ]
+      },
+      {
+        "frame": 10,
+        "time": 0.3333333333333333,
+        "tip_blender": [
+          -0.7306535243988037,
+          -2.7127254009246826,
+          1.8182936906814575
+        ],
+        "tip_gltf": [
+          -0.7306535243988037,
+          1.8182936906814575,
+          2.7127254009246826
+        ]
+      },
+      {
+        "frame": 11,
+        "time": 0.36666666666666664,
+        "tip_blender": [
+          -0.7231377363204956,
+          -2.7115638256073,
+          1.8383686542510986
+        ],
+        "tip_gltf": [
+          -0.7231377363204956,
+          1.8383686542510986,
+          2.7115638256073
+        ]
+      },
+      {
+        "frame": 12,
+        "time": 0.4,
+        "tip_blender": [
+          -0.6946629285812378,
+          -2.705570697784424,
+          1.9138892889022827
+        ],
+        "tip_gltf": [
+          -0.6946629285812378,
+          1.9138892889022827,
+          2.705570697784424
+        ]
+      },
+      {
+        "frame": 13,
+        "time": 0.43333333333333335,
+        "tip_blender": [
+          -0.6484116315841675,
+          -2.6905901432037354,
+          2.0348424911499023
+        ],
+        "tip_gltf": [
+          -0.6484116315841675,
+          2.0348424911499023,
+          2.6905901432037354
+        ]
+      },
+      {
+        "frame": 14,
+        "time": 0.4666666666666667,
+        "tip_blender": [
+          -0.5881683826446533,
+          -2.661635160446167,
+          2.1894278526306152
+        ],
+        "tip_gltf": [
+          -0.5881683826446533,
+          2.1894278526306152,
+          2.661635160446167
+        ]
+      },
+      {
+        "frame": 15,
+        "time": 0.5,
+        "tip_blender": [
+          -0.5181170701980591,
+          -2.614871025085449,
+          2.3653059005737305
+        ],
+        "tip_gltf": [
+          -0.5181170701980591,
+          2.3653059005737305,
+          2.614871025085449
+        ]
+      },
+      {
+        "frame": 16,
+        "time": 0.5333333333333333,
+        "tip_blender": [
+          -0.44289183616638184,
+          -2.549131155014038,
+          2.5498855113983154
+        ],
+        "tip_gltf": [
+          -0.44289183616638184,
+          2.5498855113983154,
+          2.549131155014038
+        ]
+      },
+      {
+        "frame": 17,
+        "time": 0.5666666666666667,
+        "tip_blender": [
+          -0.3674088418483734,
+          -2.4668161869049072,
+          2.7309114933013916
+        ],
+        "tip_gltf": [
+          -0.3674088418483734,
+          2.7309114933013916,
+          2.4668161869049072
+        ]
+      },
+      {
+        "frame": 18,
+        "time": 0.6,
+        "tip_blender": [
+          -0.29656094312667847,
+          -2.374119758605957,
+          2.897169828414917
+        ],
+        "tip_gltf": [
+          -0.29656094312667847,
+          2.897169828414917,
+          2.374119758605957
+        ]
+      },
+      {
+        "frame": 19,
+        "time": 0.6333333333333333,
+        "tip_blender": [
+          -0.23490993678569794,
+          -2.2806036472320557,
+          3.0390284061431885
+        ],
+        "tip_gltf": [
+          -0.23490993678569794,
+          3.0390284061431885,
+          2.2806036472320557
+        ]
+      },
+      {
+        "frame": 20,
+        "time": 0.6666666666666666,
+        "tip_blender": [
+          -0.186506450176239,
+          -2.1982245445251465,
+          3.1485702991485596
+        ],
+        "tip_gltf": [
+          -0.186506450176239,
+          3.1485702991485596,
+          2.1982245445251465
+        ]
+      },
+      {
+        "frame": 21,
+        "time": 0.7,
+        "tip_blender": [
+          -0.15493528544902802,
+          -2.1399619579315186,
+          3.2191407680511475
+        ],
+        "tip_gltf": [
+          -0.15493528544902802,
+          3.2191407680511475,
+          2.1399619579315186
+        ]
+      },
+      {
+        "frame": 22,
+        "time": 0.7333333333333333,
+        "tip_blender": [
+          -0.14361552894115448,
+          -2.118157386779785,
+          3.244271993637085
+        ],
+        "tip_gltf": [
+          -0.14361552894115448,
+          3.244271993637085,
+          2.118157386779785
+        ]
+      }
+    ]
+  },
+  "clips": [
+    {
+      "name": "Idle_Loop",
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "speed": 0.65,
+      "loop": true
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "speed": 1.25,
+      "loop": true
+    },
+    {
+      "name": "Thrust",
+      "duration": 0.7333333333333333,
+      "strike_time": 0.26666666666666666,
+      "loop": false
+    },
+    {
+      "name": "Death",
+      "duration": 1.6,
+      "loop": false
+    }
+  ],
+  "changes": "Seated existing modular parts; local armor recolor; original spear mesh socket transform; rider compensation, fitted reins/stirrups and adapted thrust."
+}

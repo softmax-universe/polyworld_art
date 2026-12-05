@@ -1,0 +1,8 @@
+Use case: stylized-concept. Asset type: 4-by-4 square hand-painted color texture atlas for an original low-poly fantasy giant lizard mount in Polyworld.
+Exactly 4 columns and 4 rows of equally sized square texture swatches, covering the full square canvas edge to edge with no gutters, labels, borders, objects or text. Every square is a different continuous material sample with restrained soft painted variation and very low contrast, suitable to map onto polygon strips. Color texture only, no simulated specular, directional lighting, normal map, shadows or 3D bevels. No literal scales or separate objects, no checker pattern inside squares.
+Exact row-major cells from top left:
+Row 1: 1 olive green lizard hide, 2 slightly lighter moss green hide, 3 dark forest-green hide for large patches, 4 golden ochre belly hide.
+Row 2: 5 warm tan belly hide, 6 dark olive dorsal ridge skin, 7 warm reddish-brown worn saddle leather, 8 dark brown leather.
+Row 3: 9 muted aged bronze, 10 matte charcoal iron, 11 warm ivory claw, 12 nearly black mouth cavity.
+Row 4: 13 neutral light gray woven cloth with absolutely no color hue (for faction tint), 14 deep olive body shadow hide, 15 golden amber eye, 16 pale warm cream highlight hide.
+Clean stylized painted texture; broad gentle value changes, subtle broad brush mottling within each swatch. All 16 squares exactly aligned. Matte game materials, no text.

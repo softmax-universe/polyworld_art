@@ -1,0 +1,485 @@
+{
+  "output": "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/mounts/source/lizard-rider/rider-parts.glb",
+  "preset": "Lizard rider parts",
+  "faction": "PeterRiver",
+  "skinRgb": [
+    0.20392157137393951,
+    0.5960784554481506,
+    0.8588235378265381
+  ],
+  "gameBodyHeight": 2.309999942779541,
+  "coordinateSystem": "glTF Y-up; front +Z; raw authored rest scale",
+  "animations": [],
+  "triangles": 14576,
+  "boundsMin": [
+    -1.242575764656067,
+    0.005978377070277929,
+    -0.5850000381469727
+  ],
+  "boundsMax": [
+    1.242575764656067,
+    3.0250000953674316,
+    0.6399999260902405
+  ],
+  "rigNodes": [
+    "Root",
+    "CharacterRig",
+    "Hips",
+    "LeftUpLeg",
+    "LeftLeg",
+    "LeftFoot",
+    "LeftToeBase",
+    "RightUpLeg",
+    "RightLeg",
+    "RightFoot",
+    "RightToeBase",
+    "Spine",
+    "Spine1",
+    "Spine2",
+    "LeftShoulder",
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "Neck",
+    "Head",
+    "RightShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand"
+  ],
+  "meshNodes": [
+    "Head",
+    "GotaSkinUpper",
+    "GotaHand.Left",
+    "GotaHand.Right",
+    "Eyes_Monster05",
+    "Mouth_Atlas02",
+    "Nose_Tiny",
+    "Ears_Elf_Left",
+    "Ears_Elf_Right",
+    "Brow_Atlas02",
+    "Gota_arcanist_circlet",
+    "Gota_druid_warden_bark_body",
+    "Gota_druid_warden_bark_center_False",
+    "Gota_druid_warden_bark_center_True",
+    "Gota_druid_warden_bark_cross_left",
+    "Gota_druid_warden_bark_cross_right",
+    "Gota_druid_warden_cuff_1",
+    "Gota_druid_warden_cuff_-1",
+    "Gota_druid_warden_mantle_back_leaf",
+    "Gota_druid_warden_mantle_False_1_0",
+    "Gota_druid_warden_mantle_False_1_1",
+    "Gota_druid_warden_mantle_False_1_2",
+    "Gota_druid_warden_mantle_False_-1_0",
+    "Gota_druid_warden_mantle_False_-1_1",
+    "Gota_druid_warden_mantle_False_-1_2",
+    "Gota_druid_warden_mantle_True_1_0",
+    "Gota_druid_warden_mantle_True_1_1",
+    "Gota_druid_warden_mantle_True_1_2",
+    "Gota_druid_warden_mantle_True_-1_0",
+    "Gota_druid_warden_mantle_True_-1_1",
+    "Gota_druid_warden_mantle_True_-1_2",
+    "Gota_demon_hunter_Hip1Back0",
+    "Gota_demon_hunter_Hip1Back1",
+    "Gota_demon_hunter_Hip1Front0",
+    "Gota_demon_hunter_Hip1Front1",
+    "Gota_demon_hunter_Hip-1Back0",
+    "Gota_demon_hunter_Hip-1Back1",
+    "Gota_demon_hunter_Hip-1Front0",
+    "Gota_demon_hunter_Hip-1Front1",
+    "Gota_demon_hunter_Trousers",
+    "Gota_demon_hunter_Trousers_BootCut2",
+    "Gota_demon_hunter_Trousers_BootCut3",
+    "Gota_demon_hunter_BootCuffs",
+    "Gota_demon_hunter_Boots",
+    "Gota_demon_hunter_Belt",
+    "Gota_demon_hunter_RedTabard"
+  ],
+  "unlitParts": [
+    "Eyes_Monster05",
+    "Mouth_Atlas02",
+    "Brow_Atlas02"
+  ],
+  "skinNodes": [
+    "GotaSkinUpper",
+    "GotaHand.Left",
+    "GotaHand.Right",
+    "Head",
+    "Nose_Tiny",
+    "Ears_Elf_Left",
+    "Ears_Elf_Right"
+  ],
+  "omittedHiddenMeshes": [
+    "GotaSkinLower",
+    "GotaFoot.Left",
+    "GotaFoot.Right"
+  ],
+  "selectedParts": [
+    {
+      "category": "Body",
+      "id": "body/gota_base",
+      "name": "Gota base",
+      "files": [
+        "body/gota_skin.glb",
+        "body/gota_hand_left.glb",
+        "body/gota_hand_right.glb",
+        "body/gota_foot_left.glb",
+        "body/gota_foot_right.glb"
+      ],
+      "nodes": [
+        "GotaSkinUpper",
+        "GotaSkinLower",
+        "GotaHand.Left",
+        "GotaHand.Right",
+        "GotaFoot.Left",
+        "GotaFoot.Right"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Face",
+      "id": "heads/base",
+      "name": "Base",
+      "files": [
+        "heads/base.glb"
+      ],
+      "nodes": [
+        "Head"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Eyes",
+      "id": "eyes/monster_05_viper",
+      "name": "Monster 05 Viper",
+      "files": [
+        "eyes/monster_05_viper.glb"
+      ],
+      "nodes": [
+        "Eyes_Monster05"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Mouth",
+      "id": "mouths/02_confident_smirk",
+      "name": "02 Confident smirk",
+      "files": [
+        "mouths/02_confident_smirk.glb"
+      ],
+      "nodes": [
+        "Mouth_Atlas02"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Nose",
+      "id": "noses/tiny",
+      "name": "Tiny",
+      "files": [
+        "noses/tiny.glb"
+      ],
+      "nodes": [
+        "Nose_Tiny"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Ears",
+      "id": "ears/elf",
+      "name": "Elf",
+      "files": [
+        "ears/ears_elf_left.glb",
+        "ears/ears_elf_right.glb"
+      ],
+      "nodes": [
+        "Ears_Elf_Left",
+        "Ears_Elf_Right"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Brow",
+      "id": "eyebrows/02_confident",
+      "name": "02 Confident",
+      "files": [
+        "eyebrows/02_confident.glb"
+      ],
+      "nodes": [
+        "Brow_Atlas02"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Headgear",
+      "id": "hats/gota_arcanist_headgear",
+      "name": "Gota Arcanist circlet",
+      "files": [
+        "hats/gota_arcanist_headgear.glb"
+      ],
+      "nodes": [
+        "Gota_arcanist_circlet"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Chest",
+      "id": "clothing/torsos/gota_druid_warden_chest",
+      "name": "Gota Druid Warden bark mantle",
+      "files": [
+        "clothing/torsos/gota_druid_warden_chest.glb"
+      ],
+      "nodes": [
+        "Gota_druid_warden_bark_body",
+        "Gota_druid_warden_bark_center_False",
+        "Gota_druid_warden_bark_cross_left",
+        "Gota_druid_warden_bark_cross_right",
+        "Gota_druid_warden_mantle_False_-1_0",
+        "Gota_druid_warden_mantle_False_-1_1",
+        "Gota_druid_warden_mantle_False_-1_2",
+        "Gota_druid_warden_mantle_False_1_0",
+        "Gota_druid_warden_mantle_False_1_1",
+        "Gota_druid_warden_mantle_False_1_2",
+        "Gota_druid_warden_bark_center_True",
+        "Gota_druid_warden_mantle_back_leaf",
+        "Gota_druid_warden_mantle_True_-1_0",
+        "Gota_druid_warden_mantle_True_-1_1",
+        "Gota_druid_warden_mantle_True_-1_2",
+        "Gota_druid_warden_mantle_True_1_0",
+        "Gota_druid_warden_mantle_True_1_1",
+        "Gota_druid_warden_mantle_True_1_2",
+        "Gota_druid_warden_cuff_-1",
+        "Gota_druid_warden_cuff_1"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Leg",
+      "id": "clothing/pants/gota_demon_hunter_leg",
+      "name": "Gota Demon Hunter leggings",
+      "files": [
+        "clothing/pants/gota_demon_hunter_leg.glb"
+      ],
+      "nodes": [
+        "Gota_demon_hunter_Trousers",
+        "Gota_demon_hunter_Trousers_BootCut2",
+        "Gota_demon_hunter_Trousers_BootCut3",
+        "Gota_demon_hunter_Hip-1Front0",
+        "Gota_demon_hunter_Hip-1Front1",
+        "Gota_demon_hunter_Hip-1Back0",
+        "Gota_demon_hunter_Hip-1Back1",
+        "Gota_demon_hunter_Hip1Front0",
+        "Gota_demon_hunter_Hip1Front1",
+        "Gota_demon_hunter_Hip1Back0",
+        "Gota_demon_hunter_Hip1Back1"
+      ],
+      "hides": [
+        "GotaSkinLower"
+      ],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Foot",
+      "id": "clothing/boots/gota_demon_hunter_foot",
+      "name": "Gota Demon Hunter boots",
+      "files": [
+        "clothing/boots/gota_demon_hunter_foot.glb"
+      ],
+      "nodes": [
+        "Gota_demon_hunter_Boots",
+        "Gota_demon_hunter_BootCuffs"
+      ],
+      "hides": [
+        "Foot.Left",
+        "Foot.Right",
+        "GotaFoot.Left",
+        "GotaFoot.Right"
+      ],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "category": "Belt",
+      "id": "clothing/belts/gota_demon_hunter_belt",
+      "name": "Gota Demon Hunter belt",
+      "files": [
+        "clothing/belts/gota_demon_hunter_belt.glb"
+      ],
+      "nodes": [
+        "Gota_demon_hunter_Belt",
+        "Gota_demon_hunter_RedTabard"
+      ],
+      "hides": [],
+      "attachmentBone": "",
+      "attachmentPivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attachmentRotation": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "dependencies": [
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/rig/humanoid.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/manifest.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/colors/skin.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/colors/hair.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/colors/eyes.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/colors/hats.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/body/gota_skin.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/body/gota_hand_left.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/body/gota_hand_right.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/body/gota_foot_left.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/body/gota_foot_right.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/body/gota_base.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/heads/base.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/heads/base.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/eyes/monster_05_viper.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/eyes/monster_05_viper.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/eyes/monster_05_viper.png",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/eyes/monster_05_viper.mask.png",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/mouths/02_confident_smirk.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/mouths/02_confident_smirk.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/mouths/02_confident_smirk.png",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/noses/tiny.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/noses/tiny.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/ears/ears_elf_left.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/ears/ears_elf_right.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/ears/elf.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/eyebrows/02_confident.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/eyebrows/02_confident.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/eyebrows/02_confident.png",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/hats/gota_arcanist_headgear.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/hats/gota_arcanist_headgear.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/torsos/gota_druid_warden_chest.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/torsos/gota_druid_warden_chest.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/pants/gota_demon_hunter_leg.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/pants/gota_demon_hunter_leg.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/boots/gota_demon_hunter_foot.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/boots/gota_demon_hunter_foot.json",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/belts/gota_demon_hunter_belt.glb",
+    "/Users/me/p/lvd-lizard-rider/polyworld_art/characters/chargen/clothing/belts/gota_demon_hunter_belt.json"
+  ]
+}

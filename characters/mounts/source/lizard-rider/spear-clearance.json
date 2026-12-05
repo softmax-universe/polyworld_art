@@ -1,0 +1,294 @@
+{
+  "required_actions": [
+    "Death",
+    "Idle_Loop",
+    "Thrust",
+    "Trot_Loop",
+    "Walk_Loop"
+  ],
+  "bones": 45,
+  "mesh_count": 95,
+  "triangles": 18642,
+  "strike_frame": 8,
+  "sampled_attack_frames": 23,
+  "clearance_method": "nearest-surface distance of shaft centerline sampled every0.015 authoring units minus interpolated shaft radius; all spearhead vertices; against body, head and eyelid surfaces",
+  "minimum_clearance": 0.06153743968921915,
+  "samples": [
+    {
+      "frame": 0,
+      "clearance": 0.40540169594422676,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.6536073684692383,
+        0.5593013167381287,
+        1.5867977142333984
+      ],
+      "segment": 0,
+      "t": 0.0
+    },
+    {
+      "frame": 1,
+      "clearance": 0.46444170235161986,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.6053765416145325,
+        0.5897620320320129,
+        1.6904773712158203
+      ],
+      "segment": 0,
+      "t": 1.0
+    },
+    {
+      "frame": 2,
+      "clearance": 0.32139197759372906,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.6200495958328247,
+        -1.3892608880996704,
+        2.1145706176757812
+      ],
+      "segment": 5,
+      "t": 0.7391304347826086
+    },
+    {
+      "frame": 3,
+      "clearance": 0.18705215287393298,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.7360761761665344,
+        -1.4654120206832886,
+        1.8982970714569092
+      ],
+      "segment": 5,
+      "t": 0.7913043478260869
+    },
+    {
+      "frame": 4,
+      "clearance": 0.17416567392265675,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.7197009921073914,
+        -1.4637199640274048,
+        1.8965178728103638
+      ],
+      "segment": 5,
+      "t": 0.7739130434782608
+    },
+    {
+      "frame": 5,
+      "clearance": 0.14409847781489218,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.6820226311683655,
+        -1.4708645343780518,
+        1.889496922492981
+      ],
+      "segment": 5,
+      "t": 0.7391304347826086
+    },
+    {
+      "frame": 6,
+      "clearance": 0.10855658993395859,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.6348679065704346,
+        -1.460593581199646,
+        1.8771882057189941
+      ],
+      "segment": 5,
+      "t": 0.6869565217391305
+    },
+    {
+      "frame": 7,
+      "clearance": 0.0760168635182137,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.5936270356178284,
+        -1.436880111694336,
+        1.8635824918746948
+      ],
+      "segment": 5,
+      "t": 0.6347826086956522
+    },
+    {
+      "frame": 8,
+      "clearance": 0.06153743968921915,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.5772517323493958,
+        -1.4343810081481934,
+        1.856642723083496
+      ],
+      "segment": 5,
+      "t": 0.6173913043478261
+    },
+    {
+      "frame": 9,
+      "clearance": 0.06153743968921915,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.5772517323493958,
+        -1.4343810081481934,
+        1.856642723083496
+      ],
+      "segment": 5,
+      "t": 0.6173913043478261
+    },
+    {
+      "frame": 10,
+      "clearance": 0.06153743968921915,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.5772517323493958,
+        -1.4343810081481934,
+        1.856642723083496
+      ],
+      "segment": 5,
+      "t": 0.6173913043478261
+    },
+    {
+      "frame": 11,
+      "clearance": 0.068988117865317,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.574381411075592,
+        -1.4324116706848145,
+        1.8668277263641357
+      ],
+      "segment": 5,
+      "t": 0.6173913043478261
+    },
+    {
+      "frame": 12,
+      "clearance": 0.10133818494472685,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.5634811520576477,
+        -1.4242103099822998,
+        1.9051220417022705
+      ],
+      "segment": 5,
+      "t": 0.6173913043478261
+    },
+    {
+      "frame": 13,
+      "clearance": 0.15971136023394425,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.5468924045562744,
+        -1.42331862449646,
+        1.9671788215637207
+      ],
+      "segment": 5,
+      "t": 0.6260869565217392
+    },
+    {
+      "frame": 14,
+      "clearance": 0.24043995735081924,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.5239494442939758,
+        -1.4130939245224,
+        2.047924518585205
+      ],
+      "segment": 5,
+      "t": 0.6347826086956522
+    },
+    {
+      "frame": 15,
+      "clearance": 0.33666959981604605,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.49576419591903687,
+        -1.3774659633636475,
+        2.138741970062256
+      ],
+      "segment": 5,
+      "t": 0.6347826086956522
+    },
+    {
+      "frame": 16,
+      "clearance": 0.4416827430076029,
+      "object": "Lizard angular upper eyelids",
+      "point": [
+        -0.4656717777252197,
+        -1.3170170783996582,
+        2.2301387786865234
+      ],
+      "segment": 5,
+      "t": 0.6260869565217392
+    },
+    {
+      "frame": 17,
+      "clearance": 0.4435877487498445,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.5378071069717407,
+        0.5369390845298767,
+        1.7112879753112793
+      ],
+      "segment": 0,
+      "t": 0.3333333333333333
+    },
+    {
+      "frame": 18,
+      "clearance": 0.42928728060837223,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.5747331380844116,
+        0.556548535823822,
+        1.66838800907135
+      ],
+      "segment": 0,
+      "t": 0.0
+    },
+    {
+      "frame": 19,
+      "clearance": 0.41701676245363184,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.6063618659973145,
+        0.559712290763855,
+        1.635201096534729
+      ],
+      "segment": 0,
+      "t": 0.0
+    },
+    {
+      "frame": 20,
+      "clearance": 0.4095899918257011,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.6313332319259644,
+        0.5602647066116333,
+        1.609425663948059
+      ],
+      "segment": 0,
+      "t": 0.0
+    },
+    {
+      "frame": 21,
+      "clearance": 0.4062828857896134,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.6477130651473999,
+        0.5596904754638672,
+        1.592749834060669
+      ],
+      "segment": 0,
+      "t": 0.0
+    },
+    {
+      "frame": 22,
+      "clearance": 0.40540169594422676,
+      "object": "Lizard continuous body legs and tail",
+      "point": [
+        -0.6536073684692383,
+        0.5593013167381287,
+        1.5867977142333984
+      ],
+      "segment": 0,
+      "t": 0.0
+    }
+  ]
+}

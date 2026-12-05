@@ -1,0 +1,54 @@
+{
+  "title": "Polyworld giant riding lizard",
+  "creator": "Polyworld project with OpenAI Codex",
+  "license": "CC0-1.0",
+  "process": "Original mirrored procedural Blender geometry, manually specified skeletal weights, analytic planted quadruped gaits, original low-poly tack.",
+  "concept": "concept.png",
+  "atlas": "lizard-atlas.png",
+  "source_script": "skills/scripts/modeling_animals/build_lizard.py",
+  "inputs": [
+    {
+      "path": "characters/mounts/source/lizard/concept.png",
+      "sha256": "1c680cb42d46a583934c9aae6ddb98f53f76ff44e9c5335cff97d405bb1f9e42",
+      "bytes": 1966100,
+      "source": "Original imagegen concept/reference/painted texture for this project",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "characters/mounts/source/lizard/concept-prompt.txt",
+      "sha256": "86193d5066f9e749fe491df4115c21cf0fd3131708a5ba8831e8e90ce3829447",
+      "bytes": 4231,
+      "source": "Original imagegen concept/reference/painted texture for this project",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "characters/mounts/source/lizard/turnaround.png",
+      "sha256": "469d53fc8c8b9c7938a4caa13267b6215ada9bf9c5b6dd220ac055cce613990e",
+      "bytes": 1710730,
+      "source": "Original imagegen concept/reference/painted texture for this project",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "characters/mounts/source/lizard/turnaround-prompt.txt",
+      "sha256": "ee7615a34d1cd8458ffeae2a0142348cddee3135fd619fcf8070e408c0bbdf7e",
+      "bytes": 1258,
+      "source": "Original imagegen concept/reference/painted texture for this project",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "characters/mounts/source/lizard/lizard-atlas.png",
+      "sha256": "4907d91b488604eb69424c1ec24ff99047eeab458f60d2ebc9b6a6c09aa5c2ee",
+      "bytes": 1862860,
+      "source": "Original imagegen concept/reference/painted texture for this project",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "characters/mounts/source/lizard/lizard-atlas-prompt.txt",
+      "sha256": "a1f162977d6659662c02d56c916da26f3ecbe3ac99fc29c55a6d3096be418ec5",
+      "bytes": 1402,
+      "source": "Original imagegen concept/reference/painted texture for this project",
+      "license": "CC0-1.0"
+    }
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "title": "Polyworld mischievous lizard lancer",
+  "creator": "Polyworld contributors with Codex procedural assembly and Blender animation",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "characters/mounts/source/lizard-rider/license.md",
+  "inputs": [
+    {
+      "path": "characters/mounts/source/lizard/lizard-animated.blend",
+      "sha256": "2091a8fc04edf42ed45c18e30c88ff0e8e70bda3ebc19652b65e54a082e11eee",
+      "bytes": 3628073
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/rider-parts.glb",
+      "sha256": "9bbe870203264aa93c63ece701441d09516e6011413cff702386cae4c60d435e",
+      "bytes": 1600472
+    },
+    {
+      "path": "characters/mounts/source/horseman-lancer/horseman-lancer.blend",
+      "sha256": "3979f6277688e1946c71fdd51b4ed62f35077f9207027edbe6c4d2fbd690d2d3",
+      "bytes": 5772397
+    }
+  ],
+  "source_records": [
+    "characters/mounts/source/lizard/license.md",
+    "characters/mounts/source/horseman-lancer/license.md",
+    "characters/mounts/source/lizard-rider/rider-dependencies.json"
+  ],
+  "outputs": [
+    {
+      "path": "characters/mounts/source/lizard-rider/lizard-rider.blend",
+      "sha256": "f17ce1990e355b8e17acf66d6401a5559d3eeb6d23360092b1ed4e316bad0217",
+      "bytes": 4597806
+    },
+    {
+      "path": "characters/mounts/lizard-rider.glb",
+      "sha256": "54ad2274d51327e067428d9ab3736411f972c580c24804ff873a458f5a9cbe97",
+      "bytes": 3855692
+    }
+  ],
+  "assembly": {
+    "script": "skills/scripts/modeling_animals/assemble_lizard_rider.py",
+    "rider_exporter": "polyworld/experiments/chargen/export_lizard_rider_parts.nim",
+    "report": "characters/mounts/source/lizard-rider/animation-report.json"
+  },
+  "clips": [
+    {
+      "name": "Idle_Loop",
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "name": "Walk_Loop",
+      "duration": 1.2,
+      "speed": 0.65,
+      "loop": true
+    },
+    {
+      "name": "Trot_Loop",
+      "duration": 0.8,
+      "speed": 1.25,
+      "loop": true
+    },
+    {
+      "name": "Thrust",
+      "duration": 0.7333333333333333,
+      "strike_time": 0.26666666666666666,
+      "loop": false
+    },
+    {
+      "name": "Death",
+      "duration": 1.6,
+      "loop": false
+    }
+  ],
+  "changes": "Seated existing modular parts; local armor recolor; original spear mesh socket transform; rider compensation, fitted reins/stirrups and adapted thrust.",
+  "preservation": "Input source hashes checked after build; separate bare/saddled lizard preserved; canonical parts and horse/lancer files unchanged.",
+  "validation": {
+    "canonical_export": "rider-parts-roundtrip.json",
+    "source_spear_clearance": "spear-clearance.json",
+    "minimum_surface_clearance": 0.06153743968921915
+  },
+  "runtime_portraits": [
+    {
+      "path": "characters/chargen/portraits/lvd/0_4.png",
+      "sha256": "5a4daf698ab7ce5971cc663682ff2d0088e7cc40770e1e8a757e013c1777d33c",
+      "bytes": 14058,
+      "process": "Rendered from the final mounted lizard GLB using the Polyworld native portrait renderer for the two roster slots."
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/1_4.png",
+      "sha256": "fd135334d03d4ebab53c1b6dca8eef7d572fdf357fcadf3a392b46f361fa4266",
+      "bytes": 14033,
+      "process": "Rendered from the final mounted lizard GLB using the Polyworld native portrait renderer for the two roster slots."
+    }
+  ]
+}

@@ -527,6 +527,22 @@
       "origin": "Native Polyworld model renders created on 2026-12-02 in an isolated integration worktree, using the frozen original CC0 mounted lancer and catapult gameplay variants. Exact model and generator hashes, factions, pose settings and output digests are recorded in characters/chargen/portraits/lvd/mounted-siege-provenance.json.",
       "changes": "Replaced only 0_4.png, 1_4.png, 0_5.png and 1_5.png with views of the actual mounted and siege units for PeterRiver and Amethyst. Used the shared posed-bounds camera and checked all eight runtime faction variants. No third-party artwork added.",
       "notice": "characters/chargen/portraits/lvd/mounted-siege-license.md"
+    },
+    "lvdLizardMount": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors, with Codex and OpenAI imagegen",
+      "title": "Polyworld original lizard mount, tack and animations",
+      "origin": "Original project concept and painted atlas generated with imagegen; original Blender geometry and authored gait. Exact inputs and process in characters/mounts/source/lizard/provenance.json.",
+      "changes": "Created independent bare and saddled lizard models, removable riding gear, editable source and quadruped animation clips from the approved concept.",
+      "notice": "characters/mounts/source/lizard/license.md"
+    },
+    "lvdLizardRider": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors, with Codex",
+      "title": "Polyworld mounted lizard lancer",
+      "origin": "Original lizard mount plus existing project CC0 modular character, armor, facial parts and spear. Exact dependencies and modifications in characters/mounts/source/lizard-rider/provenance.json.",
+      "changes": "Assembled a blue monster rider with pointed ears and viper eyes, fitted existing armor and spear, and authored mounted pose and combat animation.",
+      "notice": "characters/mounts/source/lizard-rider/license.md"
     }
   },
   "files": [
@@ -7505,9 +7521,9 @@
     {
       "path": "characters/chargen/portraits/lvd/0_4.png",
       "license": "CC0-1.0",
-      "source": "lvdMountedSiegePortraits",
-      "sha256": "e96d13ceeb129b162e4fa88ff6de1e69c61d3de9a655a9be229d34fb9742503e",
-      "bytes": 21784
+      "source": "lvdLizardRider",
+      "sha256": "5a4daf698ab7ce5971cc663682ff2d0088e7cc40770e1e8a757e013c1777d33c",
+      "bytes": 14058
     },
     {
       "path": "characters/chargen/portraits/lvd/0_5.png",
@@ -7561,9 +7577,9 @@
     {
       "path": "characters/chargen/portraits/lvd/1_4.png",
       "license": "CC0-1.0",
-      "source": "lvdMountedSiegePortraits",
-      "sha256": "38985733cea1c37b17542a1341416a55495852d5cfba7bc573eefc037144119d",
-      "bytes": 21869
+      "source": "lvdLizardRider",
+      "sha256": "fd135334d03d4ebab53c1b6dca8eef7d572fdf357fcadf3a392b46f361fa4266",
+      "bytes": 14033
     },
     {
       "path": "characters/chargen/portraits/lvd/1_5.png",
@@ -10219,6 +10235,48 @@
       "bytes": 4806360
     },
     {
+      "path": "characters/mounts/lizard-animated.glb",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "f5d94672c5d50a28dbcfd732d1b9d0f4c41e330952cbdba471d2bf0aaaf160a7",
+      "bytes": 2275328
+    },
+    {
+      "path": "characters/mounts/lizard-bare-animated.glb",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "ba58562b4b5431f6a3bd4de990f6bc9ed5b6cd4f22f8cef701a84d0281f0f074",
+      "bytes": 2159796
+    },
+    {
+      "path": "characters/mounts/lizard-bare.glb",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "7a128a607053a6b654abcf67abf955da4fc99cb40c3fa0f7cd77d6215a9250a9",
+      "bytes": 2081628
+    },
+    {
+      "path": "characters/mounts/lizard-rider.glb",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "54ad2274d51327e067428d9ab3736411f972c580c24804ff873a458f5a9cbe97",
+      "bytes": 3855692
+    },
+    {
+      "path": "characters/mounts/lizard-saddle.glb",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "43dcfa030df1de753af93d6e9e7efe4ab2443140185cdc804169379687cf5d74",
+      "bytes": 1983556
+    },
+    {
+      "path": "characters/mounts/lizard.glb",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "ed8ac89e536d4a54bad16fc5cd2f274d71d16ca62fa05517bd01ec9732d53f52",
+      "bytes": 2197156
+    },
+    {
       "path": "characters/mounts/source/horse/animation-license.md",
       "license": "CC0-1.0",
       "source": "lvdHorseAnimation",
@@ -10392,6 +10450,153 @@
       "source": "lvdHorseman",
       "sha256": "0b13cbae2c10d77a96673b64913b77131f386cbb21ea8b7c2ee45808984007e2",
       "bytes": 20867
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/animation-report.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "d4aac3fbfc68ceba9f304593a26d5bd85d44bcd7493604c78658aae68ad0a75a",
+      "bytes": 17910
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/license.md",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "d0e5347784b4e552cbed755c1e954b1a64c5ab593a94163c6d9c63c4930f40f1",
+      "bytes": 1909
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/lizard-rider.blend",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "f17ce1990e355b8e17acf66d6401a5559d3eeb6d23360092b1ed4e316bad0217",
+      "bytes": 4597806
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/provenance.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "6006ca1baa4a1559100ed3d8d33892539e58b1691e1b0f987c4e8b42a1b1bae4",
+      "bytes": 3427
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/rider-dependencies.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "382882983ead1d0b33e1dc77c27fdb8dafc07499417da271eb739183b6ff2a9e",
+      "bytes": 3661
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/rider-parts-roundtrip.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "1cf6f120e3b3b4b58d14834e85291baf31c01afad633bf0e832cf2b7cdafb1db",
+      "bytes": 455
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/rider-parts.glb",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "9bbe870203264aa93c63ece701441d09516e6011413cff702386cae4c60d435e",
+      "bytes": 1600472
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/rider-parts.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "59a88c185ce285da29572ebd4e490f64b4f6279924ac5ea81b3fa538a83d579b",
+      "bytes": 13696
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/rider-preset.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "3aacfd74fb0dd3caeb4f01dee226c34b9749ce1946dd0061838d31a8f611f6e1",
+      "bytes": 2076
+    },
+    {
+      "path": "characters/mounts/source/lizard-rider/spear-clearance.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardRider",
+      "sha256": "656c5aafa01dde83190427fcd63a77a1f9adc2256d328083b1b78a1a21bc3d49",
+      "bytes": 6859
+    },
+    {
+      "path": "characters/mounts/source/lizard/animation-report.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "d7a8408ac2c2bdcf9874f677f688f0aaa21cf0222fe23c0cc927947bf286c566",
+      "bytes": 69437
+    },
+    {
+      "path": "characters/mounts/source/lizard/concept-prompt.txt",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "86193d5066f9e749fe491df4115c21cf0fd3131708a5ba8831e8e90ce3829447",
+      "bytes": 4231
+    },
+    {
+      "path": "characters/mounts/source/lizard/concept.png",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "1c680cb42d46a583934c9aae6ddb98f53f76ff44e9c5335cff97d405bb1f9e42",
+      "bytes": 1966100
+    },
+    {
+      "path": "characters/mounts/source/lizard/geometry-check.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "05a6e09875552390eb485dc16e8cd184e0b014b4a97446d4012f1fd250ef3f7f",
+      "bytes": 46496
+    },
+    {
+      "path": "characters/mounts/source/lizard/license.md",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "6a8d510406a74f9eda58d0184d77d946421a50c5b0c71b95d39ea05755d905e6",
+      "bytes": 358
+    },
+    {
+      "path": "characters/mounts/source/lizard/lizard-animated.blend",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "2091a8fc04edf42ed45c18e30c88ff0e8e70bda3ebc19652b65e54a082e11eee",
+      "bytes": 3628073
+    },
+    {
+      "path": "characters/mounts/source/lizard/lizard-atlas-prompt.txt",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "a1f162977d6659662c02d56c916da26f3ecbe3ac99fc29c55a6d3096be418ec5",
+      "bytes": 1402
+    },
+    {
+      "path": "characters/mounts/source/lizard/lizard-atlas.png",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "4907d91b488604eb69424c1ec24ff99047eeab458f60d2ebc9b6a6c09aa5c2ee",
+      "bytes": 1862860
+    },
+    {
+      "path": "characters/mounts/source/lizard/provenance.json",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "3fd09a216f6ddcef6f293eaba0f7bd07c4214df5a613c59782bd621d71b384b5",
+      "bytes": 2260
+    },
+    {
+      "path": "characters/mounts/source/lizard/turnaround-prompt.txt",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "ee7615a34d1cd8458ffeae2a0142348cddee3135fd619fcf8070e408c0bbdf7e",
+      "bytes": 1258
+    },
+    {
+      "path": "characters/mounts/source/lizard/turnaround.png",
+      "license": "CC0-1.0",
+      "source": "lvdLizardMount",
+      "sha256": "469d53fc8c8b9c7938a4caa13267b6215ada9bf9c5b6dd220ac055cce613990e",
+      "bytes": 1710730
     },
     {
       "path": "characters/mounts/textures/horse-atlas.png",
@@ -15777,6 +15982,13 @@
       "bytes": 11970
     },
     {
+      "path": "skills/scripts/modeling_animals/assemble_lizard_rider.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "5cba7b4361fecc9c995bc4b5c887d049a7a93af3aa359b02c941e5d9503af923",
+      "bytes": 22200
+    },
+    {
       "path": "skills/scripts/modeling_animals/build_horse.py",
       "license": "MIT",
       "source": "authoringTools",
@@ -15791,11 +16003,39 @@
       "bytes": 12734
     },
     {
+      "path": "skills/scripts/modeling_animals/build_lizard.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "6c6fb639313f610bc535539744905a03d25eb462202111d770c65b431b7c80a4",
+      "bytes": 28639
+    },
+    {
+      "path": "skills/scripts/modeling_animals/check_lizard.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "4ae173269d2041bea52515baccbb5786f733d41f7d3cbdf8dbfe8efd55afed0b",
+      "bytes": 2455
+    },
+    {
       "path": "skills/scripts/modeling_animals/export_current_knight.nim",
       "license": "MIT",
       "source": "authoringTools",
       "sha256": "ecd50ba05824e570f5d3a41a51ceda1a265bd59dc55f3be41dff3ac22a518dc9",
       "bytes": 7145
+    },
+    {
+      "path": "skills/scripts/modeling_animals/render_lizard.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "94174b889e5418fb0bf12ffad6ff9e915ffe59c678e02919c591db94120dda80",
+      "bytes": 1745
+    },
+    {
+      "path": "skills/scripts/modeling_animals/verify_lizard_rider.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "37ce71493e26d67ec123ec2f3fa58f9714d82ac809a75f87a6045ba7213768d6",
+      "bytes": 4088
     },
     {
       "path": "skills/scripts/modeling_buildings/build_heartleaf_details.py",

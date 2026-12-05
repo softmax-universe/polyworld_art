@@ -1,0 +1,122 @@
+{
+  "name": "Lizard rider parts",
+  "pose": "A_TPose",
+  "group": "Lizard rider",
+  "hairColor": "Dark brown",
+  "pupilColor": "Amber",
+  "hatColor": "Red",
+  "lineupHidden": false,
+  "skin": 1,
+  "parts": [
+    {
+      "category": "Body",
+      "item": "Gota base",
+      "rgb": []
+    },
+    {
+      "category": "Face",
+      "item": "Base",
+      "rgb": []
+    },
+    {
+      "category": "Eyes",
+      "item": "Monster 05 Viper",
+      "rgb": []
+    },
+    {
+      "category": "Mouth",
+      "item": "02 Confident smirk",
+      "rgb": []
+    },
+    {
+      "category": "Nose",
+      "item": "Tiny",
+      "rgb": []
+    },
+    {
+      "category": "Ears",
+      "item": "Elf",
+      "rgb": []
+    },
+    {
+      "category": "Brow",
+      "item": "02 Confident",
+      "rgb": []
+    },
+    {
+      "category": "Hair",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Beard",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Earring",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Eyewear",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Headgear",
+      "item": "Gota Arcanist circlet",
+      "rgb": []
+    },
+    {
+      "category": "Chest",
+      "item": "Gota Druid Warden bark mantle",
+      "rgb": []
+    },
+    {
+      "category": "Back",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Hand",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Leg",
+      "item": "Gota Demon Hunter leggings",
+      "rgb": []
+    },
+    {
+      "category": "Foot",
+      "item": "Gota Demon Hunter boots",
+      "rgb": []
+    },
+    {
+      "category": "Left hand",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Right hand",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Jacket",
+      "item": "None",
+      "rgb": []
+    },
+    {
+      "category": "Belt",
+      "item": "Gota Demon Hunter belt",
+      "rgb": []
+    },
+    {
+      "category": "Suspenders",
+      "item": "None",
+      "rgb": []
+    }
+  ]
+}
