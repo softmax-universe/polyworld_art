@@ -1,14 +1,14 @@
 {
   "pack": "lvd_buildings_construction",
   "format": "glTF 2.0 binary",
-  "model_count": 18,
+  "model_count": 22,
   "stage_counts": {
-    "foundation": 9,
-    "walls": 9
+    "foundation": 11,
+    "walls": 11
   },
   "coordinates": "Y up, front +Z, meters; each origin matches its completed GLB",
   "loading": "Preserve authored scale and origin. Polyworld loadPropPack currently recenters each asset: use unitHeight=false, then apply placement_offset_after_polyworld_centering in local X/Y/Z before placement rotation and scale.",
-  "textures": "One shared external PNG referenced by relative URI from every GLB",
+  "textures": "Shared external PNGs; Stone Circle uses RockGen stone trim and the LvD cloth/vegetation atlas.",
   "farm_stages": "Bare soil bed, then empty fenced bed; no plants.",
   "models": [
     {
@@ -370,6 +370,100 @@
         0.0,
         -0.0
       ]
+    },
+    {
+      "name": "stone_circle_foundation",
+      "file": "models/construction/foundation/stone_circle_foundation.glb",
+      "triangles": 1356,
+      "dimensions": [
+        3.6832871437072754,
+        0.03856981545686722,
+        3.5845565795898438
+      ],
+      "sha256": "d9457309f7d2def3359e6557d8c2f5383a7ae61ec23e471b19cc538f4b3b0241",
+      "scale_from_original": 1.0,
+      "texture_sources": [
+        "../rockgen/rock-trim-atlas.png"
+      ],
+      "placement_offset_after_polyworld_centering": [
+        -0.011677861213684082,
+        0.0,
+        -0.04319608211517334
+      ],
+      "building": "stone_circle",
+      "stage": "foundation",
+      "completed_model": "models/stone_circle.glb"
+    },
+    {
+      "name": "stone_circle_walls",
+      "file": "models/construction/walls/stone_circle_walls.glb",
+      "triangles": 3464,
+      "dimensions": [
+        3.9100000858306885,
+        2.1310001611709595,
+        3.5845565795898438
+      ],
+      "sha256": "524aa1f0de6907f4ca9dd418eb584f988796456c0118dea45e6349747a5c4512",
+      "scale_from_original": 1.0,
+      "texture_sources": [
+        "../rockgen/rock-trim-atlas.png"
+      ],
+      "placement_offset_after_polyworld_centering": [
+        0.0,
+        0.0,
+        -0.04319608211517334
+      ],
+      "building": "stone_circle",
+      "stage": "walls",
+      "completed_model": "models/stone_circle.glb"
+    },
+    {
+      "name": "lizard_den_foundation",
+      "file": "models/construction/foundation/lizard_den_foundation.glb",
+      "triangles": 536,
+      "dimensions": [
+        5.482394695281982,
+        0.11999999731779099,
+        3.686530113220215
+      ],
+      "sha256": "b56c1934a1c0062b3a2564797113af9b8d3b9b42b13b11482132d82408187eb9",
+      "scale_from_original": 1.0,
+      "texture_sources": [
+        "textures/buildings-atlas.png",
+        "../tiles/dirt-road-1.rgb.png"
+      ],
+      "placement_offset_after_polyworld_centering": [
+        0.007688999176025391,
+        0.0,
+        0.009047389030456543
+      ],
+      "building": "lizard_den",
+      "stage": "foundation",
+      "completed_model": "models/lizard_den.glb"
+    },
+    {
+      "name": "lizard_den_walls",
+      "file": "models/construction/walls/lizard_den_walls.glb",
+      "triangles": 1328,
+      "dimensions": [
+        5.482394695281982,
+        1.6613824380328879,
+        3.686530113220215
+      ],
+      "sha256": "bf034f31f822c33a0d1a2488b245df7cafc1c960d2faa5331e1fa3ca3abe05a5",
+      "scale_from_original": 1.0,
+      "texture_sources": [
+        "textures/buildings-atlas.png",
+        "../tiles/dirt-road-1.rgb.png"
+      ],
+      "placement_offset_after_polyworld_centering": [
+        0.007688999176025391,
+        0.0,
+        0.009047389030456543
+      ],
+      "building": "lizard_den",
+      "stage": "walls",
+      "completed_model": "models/lizard_den.glb"
     }
   ],
   "texture_size": [

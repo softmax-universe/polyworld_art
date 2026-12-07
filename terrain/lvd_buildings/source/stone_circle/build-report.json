@@ -1,0 +1,128 @@
+{
+  "finished": {
+    "triangles": 5324,
+    "vertices": 8866,
+    "dimensions_blender": [
+      3.956754207611084,
+      3.5845565795898438,
+      2.4718947410583496
+    ],
+    "dimensions_gltf": [
+      3.956754207611084,
+      2.47189462184906,
+      3.5845565795898438
+    ],
+    "bounds_gltf": {
+      "min": [
+        -1.978377103805542,
+        -1.1920928955078125e-07,
+        -1.8354743719100952
+      ],
+      "max": [
+        1.978377103805542,
+        2.4718945026397705,
+        1.7490822076797485
+      ]
+    },
+    "nodes": 1,
+    "meshes": 1,
+    "source_modifier_count": 8,
+    "materials": [
+      "Stone Circle RockGen gray stone",
+      "Stone Circle cloth - faction",
+      "Stone Circle moss - shared atlas"
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "texture_images": [
+      "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "terrain/rockgen/rock-trim-atlas.png"
+    ],
+    "rockgen_data": "/Users/me/p/polyworld_art/terrain/lvd_buildings/source/stone_circle/rockgen-components.json"
+  },
+  "foundation": {
+    "triangles": 1356,
+    "vertices": 720,
+    "dimensions_blender": [
+      3.6832871437072754,
+      3.5845565795898438,
+      0.03856981545686722
+    ],
+    "dimensions_gltf": [
+      3.6832871437072754,
+      0.03856981545686722,
+      3.5845565795898438
+    ],
+    "bounds_gltf": {
+      "min": [
+        -1.8533214330673218,
+        0.0,
+        -1.8354743719100952
+      ],
+      "max": [
+        1.8299657106399536,
+        0.03856981545686722,
+        1.7490822076797485
+      ]
+    },
+    "nodes": 1,
+    "meshes": 1,
+    "source_modifier_count": 0,
+    "materials": [
+      "Stone Circle RockGen gray stone"
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "texture_images": [
+      "terrain/rockgen/rock-trim-atlas.png"
+    ],
+    "rockgen_data": "/Users/me/p/polyworld_art/terrain/lvd_buildings/source/stone_circle/rockgen-components.json"
+  },
+  "standing": {
+    "triangles": 3464,
+    "vertices": 7044,
+    "dimensions_blender": [
+      3.9100000858306885,
+      3.5845565795898438,
+      2.13100004196167
+    ],
+    "dimensions_gltf": [
+      3.9100000858306885,
+      2.1310001611709595,
+      3.5845565795898438
+    ],
+    "bounds_gltf": {
+      "min": [
+        -1.9550000429153442,
+        -1.1920928955078125e-07,
+        -1.8354743719100952
+      ],
+      "max": [
+        1.9550000429153442,
+        2.13100004196167,
+        1.7490822076797485
+      ]
+    },
+    "nodes": 1,
+    "meshes": 1,
+    "source_modifier_count": 3,
+    "materials": [
+      "Stone Circle RockGen gray stone"
+    ],
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "texture_images": [
+      "terrain/rockgen/rock-trim-atlas.png"
+    ],
+    "rockgen_data": "/Users/me/p/polyworld_art/terrain/lvd_buildings/source/stone_circle/rockgen-components.json"
+  }
+}

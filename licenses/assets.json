@@ -543,6 +543,22 @@
       "origin": "Original lizard mount plus existing project CC0 modular character, armor, facial parts and spear. Exact dependencies and modifications in characters/mounts/source/lizard-rider/provenance.json.",
       "changes": "Assembled a blue monster rider with pointed ears and viper eyes, fitted existing armor and spear, and authored mounted pose and combat animation. Stabilized the spear grip and shaft during travel by animating the rider's weapon arm. The lizard folds its forelegs and lowers its chin as the rider falls onto the spear side and settles with both hands below the shoulders. The spear comes to rest on the ground beside the rider.",
       "notice": "characters/mounts/source/lizard-rider/license.md"
+    },
+    "lvdStoneCircle": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling",
+      "title": "Light vs Dark Sanctum (Stone Circle model)",
+      "origin": "Original project model revised on 2026-12-04 using the actual Polyworld RockGen API, shared CC0 rock trim and building atlas, while preserving the approved Stone Circle concept layout. Exact recipes, reference, generator source hashes and output records are in terrain/lvd_buildings/source/stone_circle/provenance.json.",
+      "changes": "Made the 21 ground-flush paving stones less regular with varied dimensions, rotation, wider uneven gaps, clipped corners and angular edge notches. Preserved standing rocks, arch and banner exactly. Updated construction stages, editable source and native grass-ground review. No third-party inputs. Integrated as the Church / Temple replacement with the Sanctum display name, original gameplay behavior, and native base and faction portraits.",
+      "notice": "terrain/lvd_buildings/source/stone_circle/license.md"
+    },
+    "lvdLizardDen": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling",
+      "title": "Light vs Dark Lizard Den",
+      "origin": "Original project model created from the approved project imagegen concept with procedural Blender authoring. Exact inputs and recipes: terrain/lvd_buildings/source/lizard_den/provenance.json.",
+      "changes": "Rounded muddy pen with shaped timber fence, gate header, hollow corner hut and feed trough. Hut roof revised to normal team-color shingles using existing shared CC0 building atlas. Geometry, earth surface, separate existing lizard and construction stages preserved. No third-party assets. Integrated as the existing Lizard Den game role with native faction portraits and a separate unmodified decorative baby lizard.",
+      "notice": "terrain/lvd_buildings/source/lizard_den/license.md"
     }
   },
   "files": [
@@ -16269,6 +16285,27 @@
       "bytes": 13765
     },
     {
+      "path": "skills/scripts/modeling_buildings/props/build_lizard_den.py",
+      "sha256": "164dca8695a1e1d48ae37152fa5db4945f66068e3ec87a85f71821bed2b97a45",
+      "bytes": 30275,
+      "license": "MIT",
+      "source": "authoringTools"
+    },
+    {
+      "path": "skills/scripts/modeling_buildings/props/build_stone_circle.py",
+      "sha256": "2565802b4427abd5cac7a3121c76345a164e40b46c57668181328427f09358fd",
+      "bytes": 21968,
+      "license": "MIT",
+      "source": "authoringTools"
+    },
+    {
+      "path": "skills/scripts/modeling_buildings/props/export_stone_circle_rocks.nim",
+      "sha256": "dbe92214bba0494255c41d0de0535072f9a353f78ceb3fa361f7e75f11a003c8",
+      "bytes": 5196,
+      "license": "MIT",
+      "source": "authoringTools"
+    },
+    {
       "path": "skills/scripts/modeling_buildings/provenance.json",
       "license": "MIT",
       "source": "authoringTools",
@@ -18456,22 +18493,22 @@
       "path": "terrain/lvd_buildings/construction-manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "cff881db31a0aafdbd3d8dc6416bd50ca692481992289753ac45aa176a160cf3",
-      "bytes": 10938
+      "sha256": "0309b65bc1e1cdf5dd311493fd9c2e28ff04a2e6a65a8455332bf4609149d440",
+      "bytes": 13822
     },
     {
       "path": "terrain/lvd_buildings/license.md",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "5179574c6474a0be63f9705713eedd0f754a1bf21c662e7d5717fc71262cc4ec",
-      "bytes": 2665
+      "sha256": "32c6a10a5f3e160c52f6112ceadc412ea744248c596c863dfcaec0e2717d6cf7",
+      "bytes": 4872
     },
     {
       "path": "terrain/lvd_buildings/manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "a0b39501fcf891ef74f8c0276f223b05f32b7bb325c9ce69c28b0fa92fbc67a7",
-      "bytes": 3767
+      "sha256": "1c4125502e96b15b46394b8f29b25890313719e0f6f5557127c6b1ca9d6637ea",
+      "bytes": 4954
     },
     {
       "path": "terrain/lvd_buildings/models/barracks.glb",
@@ -18523,6 +18560,13 @@
       "bytes": 4884
     },
     {
+      "path": "terrain/lvd_buildings/models/construction/foundation/lizard_den_foundation.glb",
+      "sha256": "b56c1934a1c0062b3a2564797113af9b8d3b9b42b13b11482132d82408187eb9",
+      "bytes": 34100,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
       "path": "terrain/lvd_buildings/models/construction/foundation/lumber_mill_foundation.glb",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -18535,6 +18579,13 @@
       "source": "project",
       "sha256": "24e8952e47c28bf01e8037cd127b87867ca4b30bcf73440fcfdab365f1de3190",
       "bytes": 5504
+    },
+    {
+      "path": "terrain/lvd_buildings/models/construction/foundation/stone_circle_foundation.glb",
+      "sha256": "d9457309f7d2def3359e6557d8c2f5383a7ae61ec23e471b19cc538f4b3b0241",
+      "bytes": 110700,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
     },
     {
       "path": "terrain/lvd_buildings/models/construction/foundation/tower_foundation.glb",
@@ -18586,6 +18637,13 @@
       "bytes": 114068
     },
     {
+      "path": "terrain/lvd_buildings/models/construction/walls/lizard_den_walls.glb",
+      "sha256": "bf034f31f822c33a0d1a2488b245df7cafc1c960d2faa5331e1fa3ca3abe05a5",
+      "bytes": 93596,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
       "path": "terrain/lvd_buildings/models/construction/walls/lumber_mill_walls.glb",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -18598,6 +18656,13 @@
       "source": "project",
       "sha256": "58bf47550c93bab9f766f2e43a67946f794300350b87efac59c48decef02aa42",
       "bytes": 66156
+    },
+    {
+      "path": "terrain/lvd_buildings/models/construction/walls/stone_circle_walls.glb",
+      "sha256": "524aa1f0de6907f4ca9dd418eb584f988796456c0118dea45e6349747a5c4512",
+      "bytes": 376332,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
     },
     {
       "path": "terrain/lvd_buildings/models/construction/walls/tower_observation_walls.glb",
@@ -18635,6 +18700,13 @@
       "bytes": 105960
     },
     {
+      "path": "terrain/lvd_buildings/models/lizard_den.glb",
+      "sha256": "7917fcaaa605bd831cea0ba2bb0a1c352eb0b0326186e028fd335598d4cb1fcd",
+      "bytes": 303300,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
       "path": "terrain/lvd_buildings/models/lumber_mill.glb",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -18647,6 +18719,13 @@
       "source": "project",
       "sha256": "b86e0bee8f85553c0db38c0137c52fed7c361958bcda10000d06b3cefb524b69",
       "bytes": 177552
+    },
+    {
+      "path": "terrain/lvd_buildings/models/stone_circle.glb",
+      "sha256": "f7f3c36497f9a84c60cda475f2aa070cb294bfda3192f89b034e04669866072c",
+      "bytes": 462820,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
     },
     {
       "path": "terrain/lvd_buildings/models/tower.glb",
@@ -18705,6 +18784,13 @@
       "bytes": 51960
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/alizarin/lizard_den.png",
+      "sha256": "006504231aefcfd56e12789b91b0bb21da4a34582c46cd5a3b99104bd5f80e97",
+      "bytes": 35354
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/alizarin/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -18717,6 +18803,13 @@
       "source": "project",
       "sha256": "b9b6c203daafcbb39c717a9ec829ebb05996b46382c59029959faa953f31ba11",
       "bytes": 66115
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/alizarin/stone_circle.png",
+      "sha256": "e9f9e9b43467416bf4340ed1b218d5e87ad24b74f9371f86ba6a24d5497cf75d",
+      "bytes": 26179
     },
     {
       "path": "terrain/lvd_buildings/portraits/alizarin/tower.png",
@@ -18775,6 +18868,13 @@
       "bytes": 50697
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/amethyst/lizard_den.png",
+      "sha256": "a8ace326bb7a3a8937806fe66f747a4791d9aeb5b6fae4993bba524c99118248",
+      "bytes": 35067
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/amethyst/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -18787,6 +18887,13 @@
       "source": "project",
       "sha256": "6ba6836a24bbd126509d30bf1d27732db62cc8b0d84015fc396fd34f72f6c3a9",
       "bytes": 63883
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/amethyst/stone_circle.png",
+      "sha256": "6a6350c45836c0cbfe1c9422d9c6d10470a9c26628371cdc4d79a64067a9584b",
+      "bytes": 26312
     },
     {
       "path": "terrain/lvd_buildings/portraits/amethyst/tower.png",
@@ -18859,6 +18966,13 @@
       "bytes": 54112
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/carrot/lizard_den.png",
+      "sha256": "3d39a1834fdaf41e8f84192b467c270cab4d471241e22423cb7b6dfdf05282fd",
+      "bytes": 36602
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/carrot/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -18871,6 +18985,13 @@
       "source": "project",
       "sha256": "27c938d89a87dc9980ea61319d4981cf0a83163ba903ceb39b58802bf113197d",
       "bytes": 66134
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/carrot/stone_circle.png",
+      "sha256": "c91538ca1617a836393d7688e297d5d8e5d7f87d341157b74c07779db7515240",
+      "bytes": 26239
     },
     {
       "path": "terrain/lvd_buildings/portraits/carrot/tower.png",
@@ -18936,6 +19057,13 @@
       "bytes": 53665
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/emerald/lizard_den.png",
+      "sha256": "2b1a852a7cec348b827d3a835040907fa39030a384ef49613536ee6e35de854f",
+      "bytes": 36707
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/emerald/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -18948,6 +19076,13 @@
       "source": "project",
       "sha256": "0bf1d038d3bb69298cbfe4074624a840e5f28dec6e8c7c647362a88b65ad8373",
       "bytes": 67583
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/emerald/stone_circle.png",
+      "sha256": "7708c88b1093e0bc05e69991c923ecd4edfcf1f864db140dddf58e06d0607597",
+      "bytes": 25846
     },
     {
       "path": "terrain/lvd_buildings/portraits/emerald/tower.png",
@@ -18992,6 +19127,13 @@
       "bytes": 21837
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/lizard_den.png",
+      "sha256": "4266f5cbe51cb8718ad533e50795a65e62481a81036113bef2f6c48f00ec3021",
+      "bytes": 36046
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -19027,6 +19169,13 @@
       "bytes": 52916
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/peter_river/lizard_den.png",
+      "sha256": "cce0c2261e12e48b9d013954f8228b553718cb0b272d5870e16c210087786d97",
+      "bytes": 36814
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/peter_river/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -19039,6 +19188,13 @@
       "source": "project",
       "sha256": "8c2baa5aea30403a8762a0771ae31351b4f7a5738fc8a001005fd667900501b4",
       "bytes": 65754
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/peter_river/stone_circle.png",
+      "sha256": "beadaa743302762fff69f85488f97754ab61e7dedcde737dfd01508cad1c6288",
+      "bytes": 26281
     },
     {
       "path": "terrain/lvd_buildings/portraits/peter_river/tower.png",
@@ -19076,6 +19232,13 @@
       "bytes": 66053
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/stone_circle.png",
+      "sha256": "0a574acabd42da3fafbd252bf958e00328d0d058412c45ea3b71bb35b2421522",
+      "bytes": 25897
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/sun_flower/barracks.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -19104,6 +19267,13 @@
       "bytes": 52732
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/sun_flower/lizard_den.png",
+      "sha256": "84fb0eb3e73b73bd83d16051e3892bb4371e705496f4e9037462bf4a4c1d643d",
+      "bytes": 35228
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/sun_flower/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -19116,6 +19286,13 @@
       "source": "project",
       "sha256": "3bb7a35cf0c282bcc5210ff4bdccfe653095601322e32176aa239882f3d20735",
       "bytes": 66747
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/sun_flower/stone_circle.png",
+      "sha256": "2b9478f1784254cfa5517d72c927e9ffb7dc257d5cd4a6b96f4a551ebf7f9bf2",
+      "bytes": 26343
     },
     {
       "path": "terrain/lvd_buildings/portraits/sun_flower/tower.png",
@@ -19202,6 +19379,13 @@
       "bytes": 55275
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/turquoise/lizard_den.png",
+      "sha256": "1fdd298d91b56eec2c79cdfeaafbcc478c47c2ac94f7471e59593c4f112b5220",
+      "bytes": 37897
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/turquoise/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -19214,6 +19398,13 @@
       "source": "project",
       "sha256": "f5c8d4e337bb407c36cacd0964d50ab7bbdb91f9c0489f74e98cb660bd718b17",
       "bytes": 67665
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/turquoise/stone_circle.png",
+      "sha256": "63cc8fa8089fc8e2758891624e88253e91fdf9275e50009dd2361df97db18f6a",
+      "bytes": 26130
     },
     {
       "path": "terrain/lvd_buildings/portraits/turquoise/tower.png",
@@ -19272,6 +19463,13 @@
       "bytes": 50329
     },
     {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/portraits/wet_asphalt/lizard_den.png",
+      "sha256": "3f9c006da4687c8c083eaa75bcb50bcdcd90fe4a829e61d3b7729c26d0f5ff32",
+      "bytes": 33255
+    },
+    {
       "path": "terrain/lvd_buildings/portraits/wet_asphalt/lumber_mill.png",
       "license": "CC0-1.0",
       "source": "lvdLumberYard",
@@ -19284,6 +19482,13 @@
       "source": "project",
       "sha256": "99b6bb3901561d3e55074400e8c413f4d18505ed7ac99f41b00d3ffb3264c2c7",
       "bytes": 59036
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/portraits/wet_asphalt/stone_circle.png",
+      "sha256": "c3858c03250c32c94f9d96836c9e6c4709365cbfd0d9416106ada7cb96c81606",
+      "bytes": 25895
     },
     {
       "path": "terrain/lvd_buildings/portraits/wet_asphalt/tower.png",
@@ -19312,6 +19517,265 @@
       "source": "project",
       "sha256": "fedf18bfc104d2166e7a0b1e1fc82ae85fd881396375735186afe7b38baf68ab",
       "bytes": 45048
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/build-report.json",
+      "sha256": "a3097a7f8bfd6787dbb33b5c9a07ea6350ae53bbddc31d1cd962a1c65477e508",
+      "bytes": 3991,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/concept-prompt.txt",
+      "sha256": "dc6a31059727271aaa9475c96e7cfba93adf1706f8fd732bb46905d5ae3b03bd",
+      "bytes": 3018,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/concept.png",
+      "sha256": "3c95adda65627cb290fe996bd096c05d52312dd261e0a2423fb979fd56c5f1be",
+      "bytes": 1894545,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/existing-lizard.json",
+      "sha256": "8852f6ff1bd00d9d5480ace04ac01ff83138b2051e6eb54cc8a844b265323b54",
+      "bytes": 290,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/judge-geometry.json",
+      "sha256": "7809f0d95f42659b1514f483c3d95f07f2a5d2e8ea815f30bb421fe7238a03b8",
+      "bytes": 3663,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/license.md",
+      "sha256": "dd5dacb4caf9c71bf825b88357a2671c46342d4db46434ff201345d071e33fa9",
+      "bytes": 2031,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/lizard-den.blend",
+      "sha256": "29593e6bbc6a7e299efaff41ccb988225f1aa01a05283dbae6535ac945d91a59",
+      "bytes": 4160095,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/modeling-reference-prompt.txt",
+      "sha256": "1afba42503fd740ca69526047dd1af4bf8b25b70ff42eba2e1ba6e08a361ad7d",
+      "bytes": 1882,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/modeling-reference.png",
+      "sha256": "ff079856ab80350d691a6967c9450d3d3c4b6efb382ea2e14959ec56d9a087e5",
+      "bytes": 1674007,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/native-verification.json",
+      "sha256": "e1f699729b07b10d129de5b17547e634de29d24ef48d23e4d278e4228a960298",
+      "bytes": 5569,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/packaging-report.json",
+      "sha256": "30f5a414991c688ce3248ed5481f11d0569efe720038666248b64d54999b23d7",
+      "bytes": 1486,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen",
+      "path": "terrain/lvd_buildings/source/lizard_den/portrait-render.json",
+      "sha256": "f7b40586696f1c08a9e2b1c4a6879344e29bc9623c74c1013c650f88b06f276d",
+      "bytes": 5991
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/provenance.json",
+      "sha256": "acbd10db23af2e820ae7c56beb07eba10ea054a4623063b1641541a33d96f221",
+      "bytes": 10364,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/reimport-verification.json",
+      "sha256": "534cca0b3d81c36f01211d2f97c31577164a1e7531047721c228ed794186f5de",
+      "bytes": 1721,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/roof-preservation.json",
+      "sha256": "512d1732358844718d561fed97d04dcde7b0af39a6d2bf05651b5590e10af85b",
+      "bytes": 568,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/visual-review.json",
+      "sha256": "2035f09e952b8e1bb015b8c98a2df3a6e35f8ed423509c9401fbf786c7c5c70f",
+      "bytes": 1817,
+      "license": "CC0-1.0",
+      "source": "lvdLizardDen"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/atlas-color-verification.json",
+      "sha256": "921716c5ddde0f5cf79af509ed1ec37d8e2bab1d1a51b6f5c73191f66058a8bb",
+      "bytes": 1386,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/build-report.json",
+      "sha256": "b096feb459addc6bcfd39a3f391bc94fb9c1584f4caf513955945c439047f4a9",
+      "bytes": 2847,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/clearance-report.json",
+      "sha256": "94cabbe7104398df47bb80599569a054a6897d11a63d9148c1a96c0372e2378b",
+      "bytes": 143,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/cloth-clearance.txt",
+      "sha256": "66861e9e29a4e9e3dcd35adf21a67cc09ff9f01922b4e433d1889fdeb38b6279",
+      "bytes": 123,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/concept-prompt.txt",
+      "sha256": "b537e2eb6e9efe313bc804f51cb95a94843f67cad06795ea8f099d3c7f4e98f8",
+      "bytes": 1451,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/concept.png",
+      "sha256": "60ff04e3da570788ac5161d632f227716c7341a9dfcdeeff09fcd2f873e24251",
+      "bytes": 2090610,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/ground-preservation-verification.json",
+      "sha256": "2cdfb018a27544100d8d8068149a4f67a24511e08cf82a6cd9b7a9ef45c69e88",
+      "bytes": 2412,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/license.md",
+      "sha256": "3aaee580f31f6062203cdeb62f3f247ab35b76e0fde056e247af534f89f2d87e",
+      "bytes": 2197,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/modeling-reference-prompt.txt",
+      "sha256": "50dcfd97140c82829feebe19466ce7a49cfb06b97ecc6104812dcb98ffc9c2e7",
+      "bytes": 1096,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/modeling-reference.png",
+      "sha256": "efdbdf18c9d7e0bcae155650337a41a4b3a1c9feb7202cd0ecc04afc3f1ea79f",
+      "bytes": 2113024,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/native-verification.json",
+      "sha256": "9d00b4ec29bbf7169c3ff4b7e8295320a906b101e0d1669948150672caba1c62",
+      "bytes": 4238,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/packaging-report.json",
+      "sha256": "3cf2d6cd8f3520c4b5aa8bc399ba0aa29faaebf580203f4ffd8f080fd2d5ef02",
+      "bytes": 1008,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle",
+      "path": "terrain/lvd_buildings/source/stone_circle/portrait-render.json",
+      "sha256": "3f1b770fb185d7d8d3a3cd322a2883b0c8cab83625e602477060c6bd65031fda",
+      "bytes": 5370
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/provenance.json",
+      "sha256": "61c28698f12bda0d77cb05274eed68c9cdbf5b397109b5ae48eea74d996ee23f",
+      "bytes": 11232,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/reimport-verification.json",
+      "sha256": "c6db6e0781adb4c61e6b7f9c2b1f112729f08f57ba0e8de1bcf317dca060efdb",
+      "bytes": 1365,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/rockgen-component-verification.json",
+      "sha256": "a8972f2f7bc90978954797b007316c48122beb77313bc0a825a390133001d16e",
+      "bytes": 1425,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/rockgen-components.json",
+      "sha256": "69bffd74d39cd31b154d2643742e3ec7adae3eb91c4dbec6230d94b997d17aa9",
+      "bytes": 2711449,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/rockgen-reference.png",
+      "sha256": "febef43068276aaaf9e4df8b35e069b65e8cbfd0a1d0ddf97c45b17d901bcabb",
+      "bytes": 545997,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/rockgen-source-hashes.json",
+      "sha256": "9d93e917750e1c84fc9fbaf2c28fbfd8dd5bce5381507d23d0149543d9356649",
+      "bytes": 1060,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/stone-circle.blend",
+      "sha256": "2f2ef9b455f7eaf8ffda27588e8146429160246b528aa6ea94958099623db48f",
+      "bytes": 4932874,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
+    },
+    {
+      "path": "terrain/lvd_buildings/source/stone_circle/visual-review.json",
+      "sha256": "7024e04754905f11033858a626188ee456bbe97dc117cd8b1044635168093d09",
+      "bytes": 5317,
+      "license": "CC0-1.0",
+      "source": "lvdStoneCircle"
     },
     {
       "path": "terrain/lvd_buildings/textures/buildings-atlas.png",

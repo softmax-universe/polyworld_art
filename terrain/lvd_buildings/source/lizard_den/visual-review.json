@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "reviewer": "lizard_den_native",
+  "request": "Use the normal team roof material on the Lizard Den hut.",
+  "source_blend_sha256": "29593e6bbc6a7e299efaff41ccb988225f1aa01a05283dbae6535ac945d91a59",
+  "finished_glb_sha256": "3d1592a6e1525f01fb48f61a6745635a84bacb453b1f1edb3b7d336a19d67eed",
+  "checks": [
+    "Normal LvD shingles used on upper roof faces.",
+    "Rows face down the slope toward the open front and align across seven roof boards.",
+    "Neutral blue and all eight faction roofs match their banners.",
+    "Roof undersides, exposed board edges, hut walls and supports remain timber.",
+    "Fence, trough, mud, puddle and separate existing baby are unchanged.",
+    "Top-view pixel differences are restricted to the projected roof rectangle.",
+    "Construction exports unchanged, verified by root."
+  ],
+  "blocking_findings": [],
+  "pixel_preservation": {
+    "ground-top": {
+      "difference_bounds_pixels": [
+        288,
+        329,
+        550,
+        589
+      ],
+      "changed_pixels": 64110
+    },
+    "right": {
+      "difference_bounds_pixels": [
+        329,
+        470,
+        589,
+        541
+      ],
+      "changed_pixels": 578
+    },
+    "front": {
+      "difference_bounds_pixels": [
+        288,
+        470,
+        550,
+        540
+      ],
+      "changed_pixels": 13253
+    },
+    "rear": {
+      "difference_bounds_pixels": null,
+      "changed_pixels": 0
+    },
+    "inhabited-hero": {
+      "difference_bounds_pixels": [
+        312,
+        244,
+        646,
+        535
+      ],
+      "changed_pixels": 58697
+    }
+  },
+  "reviewed": [
+    "inhabited hero",
+    "top",
+    "side",
+    "front",
+    "rear",
+    "eight faction variants"
+  ],
+  "preview": "/Users/me/p/polyworld/output/lvd-lizard-den-roof-20261204/lizard-den-inhabited-hero.png"
+}

@@ -1,0 +1,203 @@
+{
+  "finished": {
+    "triangles": 3870,
+    "vertices": 2409,
+    "dimensions_blender": [
+      5.48847770690918,
+      3.7715725898742676,
+      1.6613824367523193
+    ],
+    "dimensions_gltf": [
+      5.488477468490601,
+      1.6613824380328879,
+      3.771572470664978
+    ],
+    "bounds_gltf": {
+      "min": [
+        -2.739591121673584,
+        -0.0013823522021993995,
+        -1.8883638381958008
+      ],
+      "max": [
+        2.7488863468170166,
+        1.6600000858306885,
+        1.8832086324691772
+      ]
+    },
+    "nodes": 1,
+    "meshes": 1,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "Lizard Den trampled mud",
+      "Lizard Den shared painted timber",
+      "Lizard Den dull iron",
+      "Lizard Den team roof shingles",
+      "Lizard Den feed kernels",
+      "Lizard Den plain faction cloth",
+      "Lizard Den hemp rope",
+      "Lizard Den muddy puddle",
+      "Lizard Den sparse vegetation"
+    ],
+    "texture_images": [
+      "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "terrain/tiles/dirt-road-1.rgb.png"
+    ],
+    "source_modifier_count": 2
+  },
+  "foundation": {
+    "triangles": 536,
+    "vertices": 313,
+    "dimensions_blender": [
+      5.482394695281982,
+      3.686530113220215,
+      0.11999999731779099
+    ],
+    "dimensions_gltf": [
+      5.482394695281982,
+      0.11999999731779099,
+      3.686530113220215
+    ],
+    "bounds_gltf": {
+      "min": [
+        -2.733508348464966,
+        0.0,
+        -1.8342176675796509
+      ],
+      "max": [
+        2.7488863468170166,
+        0.11999999731779099,
+        1.852312445640564
+      ]
+    },
+    "nodes": 1,
+    "meshes": 1,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "Lizard Den trampled mud",
+      "Lizard Den shared painted timber"
+    ],
+    "texture_images": [
+      "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "terrain/tiles/dirt-road-1.rgb.png"
+    ],
+    "source_modifier_count": 0
+  },
+  "standing": {
+    "triangles": 1328,
+    "vertices": 769,
+    "dimensions_blender": [
+      5.482394695281982,
+      3.686530113220215,
+      1.6613824367523193
+    ],
+    "dimensions_gltf": [
+      5.482394695281982,
+      1.6613824380328879,
+      3.686530113220215
+    ],
+    "bounds_gltf": {
+      "min": [
+        -2.733508348464966,
+        -0.0013823522021993995,
+        -1.8342176675796509
+      ],
+      "max": [
+        2.7488863468170166,
+        1.6600000858306885,
+        1.852312445640564
+      ]
+    },
+    "nodes": 1,
+    "meshes": 1,
+    "origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": [
+      "Lizard Den trampled mud",
+      "Lizard Den shared painted timber"
+    ],
+    "texture_images": [
+      "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "terrain/tiles/dirt-road-1.rgb.png"
+    ],
+    "source_modifier_count": 0
+  },
+  "layout": {
+    "front": "Blender -Y / glTF +Z",
+    "intended_footprint_tiles": [
+      3,
+      2
+    ],
+    "recommended_game_scale": 0.5,
+    "baby_lizard_scale": 0.25,
+    "baby_lizard_animated_bounds_blender": [
+      0.57,
+      1.33,
+      0.46
+    ],
+    "gate_clear_width": 1.2,
+    "gate_header_bottom": 1.475,
+    "hut_interior_blender": {
+      "min": [
+        -1.635,
+        0.26,
+        0.025
+      ],
+      "max": [
+        -0.505,
+        1.385,
+        1.05
+      ]
+    },
+    "roaming_ellipse_blender": {
+      "center": [
+        0,
+        -0.12
+      ],
+      "radii": [
+        1.65,
+        1.0
+      ]
+    },
+    "static_obstacles_blender": [
+      {
+        "name": "Hut",
+        "min": [
+          -1.72,
+          0.26
+        ],
+        "max": [
+          -0.42,
+          1.47
+        ]
+      },
+      {
+        "name": "Trough",
+        "center": [
+          1.83,
+          0.38
+        ],
+        "half_extents": [
+          0.3,
+          0.72
+        ],
+        "rotation": -0.26
+      }
+    ],
+    "ground_height": [
+      0,
+      0.025
+    ],
+    "lizard_included": false
+  }
+}

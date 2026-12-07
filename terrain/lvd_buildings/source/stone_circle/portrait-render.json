@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-04",
+  "title": "Sanctum game portraits (Stone Circle model)",
+  "creator": "Softmax / Polyworld contributors",
+  "license": "CC0-1.0",
+  "process": "Native Polyworld OpenGL render of the same buildingParts assembly used in Light vs Dark, with gray RockGen stone and faction-colored cloth. No image generation or third-party inputs.",
+  "commands": [
+    "tmp/stone-circle-integration-20261204/gen_lvd_buildings --building=stone_circle",
+    "tmp/stone-circle-integration-20261204/gen_lvd_buildings --factions --building=stone_circle"
+  ],
+  "game_authoring": [
+    {
+      "path": "tools/gen_lvd_buildings.nim",
+      "sha256": "07b14a746a7384f199ec5e5af482a3fff690dffbf2a27bedec96000b40abf4a7",
+      "bytes": 10093
+    },
+    {
+      "path": "games/light_vs_dark/assets.nim",
+      "sha256": "beeecff9fbba81938a9bdd6259a284feb0a38c9c8c4b040a967df18b83e4187b",
+      "bytes": 12218
+    },
+    {
+      "path": "games/light_vs_dark/buildings.nim",
+      "sha256": "fb7a5a4c5257718719ed64c616707aebf690c1c440fdee73d4909a3dd4e1af77",
+      "bytes": 8595
+    },
+    {
+      "path": "src/polyworld/assets.nim",
+      "sha256": "43b5bbc7d6b05a6fc1818c7dad25bff7a39c37762425b8d9d0e9e98f9130fb6a",
+      "bytes": 6344
+    }
+  ],
+  "inputs": [
+    {
+      "path": "terrain/lvd_buildings/models/stone_circle.glb",
+      "sha256": "f7f3c36497f9a84c60cda475f2aa070cb294bfda3192f89b034e04669866072c",
+      "bytes": 462820
+    },
+    {
+      "path": "terrain/rockgen/rock-trim-atlas.png",
+      "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac",
+      "bytes": 258496
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87",
+      "bytes": 496831
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/alizarin.png",
+      "sha256": "fa4bb4abd6a1e71f5a4eb47baff2b29a6f20dc9d1147454fdf19a2c60ea7f997",
+      "bytes": 525968
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/amethyst.png",
+      "sha256": "8e46ae12c025f152118fc812c261ee04605557d2360b06b67a6d31faec97be2a",
+      "bytes": 489040
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/carrot.png",
+      "sha256": "12e99082307e4ab46de896240d93700d951e87e39b6beaa2a6f5fc9c2d834070",
+      "bytes": 484654
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/emerald.png",
+      "sha256": "079d04cdb9e455cf5d006040ac21fe68f5f28e09ece462a7078469a04d60b866",
+      "bytes": 490521
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/peter_river.png",
+      "sha256": "fa0ab7ded30117cd63b42779de28b33af8da5e982edb238a6fde3844767c7fd6",
+      "bytes": 474567
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/sun_flower.png",
+      "sha256": "f0af04b45fa6964ff93a797869f0bc1fed61894074ab1b6e6f47077c6ee0f8ff",
+      "bytes": 507957
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/turquoise.png",
+      "sha256": "efbf480e4ab131c4728193fc4c89b55dfa7fdf78aa0195b2d72e4730f1217dd6",
+      "bytes": 463004
+    },
+    {
+      "path": "terrain/lvd_buildings/textures/factions/wet_asphalt.png",
+      "sha256": "3966880ca799197e15faaad1fbf55c93f6421f8053c3b0d42a7cb775bf2a65c4",
+      "bytes": 481812
+    }
+  ],
+  "outputs": [
+    {
+      "path": "terrain/lvd_buildings/portraits/stone_circle.png",
+      "sha256": "0a574acabd42da3fafbd252bf958e00328d0d058412c45ea3b71bb35b2421522",
+      "bytes": 25897
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/alizarin/stone_circle.png",
+      "sha256": "e9f9e9b43467416bf4340ed1b218d5e87ad24b74f9371f86ba6a24d5497cf75d",
+      "bytes": 26179
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/amethyst/stone_circle.png",
+      "sha256": "6a6350c45836c0cbfe1c9422d9c6d10470a9c26628371cdc4d79a64067a9584b",
+      "bytes": 26312
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/carrot/stone_circle.png",
+      "sha256": "c91538ca1617a836393d7688e297d5d8e5d7f87d341157b74c07779db7515240",
+      "bytes": 26239
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/emerald/stone_circle.png",
+      "sha256": "7708c88b1093e0bc05e69991c923ecd4edfcf1f864db140dddf58e06d0607597",
+      "bytes": 25846
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/peter_river/stone_circle.png",
+      "sha256": "beadaa743302762fff69f85488f97754ab61e7dedcde737dfd01508cad1c6288",
+      "bytes": 26281
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/sun_flower/stone_circle.png",
+      "sha256": "2b9478f1784254cfa5517d72c927e9ffb7dc257d5cd4a6b96f4a551ebf7f9bf2",
+      "bytes": 26343
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/turquoise/stone_circle.png",
+      "sha256": "63cc8fa8089fc8e2758891624e88253e91fdf9275e50009dd2361df97db18f6a",
+      "bytes": 26130
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/wet_asphalt/stone_circle.png",
+      "sha256": "c3858c03250c32c94f9d96836c9e6c4709365cbfd0d9416106ada7cb96c81606",
+      "bytes": 25895
+    }
+  ],
+  "integration": {
+    "display_name": "Sanctum",
+    "model": "stone_circle",
+    "stable_simulation_kind": "ChurchBuilding",
+    "replaces": "Church / Temple",
+    "balance_changed": false,
+    "behavior": "Existing construction, caster training, research, costs and hit points retained."
+  }
+}

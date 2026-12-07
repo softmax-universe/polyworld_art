@@ -1,0 +1,43 @@
+[
+  {
+    "model": "stone-circle",
+    "sha256": "c6593cc8ce8ca6c8ade525738854cda4d63b002bf0abd3759c8acf6959b93f27",
+    "images": [
+      {
+        "atlas": "terrain/rockgen/rock-trim-atlas.png",
+        "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac",
+        "original_atlas_bytes": true
+      },
+      {
+        "atlas": "terrain/lvd_buildings/textures/buildings-atlas.png",
+        "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87",
+        "original_atlas_bytes": true
+      }
+    ],
+    "all_primitives_have_vertex_colors": true
+  },
+  {
+    "model": "stone-circle-foundation",
+    "sha256": "a41347be3a75be743d6f721d8261a71d4711e52784477540bc3197bcc9755eea",
+    "images": [
+      {
+        "atlas": "terrain/rockgen/rock-trim-atlas.png",
+        "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac",
+        "original_atlas_bytes": true
+      }
+    ],
+    "all_primitives_have_vertex_colors": true
+  },
+  {
+    "model": "stone-circle-standing",
+    "sha256": "5100e6742d94c6a32106b0645524e5db196b38c1eeef9a7ee5bca1f43bc900be",
+    "images": [
+      {
+        "atlas": "terrain/rockgen/rock-trim-atlas.png",
+        "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac",
+        "original_atlas_bytes": true
+      }
+    ],
+    "all_primitives_have_vertex_colors": true
+  }
+]

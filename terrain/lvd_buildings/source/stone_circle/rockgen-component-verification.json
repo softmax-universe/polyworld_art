@@ -1,0 +1,57 @@
+[
+  {
+    "name": "upright",
+    "triangles": 358,
+    "planar_faces": 20,
+    "detail_patches": 5,
+    "degenerate_triangles": 0,
+    "winding_normal_mismatch": 0,
+    "vertex_shade_min": 0.7764706015586853,
+    "vertex_shade_max": 0.9529411792755127,
+    "finite_attributes": true
+  },
+  {
+    "name": "side",
+    "triangles": 348,
+    "planar_faces": 22,
+    "detail_patches": 2,
+    "degenerate_triangles": 0,
+    "winding_normal_mismatch": 0,
+    "vertex_shade_min": 0.7568627595901489,
+    "vertex_shade_max": 0.9490196108818054,
+    "finite_attributes": true
+  },
+  {
+    "name": "front",
+    "triangles": 348,
+    "planar_faces": 20,
+    "detail_patches": 4,
+    "degenerate_triangles": 0,
+    "winding_normal_mismatch": 0,
+    "vertex_shade_min": 0.7882353067398071,
+    "vertex_shade_max": 0.9686274528503418,
+    "finite_attributes": true
+  },
+  {
+    "name": "lintel",
+    "triangles": 332,
+    "planar_faces": 20,
+    "detail_patches": 3,
+    "degenerate_triangles": 0,
+    "winding_normal_mismatch": 0,
+    "vertex_shade_min": 0.7960784435272217,
+    "vertex_shade_max": 0.9725490212440491,
+    "finite_attributes": true
+  },
+  {
+    "name": "paving",
+    "triangles": 284,
+    "planar_faces": 19,
+    "detail_patches": 1,
+    "degenerate_triangles": 0,
+    "winding_normal_mismatch": 0,
+    "vertex_shade_min": 0.800000011920929,
+    "vertex_shade_max": 0.9607843160629272,
+    "finite_attributes": true
+  }
+]

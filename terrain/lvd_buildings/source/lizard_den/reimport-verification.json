@@ -1,0 +1,74 @@
+[
+  {
+    "name": "lizard-den",
+    "status": "PASS",
+    "triangles": 3870,
+    "materials": 9,
+    "images": 2,
+    "original_atlas_bytes": true,
+    "all_vertex_colors": true,
+    "degenerate_triangles": 0,
+    "bounds_blender": {
+      "min": [
+        -2.739591121673584,
+        -1.8832086324691772,
+        -0.0013823522021993995
+      ],
+      "max": [
+        2.7488863468170166,
+        1.8883638381958008,
+        1.6600000858306885
+      ]
+    },
+    "sha256": "3d1592a6e1525f01fb48f61a6745635a84bacb453b1f1edb3b7d336a19d67eed",
+    "lizard_embedded": false
+  },
+  {
+    "name": "lizard-den-foundation",
+    "status": "PASS",
+    "triangles": 536,
+    "materials": 2,
+    "images": 2,
+    "original_atlas_bytes": true,
+    "all_vertex_colors": true,
+    "degenerate_triangles": 0,
+    "bounds_blender": {
+      "min": [
+        -2.733508348464966,
+        -1.852312445640564,
+        0.0
+      ],
+      "max": [
+        2.7488863468170166,
+        1.8342176675796509,
+        0.11999999731779099
+      ]
+    },
+    "sha256": "bf565c7ca58a0dbea2c6c15b3407ee8fed83def122ec3d17039c6f0ec722b4f0",
+    "lizard_embedded": false
+  },
+  {
+    "name": "lizard-den-standing",
+    "status": "PASS",
+    "triangles": 1328,
+    "materials": 2,
+    "images": 2,
+    "original_atlas_bytes": true,
+    "all_vertex_colors": true,
+    "degenerate_triangles": 0,
+    "bounds_blender": {
+      "min": [
+        -2.733508348464966,
+        -1.852312445640564,
+        -0.0013823522021993995
+      ],
+      "max": [
+        2.7488863468170166,
+        1.8342176675796509,
+        1.6600000858306885
+      ]
+    },
+    "sha256": "aceb40e479284fa55ded14d5c00fde9d2c0414132d3b76edb6296142a0edf409",
+    "lizard_embedded": false
+  }
+]

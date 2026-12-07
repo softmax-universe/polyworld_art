@@ -1,0 +1,6 @@
+{
+  "path": "characters/mounts/lizard-bare-animated.glb",
+  "sha256": "ba58562b4b5431f6a3bd4de990f6bc9ed5b6cd4f22f8cef701a84d0281f0f074",
+  "bytes": 2159796,
+  "use": "Unmodified existing creature, shown separately at reduced scale in the native preview; excluded from building exports."
+}

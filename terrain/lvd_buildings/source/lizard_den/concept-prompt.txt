@@ -1,0 +1,16 @@
+Generated with the built-in image_gen tool on 2026-12-04.
+Reference 1: /Users/me/p/polyworld/output/lvd-lizard-den-concept-20261204/lizard-den-concept.png
+Reference 2: /Users/me/.runway-switchboard-main/attachments/5c9cc67317b30ed549451ec591355383/file.png
+
+Use case: precise-object-edit / stylized-concept.
+Edit the Lizard Den concept to implement the user's four requested layout changes.
+Input image 1 is the clean original concept and is the edit target. Input image 2 is the same concept annotated by the user; use those colored sketches as placement instructions ONLY. The final image must have NO drawn annotation lines.
+
+1. Make the muddy enclosure genuinely more circular: a round/soft oval pen in perspective made from approximately 10 short straight low-poly fence segments, with the square corners cut away. Keep the footprint compact, not a huge ranch. Round the muddy area with it, blending naturally into surrounding sparse grass at ground level. No raised slab or platform.
+2. Add a LITTLE rustic lizard hut at the rear-left edge, where the red roof sketch is. A compact wooden animal shelter with a low sloping rough-plank roof, simple side/back walls, and a broad open dark doorway facing inward toward the center. It is tucked against the fence and occupies no more than the rear-left quarter of the pen. Keep it small relative to the open exercise area and use the same chunky warm timber language.
+3. Add a little low wooden FEED TROUGH along the inside right-hand fence where the long red sketch is. It is a separate shallow rectangular trough, raised just slightly off the mud on short feet, with visible feed in it. Orient it tangentially along the right perimeter, leaving ample room in the center.
+4. Extend the two existing front gate posts upward and bridge them with ONE sturdy horizontal wooden TOP CROSSBAR, following the green drawn rectangular gateway. Keep the existing small closed braced wooden gate beneath it, with clear empty space between the gate leaf and overhead lintel. This is a simple timber gateway, not an arch, roof, tower or sign. Keep the baby lizard clearly visible behind/through the gateway instead of hiding its face behind the beam.
+
+Preserve the original elevated isometric three-quarter viewpoint, clean pale warm gray background, chunky low-poly painterly game style, warm timber fence rails and rope joints, brown mud, tiny puddle and tracks, blue plain team cloth on the rear-right fence, sparse edge grass, and ONE cute-mischievous little olive-green baby lizard with yellow belly, amber slit eyes, ivory claws and a tapering tail. Preserve the creature design, with no rider, saddle, armor, wings or new animals. Keep the central muddy walking space open. The new hut and trough must read as simple low-poly game-modelable props, not highly detailed illustration. Whole concept comfortably inside the frame. Soft daylight, consistent existing shadows.
+Remove every red, green and yellow markup stroke. No text, labels, UI, arrows, diagrams or watermark.
+

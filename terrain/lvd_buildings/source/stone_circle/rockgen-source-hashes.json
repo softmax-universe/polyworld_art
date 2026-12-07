@@ -1,0 +1,26 @@
+{
+  "generator": "polyworld/rockgen.generateGeometry",
+  "files": [
+    {
+      "path": "/Users/me/p/polyworld_art/skills/scripts/modeling_buildings/props/export_stone_circle_rocks.nim",
+      "sha256": "dbe92214bba0494255c41d0de0535072f9a353f78ceb3fa361f7e75f11a003c8",
+      "bytes": 5196
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/rockgen.nim",
+      "sha256": "b5f46517afc49addd33865679c901d2c8f0d421ef656ca3696d8347d58e24712",
+      "bytes": 31660
+    },
+    {
+      "path": "/Users/me/p/polyworld/src/polyworld/groves.nim",
+      "sha256": "5a4f846e2438bc97e5913417efead3d79da67c883d609b44de8758b7a3fca414",
+      "bytes": 4936
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/terrain/rockgen/rock-trim-atlas.png",
+      "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac",
+      "bytes": 258496
+    }
+  ],
+  "build": "Copy the canonical exporter into the sibling game tmp folder so project config.nims resolves dependencies; run nim check then nim c -r from polyworld. No runtime generator changes."
+}

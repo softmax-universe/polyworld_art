@@ -1,9 +1,9 @@
 {
   "pack": "lvd_buildings",
   "format": "glTF 2.0 binary",
-  "model_count": 11,
+  "model_count": 13,
   "coordinates": "Y up, front +Z, meters; origin at footprint center on ground",
-  "textures": "One shared external PNG referenced by relative URI from every GLB",
+  "textures": "Shared external PNGs; Stone Circle uses RockGen stone trim and the LvD cloth/vegetation atlas.",
   "models": [
     {
       "name": "town_hall",
@@ -136,6 +136,48 @@
       ],
       "sha256": "6bf78c620dc91ff508be3351cf05ffd537ac654a68bee9c25f900335dc82c615",
       "scale_from_original": 1.4
+    },
+    {
+      "name": "stone_circle",
+      "file": "models/stone_circle.glb",
+      "triangles": 5324,
+      "dimensions": [
+        3.956754207611084,
+        2.47189462184906,
+        3.5845565795898438
+      ],
+      "sha256": "f7f3c36497f9a84c60cda475f2aa070cb294bfda3192f89b034e04669866072c",
+      "scale_from_original": 1.0,
+      "texture_sources": [
+        "textures/buildings-atlas.png",
+        "../rockgen/rock-trim-atlas.png"
+      ],
+      "placement_offset_after_polyworld_centering": [
+        0.0,
+        0.0,
+        -0.04319608211517334
+      ]
+    },
+    {
+      "name": "lizard_den",
+      "file": "models/lizard_den.glb",
+      "triangles": 3870,
+      "dimensions": [
+        5.488477468490601,
+        1.6613824380328879,
+        3.771572470664978
+      ],
+      "sha256": "7917fcaaa605bd831cea0ba2bb0a1c352eb0b0326186e028fd335598d4cb1fcd",
+      "scale_from_original": 1.0,
+      "texture_sources": [
+        "textures/buildings-atlas.png",
+        "../tiles/dirt-road-1.rgb.png"
+      ],
+      "placement_offset_after_polyworld_centering": [
+        0.004647612571716309,
+        0.0,
+        -0.0025776028633117676
+      ]
     }
   ],
   "door_reference_height": 1.5,

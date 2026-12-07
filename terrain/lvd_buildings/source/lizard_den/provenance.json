@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "title": "Light vs Dark Lizard Den",
+  "creator": "Softmax / Polyworld contributors, with Codex procedural Blender modeling",
+  "art_license": "CC0-1.0",
+  "code_license": "MIT",
+  "license_notice": "terrain/lvd_buildings/source/lizard_den/license.md",
+  "request": "Change the Lizard Den hut roof to the standard team roof material, preserving the approved pen and separate existing lizard.",
+  "approved_reference": {
+    "path": "terrain/lvd_buildings/source/lizard_den/concept.png",
+    "sha256": "3c95adda65627cb290fe996bd096c05d52312dd261e0a2423fb979fd56c5f1be",
+    "bytes": 1894545
+  },
+  "reference_origin": "Original project imagegen concept approved by the user; four-view modeling reference generated from it with the built-in imagegen tool. Subsequent user instruction replaces the wooden roof surface with the normal team roof shingle material.",
+  "prompts": [
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/concept-prompt.txt",
+      "sha256": "dc6a31059727271aaa9475c96e7cfba93adf1706f8fd732bb46905d5ae3b03bd",
+      "bytes": 3018
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/modeling-reference-prompt.txt",
+      "sha256": "1afba42503fd740ca69526047dd1af4bf8b25b70ff42eba2e1ba6e08a361ad7d",
+      "bytes": 1882
+    }
+  ],
+  "texture_dependencies": [
+    {
+      "path": "terrain/lvd_buildings/textures/buildings-atlas.png",
+      "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87",
+      "bytes": 496831,
+      "license": "CC0-1.0",
+      "notice": "terrain/lvd_buildings/license.md",
+      "modified": false
+    },
+    {
+      "path": "terrain/tiles/dirt-road-1.rgb.png",
+      "sha256": "a3ca6378fa6be99c55a4ca5671c15c9a0fa7eddea20731e97a7023df8d29e7ab",
+      "bytes": 98470,
+      "license": "CC0-1.0",
+      "notice": "LICENSE",
+      "modified": false
+    }
+  ],
+  "preview_dependencies": [
+    {
+      "path": "characters/mounts/lizard-bare-animated.glb",
+      "sha256": "ba58562b4b5431f6a3bd4de990f6bc9ed5b6cd4f22f8cef701a84d0281f0f074",
+      "bytes": 2159796,
+      "use": "Unmodified existing creature, shown separately at reduced scale in the native preview; excluded from building exports.",
+      "license": "CC0-1.0",
+      "notice": "characters/mounts/source/lizard/license.md"
+    }
+  ],
+  "authoring": [
+    {
+      "path": "skills/scripts/modeling_buildings/props/build_lizard_den.py",
+      "sha256": "164dca8695a1e1d48ae37152fa5db4945f66068e3ec87a85f71821bed2b97a45",
+      "bytes": 30275,
+      "license": "MIT"
+    }
+  ],
+  "state": {
+    "static": true,
+    "game_integration": true,
+    "gltf_up": "+Y",
+    "gltf_front": "+Z",
+    "recommended_game_scale": 0.5,
+    "intended_footprint_tiles": [
+      3,
+      2
+    ],
+    "lizard_in_building_export": false,
+    "finished_triangles": 3870
+  },
+  "process": [
+    "Built editable low-poly components with shared painted trim and live symmetry.",
+    "Modeled open hut and feed trough with a shallow ground-flush muddy join.",
+    "Exported finished, foundation and standing stages around one authored pivot.",
+    "Reviewed true model views, native game shaders and separate existing baby lizard fit.",
+    "Changed only upper roof material and UVs to the shared faction shingle region; all source geometry and construction exports remain unchanged.",
+    "Integrated the completed den, both construction stages, nine native portraits and the separate existing animated baby into Light vs Dark on main, retaining simulation behavior."
+  ],
+  "outputs": [
+    {
+      "path": "terrain/lvd_buildings/construction-manifest.json",
+      "sha256": "0309b65bc1e1cdf5dd311493fd9c2e28ff04a2e6a65a8455332bf4609149d440",
+      "bytes": 13822
+    },
+    {
+      "path": "terrain/lvd_buildings/license.md",
+      "sha256": "32c6a10a5f3e160c52f6112ceadc412ea744248c596c863dfcaec0e2717d6cf7",
+      "bytes": 4872
+    },
+    {
+      "path": "terrain/lvd_buildings/manifest.json",
+      "sha256": "1c4125502e96b15b46394b8f29b25890313719e0f6f5557127c6b1ca9d6637ea",
+      "bytes": 4954
+    },
+    {
+      "path": "terrain/lvd_buildings/models/construction/foundation/lizard_den_foundation.glb",
+      "sha256": "b56c1934a1c0062b3a2564797113af9b8d3b9b42b13b11482132d82408187eb9",
+      "bytes": 34100
+    },
+    {
+      "path": "terrain/lvd_buildings/models/construction/walls/lizard_den_walls.glb",
+      "sha256": "bf034f31f822c33a0d1a2488b245df7cafc1c960d2faa5331e1fa3ca3abe05a5",
+      "bytes": 93596
+    },
+    {
+      "path": "terrain/lvd_buildings/models/lizard_den.glb",
+      "sha256": "7917fcaaa605bd831cea0ba2bb0a1c352eb0b0326186e028fd335598d4cb1fcd",
+      "bytes": 303300
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/alizarin/lizard_den.png",
+      "sha256": "006504231aefcfd56e12789b91b0bb21da4a34582c46cd5a3b99104bd5f80e97",
+      "bytes": 35354
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/amethyst/lizard_den.png",
+      "sha256": "a8ace326bb7a3a8937806fe66f747a4791d9aeb5b6fae4993bba524c99118248",
+      "bytes": 35067
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/carrot/lizard_den.png",
+      "sha256": "3d39a1834fdaf41e8f84192b467c270cab4d471241e22423cb7b6dfdf05282fd",
+      "bytes": 36602
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/emerald/lizard_den.png",
+      "sha256": "2b1a852a7cec348b827d3a835040907fa39030a384ef49613536ee6e35de854f",
+      "bytes": 36707
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/lizard_den.png",
+      "sha256": "4266f5cbe51cb8718ad533e50795a65e62481a81036113bef2f6c48f00ec3021",
+      "bytes": 36046
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/peter_river/lizard_den.png",
+      "sha256": "cce0c2261e12e48b9d013954f8228b553718cb0b272d5870e16c210087786d97",
+      "bytes": 36814
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/sun_flower/lizard_den.png",
+      "sha256": "84fb0eb3e73b73bd83d16051e3892bb4371e705496f4e9037462bf4a4c1d643d",
+      "bytes": 35228
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/turquoise/lizard_den.png",
+      "sha256": "1fdd298d91b56eec2c79cdfeaafbcc478c47c2ac94f7471e59593c4f112b5220",
+      "bytes": 37897
+    },
+    {
+      "path": "terrain/lvd_buildings/portraits/wet_asphalt/lizard_den.png",
+      "sha256": "3f9c006da4687c8c083eaa75bcb50bcdcd90fe4a829e61d3b7729c26d0f5ff32",
+      "bytes": 33255
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/build-report.json",
+      "sha256": "a3097a7f8bfd6787dbb33b5c9a07ea6350ae53bbddc31d1cd962a1c65477e508",
+      "bytes": 3991
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/concept-prompt.txt",
+      "sha256": "dc6a31059727271aaa9475c96e7cfba93adf1706f8fd732bb46905d5ae3b03bd",
+      "bytes": 3018
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/concept.png",
+      "sha256": "3c95adda65627cb290fe996bd096c05d52312dd261e0a2423fb979fd56c5f1be",
+      "bytes": 1894545
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/existing-lizard.json",
+      "sha256": "8852f6ff1bd00d9d5480ace04ac01ff83138b2051e6eb54cc8a844b265323b54",
+      "bytes": 290
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/judge-geometry.json",
+      "sha256": "7809f0d95f42659b1514f483c3d95f07f2a5d2e8ea815f30bb421fe7238a03b8",
+      "bytes": 3663
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/license.md",
+      "sha256": "dd5dacb4caf9c71bf825b88357a2671c46342d4db46434ff201345d071e33fa9",
+      "bytes": 2031
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/lizard-den.blend",
+      "sha256": "29593e6bbc6a7e299efaff41ccb988225f1aa01a05283dbae6535ac945d91a59",
+      "bytes": 4160095
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/modeling-reference-prompt.txt",
+      "sha256": "1afba42503fd740ca69526047dd1af4bf8b25b70ff42eba2e1ba6e08a361ad7d",
+      "bytes": 1882
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/modeling-reference.png",
+      "sha256": "ff079856ab80350d691a6967c9450d3d3c4b6efb382ea2e14959ec56d9a087e5",
+      "bytes": 1674007
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/native-verification.json",
+      "sha256": "e1f699729b07b10d129de5b17547e634de29d24ef48d23e4d278e4228a960298",
+      "bytes": 5569
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/packaging-report.json",
+      "sha256": "30f5a414991c688ce3248ed5481f11d0569efe720038666248b64d54999b23d7",
+      "bytes": 1486
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/portrait-render.json",
+      "sha256": "f7b40586696f1c08a9e2b1c4a6879344e29bc9623c74c1013c650f88b06f276d",
+      "bytes": 5991
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/reimport-verification.json",
+      "sha256": "534cca0b3d81c36f01211d2f97c31577164a1e7531047721c228ed794186f5de",
+      "bytes": 1721
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/roof-preservation.json",
+      "sha256": "512d1732358844718d561fed97d04dcde7b0af39a6d2bf05651b5590e10af85b",
+      "bytes": 568
+    },
+    {
+      "path": "terrain/lvd_buildings/source/lizard_den/visual-review.json",
+      "sha256": "2035f09e952b8e1bb015b8c98a2df3a6e35f8ed423509c9401fbf786c7c5c70f",
+      "bytes": 1817
+    }
+  ],
+  "integration": {
+    "display_name": "Lizard Den",
+    "model": "lizard_den",
+    "stable_simulation_kind": "StablesBuilding",
+    "replaces": "Old stables model",
+    "balance_changed": false,
+    "construction": "Original foundation and walls exports with authored offsets.",
+    "inhabitant": "Separate existing bare animated lizard at baby scale, with presentation-only wandering; shown only for completed visible dens.",
+    "behavior": "Existing training, research, costs, hit points and pathfinding footprint retained."
+  },
+  "portrait_generation": {
+    "path": "terrain/lvd_buildings/source/lizard_den/portrait-render.json",
+    "sha256": "f7b40586696f1c08a9e2b1c4a6879344e29bc9623c74c1013c650f88b06f276d",
+    "bytes": 5991
+  },
+  "runtime_creature": {
+    "path": "characters/mounts/lizard-bare-animated.glb",
+    "sha256": "ba58562b4b5431f6a3bd4de990f6bc9ed5b6cd4f22f8cef701a84d0281f0f074",
+    "bytes": 2159796,
+    "license": "CC0-1.0",
+    "notice": "characters/mounts/source/lizard/license.md",
+    "modified": false
+  }
+}

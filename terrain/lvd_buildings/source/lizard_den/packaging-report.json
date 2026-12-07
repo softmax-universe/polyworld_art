@@ -1,0 +1,50 @@
+[
+  {
+    "file": "models/lizard_den.glb",
+    "images": [
+      {
+        "uri": "../../tiles/dirt-road-1.rgb.png",
+        "sha256": "a3ca6378fa6be99c55a4ca5671c15c9a0fa7eddea20731e97a7023df8d29e7ab"
+      },
+      {
+        "uri": "../textures/buildings-atlas.png",
+        "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87"
+      }
+    ],
+    "geometry_payloads_unchanged": true,
+    "bytes_before": 898708,
+    "bytes_after": 303300
+  },
+  {
+    "file": "models/construction/foundation/lizard_den_foundation.glb",
+    "images": [
+      {
+        "uri": "../../../../tiles/dirt-road-1.rgb.png",
+        "sha256": "a3ca6378fa6be99c55a4ca5671c15c9a0fa7eddea20731e97a7023df8d29e7ab"
+      },
+      {
+        "uri": "../../../textures/buildings-atlas.png",
+        "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87"
+      }
+    ],
+    "geometry_payloads_unchanged": true,
+    "bytes_before": 629500,
+    "bytes_after": 34100
+  },
+  {
+    "file": "models/construction/walls/lizard_den_walls.glb",
+    "images": [
+      {
+        "uri": "../../../../tiles/dirt-road-1.rgb.png",
+        "sha256": "a3ca6378fa6be99c55a4ca5671c15c9a0fa7eddea20731e97a7023df8d29e7ab"
+      },
+      {
+        "uri": "../../../textures/buildings-atlas.png",
+        "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87"
+      }
+    ],
+    "geometry_payloads_unchanged": true,
+    "bytes_before": 688996,
+    "bytes_after": 93596
+  }
+]

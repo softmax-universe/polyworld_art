@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "protected_components": [
+    {
+      "object": "Arch upright pair",
+      "vertices": 1074,
+      "translation_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topology_uv_colors_materials_modifiers": "unchanged"
+    },
+    {
+      "object": "Side perimeter stone pair",
+      "vertices": 1044,
+      "translation_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topology_uv_colors_materials_modifiers": "unchanged"
+    },
+    {
+      "object": "Front perimeter stone pair",
+      "vertices": 1044,
+      "translation_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topology_uv_colors_materials_modifiers": "unchanged"
+    },
+    {
+      "object": "Single bridging lintel",
+      "vertices": 996,
+      "translation_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topology_uv_colors_materials_modifiers": "unchanged"
+    },
+    {
+      "object": "Draped faction banner",
+      "vertices": 377,
+      "translation_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "translation_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "topology_uv_colors_materials_modifiers": "unchanged"
+    }
+  ],
+  "circular_backing_and_rim_absent": true,
+  "paving_tiles": 21,
+  "previous_paving_vertices": 472,
+  "new_paving_vertices": 720,
+  "paving_min_z": 0.0,
+  "paving_max_z": 0.03856981545686722,
+  "old_ground_coverage": {
+    "sample_radius": 1.8,
+    "samples": 1018,
+    "open_ground_samples": 286,
+    "open_ground_fraction": 0.28094302554027506
+  },
+  "new_ground_coverage": {
+    "sample_radius": 1.8,
+    "samples": 1018,
+    "open_ground_samples": 495,
+    "open_ground_fraction": 0.4862475442043222
+  },
+  "source_files": [
+    {
+      "path": "/Users/me/p/polyworld_art/tmp/stone-circle-ground-20261204/stone-circle.blend",
+      "sha256": "66264a49aec8eaeabed436d1f5b3c0700b2d774cd1516425b293ee3f8e1dea54"
+    },
+    {
+      "path": "/Users/me/p/polyworld_art/tmp/stone-circle-chipped-paving-20261204/stone-circle.blend",
+      "sha256": "2f2ef9b455f7eaf8ffda27588e8146429160246b528aa6ea94958099623db48f"
+    }
+  ]
+}

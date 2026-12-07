@@ -1,0 +1,39 @@
+[
+  {
+    "images": [
+      {
+        "uri": "../../rockgen/rock-trim-atlas.png",
+        "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac"
+      },
+      {
+        "uri": "../textures/buildings-atlas.png",
+        "sha256": "3f27b2b73a32b7176c836ce1ccfee108aca3dd40138cfa6445c195702cd37c87"
+      }
+    ],
+    "geometry_payloads_unchanged": true,
+    "bytes_before": 1218256,
+    "bytes_after": 462820
+  },
+  {
+    "images": [
+      {
+        "uri": "../../../../rockgen/rock-trim-atlas.png",
+        "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac"
+      }
+    ],
+    "geometry_payloads_unchanged": true,
+    "bytes_before": 369240,
+    "bytes_after": 110700
+  },
+  {
+    "images": [
+      {
+        "uri": "../../../../rockgen/rock-trim-atlas.png",
+        "sha256": "87682f3f7027d62d7cde5903948dd42264d3bb3a9830d673b36e922bed86d1ac"
+      }
+    ],
+    "geometry_payloads_unchanged": true,
+    "bytes_before": 634872,
+    "bytes_after": 376332
+  }
+]

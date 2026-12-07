@@ -1,0 +1,65 @@
+[
+  {
+    "name": "stone-circle",
+    "result": "PASS",
+    "triangles": 5324,
+    "materials": 3,
+    "shared_images": 2,
+    "vertex_color_layers": 1,
+    "min_blender": [
+      -1.978377103805542,
+      -1.7490822076797485,
+      -1.1920928955078125e-07
+    ],
+    "max_blender": [
+      1.978377103805542,
+      1.8354743719100952,
+      2.4718945026397705
+    ],
+    "degenerate_triangles": 0,
+    "nonfinite_positions": 0,
+    "invalid_uvs": 0
+  },
+  {
+    "name": "stone-circle-foundation",
+    "result": "PASS",
+    "triangles": 1356,
+    "materials": 1,
+    "shared_images": 1,
+    "vertex_color_layers": 1,
+    "min_blender": [
+      -1.8533214330673218,
+      -1.7490822076797485,
+      0.0
+    ],
+    "max_blender": [
+      1.8299657106399536,
+      1.8354743719100952,
+      0.03856981545686722
+    ],
+    "degenerate_triangles": 0,
+    "nonfinite_positions": 0,
+    "invalid_uvs": 0
+  },
+  {
+    "name": "stone-circle-standing",
+    "result": "PASS",
+    "triangles": 3464,
+    "materials": 1,
+    "shared_images": 1,
+    "vertex_color_layers": 1,
+    "min_blender": [
+      -1.9550000429153442,
+      -1.7490822076797485,
+      -1.1920928955078125e-07
+    ],
+    "max_blender": [
+      1.9550000429153442,
+      1.8354743719100952,
+      2.13100004196167
+    ],
+    "degenerate_triangles": 0,
+    "nonfinite_positions": 0,
+    "invalid_uvs": 0
+  }
+]

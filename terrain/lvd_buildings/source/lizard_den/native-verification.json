@@ -1,0 +1,203 @@
+{
+  "status": "PASS",
+  "assets": [
+    {
+      "source": "/Users/me/p/polyworld_art/tmp/lizard-den-roof-20261204/lizard-den.glb",
+      "meshes": 1,
+      "primitives": 9,
+      "triangles": 3870,
+      "vertices": 6763,
+      "texturedPrimitives": 9,
+      "solidPrimitives": 0,
+      "materials": 9,
+      "textures": 2,
+      "coloredVertices": 6763,
+      "width": 5.48847770690918,
+      "boundsMin": [
+        -2.739591121673584,
+        -0.0013823522021993995,
+        -1.8883638381958008
+      ],
+      "boundsMax": [
+        2.7488863468170166,
+        1.6600000858306885,
+        1.8832086324691772
+      ],
+      "footprintWithin3By2TilesAtHalfScale": true,
+      "height": 1.6613824367523193,
+      "depth": 3.7715725898742676,
+      "orthographicExtent": 3.5548198223114014,
+      "views": [
+        "front",
+        "left",
+        "right",
+        "rear",
+        "top",
+        "three-quarter"
+      ],
+      "finitePositionsNormalsAndUvs": "passed",
+      "uvsWithinAtlas": "passed",
+      "nativeMaterialLoad": "passed",
+      "nativeShadowPass": "passed",
+      "nativeColorPass": "passed",
+      "lighting": "LvD arenaLighting(12), fixed sun azimuth40/elevation50, original material tint",
+      "ground": "Actual LvD grass-1.rgb.png, 2.5 model units per repeat, plane at Y=0",
+      "placement": "Raw glTF node through createPropPack; original pivot retained without bounding-box recentering",
+      "sha256": "3d1592a6e1525f01fb48f61a6745635a84bacb453b1f1edb3b7d336a19d67eed"
+    }
+  ],
+  "source_blend_sha256": "29593e6bbc6a7e299efaff41ccb988225f1aa01a05283dbae6535ac945d91a59",
+  "separate_existing_lizard": {
+    "source": "/Users/me/p/polyworld_art/characters/mounts/lizard-bare-animated.glb",
+    "separateFromBuilding": true,
+    "clip": "Idle_Loop",
+    "time": 0,
+    "scale": 0.25,
+    "position": [
+      0.44999998807907104,
+      0.02025001496076584,
+      -0.30000001192092896
+    ],
+    "rotationY": 0.55,
+    "posedBoundsMin": [
+      0.05444827675819397,
+      0.024999992921948433,
+      -0.9776646494865417
+    ],
+    "posedBoundsMax": [
+      0.8164395689964294,
+      0.4852500259876251,
+      0.19310685992240906
+    ],
+    "rendering": "Existing skinned model through native ToonPose",
+    "sha256": "ba58562b4b5431f6a3bd4de990f6bc9ed5b6cd4f22f8cef701a84d0281f0f074"
+  },
+  "factions": [
+    "peter_river",
+    "amethyst",
+    "alizarin",
+    "emerald",
+    "carrot",
+    "wet_asphalt",
+    "turquoise",
+    "sun_flower"
+  ],
+  "renderer": "render_lizard_den.nim",
+  "renderer_sha256": "8ba18db56dde7c5a34542c2ab81c8ddc5fc1917786227f0b11fcb522f2b14633",
+  "texture_dependencies": [
+    "terrain/lvd_buildings/textures/buildings-atlas.png",
+    "terrain/tiles/dirt-road-1.rgb.png"
+  ],
+  "faction_texture_rule": "Replace only matching building atlas; preserve earth image.",
+  "lighting": "Native LvD daylight, sun azimuth40/elevation50",
+  "pixel_preservation": {
+    "ground-top": {
+      "difference_bounds_pixels": [
+        288,
+        329,
+        550,
+        589
+      ],
+      "changed_pixels": 64110
+    },
+    "right": {
+      "difference_bounds_pixels": [
+        329,
+        470,
+        589,
+        541
+      ],
+      "changed_pixels": 578
+    },
+    "front": {
+      "difference_bounds_pixels": [
+        288,
+        470,
+        550,
+        540
+      ],
+      "changed_pixels": 13253
+    },
+    "rear": {
+      "difference_bounds_pixels": null,
+      "changed_pixels": 0
+    },
+    "inhabited-hero": {
+      "difference_bounds_pixels": [
+        312,
+        244,
+        646,
+        535
+      ],
+      "changed_pixels": 58697
+    }
+  },
+  "review": {
+    "status": "PASS",
+    "reviewer": "lizard_den_native",
+    "request": "Use the normal team roof material on the Lizard Den hut.",
+    "source_blend_sha256": "29593e6bbc6a7e299efaff41ccb988225f1aa01a05283dbae6535ac945d91a59",
+    "finished_glb_sha256": "3d1592a6e1525f01fb48f61a6745635a84bacb453b1f1edb3b7d336a19d67eed",
+    "checks": [
+      "Normal LvD shingles used on upper roof faces.",
+      "Rows face down the slope toward the open front and align across seven roof boards.",
+      "Neutral blue and all eight faction roofs match their banners.",
+      "Roof undersides, exposed board edges, hut walls and supports remain timber.",
+      "Fence, trough, mud, puddle and separate existing baby are unchanged.",
+      "Top-view pixel differences are restricted to the projected roof rectangle.",
+      "Construction exports unchanged, verified by root."
+    ],
+    "blocking_findings": [],
+    "pixel_preservation": {
+      "ground-top": {
+        "difference_bounds_pixels": [
+          288,
+          329,
+          550,
+          589
+        ],
+        "changed_pixels": 64110
+      },
+      "right": {
+        "difference_bounds_pixels": [
+          329,
+          470,
+          589,
+          541
+        ],
+        "changed_pixels": 578
+      },
+      "front": {
+        "difference_bounds_pixels": [
+          288,
+          470,
+          550,
+          540
+        ],
+        "changed_pixels": 13253
+      },
+      "rear": {
+        "difference_bounds_pixels": null,
+        "changed_pixels": 0
+      },
+      "inhabited-hero": {
+        "difference_bounds_pixels": [
+          312,
+          244,
+          646,
+          535
+        ],
+        "changed_pixels": 58697
+      }
+    },
+    "reviewed": [
+      "inhabited hero",
+      "top",
+      "side",
+      "front",
+      "rear",
+      "eight faction variants"
+    ],
+    "preview": "/Users/me/p/polyworld/output/lvd-lizard-den-roof-20261204/lizard-den-inhabited-hero.png"
+  }
+}

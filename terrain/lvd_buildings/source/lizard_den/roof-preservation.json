@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "mesh_objects": 161,
+  "all_geometry_and_colors_unchanged": true,
+  "changed_material_or_uv_objects": [
+    "Hut hand-cut roof board 1",
+    "Hut hand-cut roof board 2",
+    "Hut hand-cut roof board 3",
+    "Hut hand-cut roof board 4",
+    "Hut hand-cut roof board 5",
+    "Hut hand-cut roof board 6",
+    "Hut hand-cut roof board 7"
+  ],
+  "construction_exports_byte_identical": [
+    "lizard-den-foundation.glb",
+    "lizard-den-standing.glb"
+  ],
+  "source_blend_sha256": "29593e6bbc6a7e299efaff41ccb988225f1aa01a05283dbae6535ac945d91a59"
+}

@@ -1,0 +1,1 @@
+Verified current Blender source: 0 cloth/lintel intersections; 130 arch support intersections, with support on both sides.
