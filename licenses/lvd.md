@@ -8,6 +8,14 @@ to their skin and UI. The current match uses Peter River and Amethyst from
 the eight-color palette in `themes/lvd/factions.md`.
 The fire elemental is orange for both players, with no face parts or ears.
 
+The archer's hood, tunic and cape use a lighter, earthy team fabric tint:
+55% player color, 30% warm tan and 15% cream, with darker folds and lighter
+trim. Its skin retains the exact player color; leather, trousers, bow and
+other fixed materials keep their authored colors. This uses the original
+CC0 Ranger geometry and existing cloth-tint mechanism. Runtime selectors and
+rebuild recipes are recorded in
+`characters/chargen/source/gota/ranger/team_colors.json`.
+
 Animation clips come from the
 [CC0 Quaternius Universal set](../animations/quaternius/universal_standard/README.txt).
 The CharGen legacy exceptions are excluded. Former Mini Legion and Demon

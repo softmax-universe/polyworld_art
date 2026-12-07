@@ -90,7 +90,53 @@
     "skinNodes": [],
     "hairShades": [],
     "hatShades": [],
-    "clothShades": []
+    "clothShades": [
+      {
+        "node": "Gota_ranger_Tunic",
+        "primitive": 0,
+        "shade": 1.0
+      },
+      {
+        "node": "Gota_ranger_Cape",
+        "primitive": 0,
+        "shade": 1.0
+      },
+      {
+        "node": "Gota_ranger_Cape",
+        "primitive": 1,
+        "shade": 0.72
+      },
+      {
+        "node": "Gota_ranger_Cowl",
+        "primitive": 0,
+        "shade": 0.72
+      },
+      {
+        "node": "Gota_ranger_Cowl",
+        "primitive": 1,
+        "shade": 1.0
+      },
+      {
+        "node": "Gota_ranger_SkirtPanel-1",
+        "primitive": 0,
+        "shade": 1.15
+      },
+      {
+        "node": "Gota_ranger_SkirtPanel-1",
+        "primitive": 1,
+        "shade": 1.0
+      },
+      {
+        "node": "Gota_ranger_SkirtPanel1",
+        "primitive": 0,
+        "shade": 1.15
+      },
+      {
+        "node": "Gota_ranger_SkirtPanel1",
+        "primitive": 1,
+        "shade": 1.0
+      }
+    ]
   },
   {
     "category": "Headgear",
@@ -111,7 +157,23 @@
     "skinNodes": [],
     "hairShades": [],
     "hatShades": [],
-    "clothShades": []
+    "clothShades": [
+      {
+        "node": "Gota_ranger_Hood",
+        "primitive": 0,
+        "shade": 1.0
+      },
+      {
+        "node": "Gota_ranger_Hood",
+        "primitive": 1,
+        "shade": 1.15
+      },
+      {
+        "node": "Gota_ranger_Hood",
+        "primitive": 2,
+        "shade": 0.72
+      }
+    ]
   },
   {
     "category": "Hair",

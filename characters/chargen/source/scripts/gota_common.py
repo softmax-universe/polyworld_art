@@ -416,6 +416,22 @@ def exportParts(ctx, parts):
       expected = {'Chest': 2, 'Headgear': 1}.get(category, 0)
       assert len(shades) == expected, (category, shades)
       data['clothShades'] = shades
+    elif ctx.slug == 'ranger':
+      # Retain the approved fabric tint slots without recoloring leather.
+      shades = []
+      fabric = {'Gota_ranger_Moss': 1.0, 'Gota_ranger_Forest': 0.72,
+                'Gota_ranger_Olive': 1.15}
+      for node in doc['nodes']:
+        name = node.get('name', '')
+        if 'mesh' not in node or name not in names:
+          continue
+        for i, primitive in enumerate(doc['meshes'][node['mesh']]['primitives']):
+          mat = doc['materials'][primitive['material']].get('name', '')
+          if mat in fabric:
+            shades.append(dict(node=name, primitive=i, shade=fabric[mat]))
+      expected = {'Chest': 9, 'Headgear': 3}.get(category, 0)
+      assert len(shades) == expected, (category, shades)
+      data['clothShades'] = shades
     if entry.get('attachmentBone'):
       data['attachmentBone'] = entry['attachmentBone']
     write(Library / (identity + '.json'), data)

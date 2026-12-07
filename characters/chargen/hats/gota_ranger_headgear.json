@@ -16,5 +16,21 @@
   "skinNodes": [],
   "hairShades": [],
   "hatShades": [],
-  "clothShades": []
+  "clothShades": [
+    {
+      "node": "Gota_ranger_Hood",
+      "primitive": 0,
+      "shade": 1.0
+    },
+    {
+      "node": "Gota_ranger_Hood",
+      "primitive": 1,
+      "shade": 1.15
+    },
+    {
+      "node": "Gota_ranger_Hood",
+      "primitive": 2,
+      "shade": 0.72
+    }
+  ]
 }

@@ -1,0 +1,123 @@
+{
+  "title": "Ranger team fabric colors for Light vs Dark",
+  "date": "2026-12-07",
+  "creator": "Softmax / Polyworld contributors",
+  "license": "CC0-1.0",
+  "code_license": "MIT",
+  "notice": "LICENSE",
+  "source": "Existing original project Ranger modular hood, tunic and cape; approved native eight-team color preview.",
+  "process": "Added explicit clothShades for the 12 hood and chest fabric primitives. Main, shadow and trim retain their relative shade factors. Geometry, default green materials, rig, animations and fixed leather remain unchanged. Source metadata and exporter recipes preserve selectors on rebuild.",
+  "runtime_tint": {
+    "game": "Light vs Dark",
+    "roles": [
+      "ArcherUnit"
+    ],
+    "mix": {
+      "team": 0.55,
+      "tan": 0.3,
+      "cream": 0.15
+    },
+    "tan_rgb": [
+      0.7,
+      0.59,
+      0.43
+    ],
+    "cream_rgb": [
+      0.96,
+      0.91,
+      0.81
+    ],
+    "shade_factors": {
+      "Gota_ranger_Moss": 1.0,
+      "Gota_ranger_Forest": 0.72,
+      "Gota_ranger_Olive": 1.15
+    },
+    "skin": "Unmodified exact player color",
+    "defaults": "Other presets without RGB retain original green cloth."
+  },
+  "inputs": [
+    {
+      "path": "characters/chargen/hats/gota_ranger_headgear.glb",
+      "sha256": "25d29cf230ff63fd246d7dec15b5e1ca7b24762da3914a688308f6d0edd06447",
+      "bytes": 39920
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_ranger_chest.glb",
+      "sha256": "1deec829553bfda684523a3d69c4d62790621e486997ae6d64f21e7a275efcb6",
+      "bytes": 218736
+    }
+  ],
+  "outputs": [
+    {
+      "path": "characters/chargen/hats/gota_ranger_headgear.json",
+      "sha256": "c92864c6e1c4fd42f1d9bbafcf384aa11cf6bcb714fb078659674417de6e488d",
+      "bytes": 623
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_ranger_chest.json",
+      "sha256": "59fdaead2e230d2fa4fb363cbfb42c0aca4c56710e04e484012d0542da7ebb31",
+      "bytes": 1346
+    },
+    {
+      "path": "characters/chargen/source/gota/ranger/parts.json",
+      "sha256": "98e780c25d3fb1a14ab27d4b5c6d4ffc223f3210540abef0b519fecb3e9a6282",
+      "bytes": 4121
+    },
+    {
+      "path": "characters/chargen/source/manifest.json",
+      "sha256": "91e57613ad65ac9ed182c1869ab3a2196661beec3a734634285c79affdd1abbc",
+      "bytes": 186840
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_common.py",
+      "sha256": "6a5ee47dd1aafb08627b5c885174ce6f17cef9a3165ec23d1b21f64c9b1245f5",
+      "bytes": 21304
+    },
+    {
+      "path": "skills/scripts/chargen/gota_common.py",
+      "sha256": "6a5ee47dd1aafb08627b5c885174ce6f17cef9a3165ec23d1b21f64c9b1245f5",
+      "bytes": 21304
+    },
+    {
+      "path": "licenses/lvd.md",
+      "sha256": "d86aff83c28f4abeda0600ca26b118cc2b45b6a9b5cf5a180d01d662cd199ac3",
+      "bytes": 3800
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/0_2.png",
+      "sha256": "43d62d0a4599ba6190f5ca1080ef96ed9a4f46cb4723fbb742ac3795b821833b",
+      "bytes": 22255
+    },
+    {
+      "path": "characters/chargen/portraits/lvd/1_2.png",
+      "sha256": "e541ea8f232b8d5b1af39c547006f733243cdfc795eed41f723bfcd807423911",
+      "bytes": 21287
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "cloth_selectors": 12,
+    "fixed_leather_selected": false,
+    "assets": [
+      {
+        "path": "characters/chargen/hats/gota_ranger_headgear.glb",
+        "sha256": "25d29cf230ff63fd246d7dec15b5e1ca7b24762da3914a688308f6d0edd06447",
+        "cloth_primitives": 3,
+        "geometry_unchanged": true
+      },
+      {
+        "path": "characters/chargen/clothing/torsos/gota_ranger_chest.glb",
+        "sha256": "1deec829553bfda684523a3d69c4d62790621e486997ae6d64f21e7a275efcb6",
+        "cloth_primitives": 9,
+        "geometry_unchanged": true
+      }
+    ],
+    "authoring_metadata_matches_runtime": true,
+    "authoring_scripts_parse": true
+  },
+  "portrait_generation": {
+    "tool": "polyworld/tools/gen_lvd_portraits.nim --units=ArcherUnit",
+    "process": "Native Polyworld toon rendering of the current roster with approved fabric tint; original rig and CC0 animation.",
+    "scope": "Two existing review portraits; live game portraits are generated from the same runtime model."
+  }
+}

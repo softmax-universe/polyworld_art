@@ -559,6 +559,14 @@
       "origin": "Original project model created from the approved project imagegen concept with procedural Blender authoring. Exact inputs and recipes: terrain/lvd_buildings/source/lizard_den/provenance.json.",
       "changes": "Rounded muddy pen with shaped timber fence, gate header, hollow corner hut and feed trough. Hut roof revised to normal team-color shingles using existing shared CC0 building atlas. Geometry, earth surface, separate existing lizard and construction stages preserved. No third-party assets. Integrated as the existing Lizard Den game role with native faction portraits and a separate unmodified decorative baby lizard.",
       "notice": "terrain/lvd_buildings/source/lizard_den/license.md"
+    },
+    "chargenRangerColors": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors",
+      "title": "Ranger team fabric colors for Light vs Dark",
+      "origin": "Existing original project Ranger. Approved native game-shader preview on 2026-12-07; exact selectors, tint policy and file records in characters/chargen/source/gota/ranger/team_colors.json.",
+      "changes": "Added explicit clothShades for the 12 hood and chest fabric primitives. Main, shadow and trim retain their relative shade factors. Geometry, default green materials, rig, animations and fixed leather remain unchanged. Source metadata and exporter recipes preserve selectors on rebuild. Refreshed both existing archer review portraits with the native renderer.",
+      "notice": "LICENSE"
     }
   },
   "files": [
@@ -4667,9 +4675,9 @@
     {
       "path": "characters/chargen/clothing/torsos/gota_ranger_chest.json",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "7e62183bb0d90e84653f5f9ae66e7a21b7b94515afab39fe416f45c61955bf8a",
-      "bytes": 517
+      "source": "chargenRangerColors",
+      "sha256": "59fdaead2e230d2fa4fb363cbfb42c0aca4c56710e04e484012d0542da7ebb31",
+      "bytes": 1346
     },
     {
       "path": "characters/chargen/clothing/torsos/gota_vanguard_knight_chest.glb",
@@ -6620,9 +6628,9 @@
     {
       "path": "characters/chargen/hats/gota_ranger_headgear.json",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "0f46c03762faf0ddd40000f2a380a9ead4477b8dde059b778abac831b3aedcef",
-      "bytes": 355
+      "source": "chargenRangerColors",
+      "sha256": "c92864c6e1c4fd42f1d9bbafcf384aa11cf6bcb714fb078659674417de6e488d",
+      "bytes": 623
     },
     {
       "path": "characters/chargen/hats/gota_vanguard_knight_headgear.glb",
@@ -7523,9 +7531,9 @@
     {
       "path": "characters/chargen/portraits/lvd/0_2.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "b5fe4fa551367e8bf2cef1115e7132c996b0a07b0497d9d8e3a2f1ce9dd3232f",
-      "bytes": 23417
+      "source": "chargenRangerColors",
+      "sha256": "43d62d0a4599ba6190f5ca1080ef96ed9a4f46cb4723fbb742ac3795b821833b",
+      "bytes": 22255
     },
     {
       "path": "characters/chargen/portraits/lvd/0_3.png",
@@ -7579,9 +7587,9 @@
     {
       "path": "characters/chargen/portraits/lvd/1_2.png",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "de8099d17c0f76628de9da699d78879a4499d8144cbcbc1953e2c8d59d4da4fc",
-      "bytes": 21931
+      "source": "chargenRangerColors",
+      "sha256": "e541ea8f232b8d5b1af39c547006f733243cdfc795eed41f723bfcd807423911",
+      "bytes": 21287
     },
     {
       "path": "characters/chargen/portraits/lvd/1_3.png",
@@ -9112,9 +9120,9 @@
     {
       "path": "characters/chargen/source/gota/ranger/parts.json",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "f7a3878605ec13ad3ab9e568e9b8fdcb8e4aad623ae77eee0d7e17275bbfa51e",
-      "bytes": 2900
+      "source": "chargenRangerColors",
+      "sha256": "98e780c25d3fb1a14ab27d4b5c6d4ffc223f3210540abef0b519fecb3e9a6282",
+      "bytes": 4121
     },
     {
       "path": "characters/chargen/source/gota/ranger/preset.json",
@@ -9136,6 +9144,13 @@
       "source": "project",
       "sha256": "b7968676374878f0e85cf87de47cad253e31b376ced80a89e396f103bbb7797d",
       "bytes": 1525
+    },
+    {
+      "license": "CC0-1.0",
+      "source": "chargenRangerColors",
+      "path": "characters/chargen/source/gota/ranger/team_colors.json",
+      "sha256": "886f5684eca41710282070709c399a7989fd1d91f4e29f75831cf84facda1b0c",
+      "bytes": 4215
     },
     {
       "path": "characters/chargen/source/gota/ranger/verification.json",
@@ -9442,8 +9457,8 @@
       "path": "characters/chargen/source/manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "47027efd962f856faa76e52632025748dde14511da4f5c91573861b434923d86",
-      "bytes": 185247
+      "sha256": "91e57613ad65ac9ed182c1869ab3a2196661beec3a734634285c79affdd1abbc",
+      "bytes": 186840
     },
     {
       "path": "characters/chargen/source/model.json",
@@ -9834,8 +9849,8 @@
       "path": "characters/chargen/source/scripts/gota_common.py",
       "license": "MIT",
       "source": "code",
-      "bytes": 20519,
-      "sha256": "85444b8e7e2fdaf05594076045e9ab45b54b711f3878a414d21fa09ea2fce445"
+      "bytes": 21304,
+      "sha256": "6a5ee47dd1aafb08627b5c885174ce6f17cef9a3165ec23d1b21f64c9b1245f5"
     },
     {
       "path": "characters/chargen/source/scripts/gota_crossbowman.py",
@@ -15147,8 +15162,8 @@
       "path": "licenses/lvd.md",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "a59893bef12fbcd3f28526a032471cb1a7bb049998833ef0c47b833b733a6391",
-      "bytes": 3335
+      "sha256": "d86aff83c28f4abeda0600ca26b118cc2b45b6a9b5cf5a180d01d662cd199ac3",
+      "bytes": 3800
     },
     {
       "path": "paintbot/art/gnomewick-level-concept.png",
@@ -15518,8 +15533,8 @@
       "path": "skills/scripts/chargen/gota_common.py",
       "license": "MIT",
       "source": "code",
-      "bytes": 20519,
-      "sha256": "85444b8e7e2fdaf05594076045e9ab45b54b711f3878a414d21fa09ea2fce445"
+      "bytes": 21304,
+      "sha256": "6a5ee47dd1aafb08627b5c885174ce6f17cef9a3165ec23d1b21f64c9b1245f5"
     },
     {
       "path": "skills/scripts/chargen/gota_crossbowman.py",
