@@ -10262,8 +10262,8 @@
       "path": "characters/mounts/horseman-lancer.glb",
       "license": "CC0-1.0",
       "source": "lvdMountedLancerGame",
-      "sha256": "98b38c284c3e7e009d49ada7b63d71f3d8f1f9400dc07b0647612c21b0bbc2df",
-      "bytes": 4806360
+      "sha256": "d4e827197a1b003c6677595988f3c085b62699d8174243d936504d11dab7bc5b",
+      "bytes": 1452328
     },
     {
       "path": "characters/mounts/lizard-animated.glb",
@@ -10290,8 +10290,8 @@
       "path": "characters/mounts/lizard-rider.glb",
       "license": "CC0-1.0",
       "source": "lvdLizardRider",
-      "sha256": "3e2183b623089e63c3ed21b4075361b3d59d9d4a1a180ea00085b76c7aa1d562",
-      "bytes": 3890364
+      "sha256": "eca8d70c1602718f1f963c5f73a4a18b679164d7051285b20a149d4dc09d3273",
+      "bytes": 1048084
     },
     {
       "path": "characters/mounts/lizard-saddle.glb",
@@ -18508,7 +18508,7 @@
       "path": "terrain/lvd_buildings/construction-manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "0309b65bc1e1cdf5dd311493fd9c2e28ff04a2e6a65a8455332bf4609149d440",
+      "sha256": "0d490fc54d4f7fa4d11957e20107f3c2768f32db1dc5402823a427166d0326ed",
       "bytes": 13822
     },
     {
@@ -18522,8 +18522,8 @@
       "path": "terrain/lvd_buildings/manifest.json",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "1c4125502e96b15b46394b8f29b25890313719e0f6f5557127c6b1ca9d6637ea",
-      "bytes": 4954
+      "sha256": "32ad5ed2a2dabdf05d88695080456ccfecabaa1692398878aa5c9533d066c70c",
+      "bytes": 4960
     },
     {
       "path": "terrain/lvd_buildings/models/barracks.glb",
@@ -18697,15 +18697,15 @@
       "path": "terrain/lvd_buildings/models/construction/walls/town_hall_walls.glb",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "c5e83257bb903d5844fffe7b0b303a1743b6ce7afd04b8d5f9408377a97d8e72",
-      "bytes": 450660
+      "sha256": "045975d9ab35287b66d6fb9abf75a3c9495b754a72f215cf12dc220c9a75d0f4",
+      "bytes": 243956
     },
     {
       "path": "terrain/lvd_buildings/models/farm.glb",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "62d3350ac8a45e099e54e1811552b19c1d815b02d808c38b01632a254fbd14b0",
-      "bytes": 910468
+      "sha256": "d23981fb9a8cb3b8225abd422571faee594cc3a60c28feacf49490b34d136642",
+      "bytes": 181164
     },
     {
       "path": "terrain/lvd_buildings/models/gold_mine.glb",
@@ -18767,8 +18767,8 @@
       "path": "terrain/lvd_buildings/models/town_hall.glb",
       "license": "CC0-1.0",
       "source": "project",
-      "sha256": "f89319a7bd948825928bd688d4c6a2cfa9719c99aef962ed814bc3eb7daa9291",
-      "bytes": 500008
+      "sha256": "2d99af308fd129b3ee0beb1962cc2332d68aedc2ace1e28a9a1e2fd062d33775",
+      "bytes": 329144
     },
     {
       "path": "terrain/lvd_buildings/portraits/alizarin/barracks.png",
@@ -21753,6 +21753,13 @@
       "bytes": 1279
     },
     {
+      "path": "tools/check_glb_budgets.py",
+      "bytes": 7918,
+      "sha256": "34ccb478a9b51af64ca6d2b34d9cf086d41124776671071e14f245e7083dcc63",
+      "license": "MIT",
+      "source": "code"
+    },
+    {
       "path": "ui/hero_portrait.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -21770,8 +21777,8 @@
       "path": "vehicles/catapult-game.glb",
       "license": "CC0-1.0",
       "source": "lvdCatapultGame",
-      "sha256": "82a981d11d5107f68a7c964c92b771b1db9f0591ca3df0bdff9fe1e3769321c9",
-      "bytes": 1504396
+      "sha256": "4f8b2d8c0a2b061c39018dfb4ecd68b9853703bd7250a28c6a5a352c8ea6f481",
+      "bytes": 888988
     },
     {
       "path": "vehicles/catapult.glb",

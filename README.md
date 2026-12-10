@@ -70,6 +70,7 @@ directory. Cloning over HTTPS does not require a GitHub account.
 ```sh
 python3 -m pip install Pillow==12.3.0
 python3 tools/verify_assets.py
+python3 tools/check_glb_budgets.py
 python3 characters/chargen/source/scripts/verify_clean.py
 git lfs fsck
 ```
