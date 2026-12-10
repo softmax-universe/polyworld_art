@@ -174,13 +174,13 @@
     {
       "name": "town_hall_walls",
       "file": "models/construction/walls/town_hall_walls.glb",
-      "triangles": 6464,
+      "triangles": 2900,
       "dimensions": [
-        7.035398,
+        7.023947,
         4.632743,
         4.838495
       ],
-      "sha256": "c5e83257bb903d5844fffe7b0b303a1743b6ce7afd04b8d5f9408377a97d8e72",
+      "sha256": "045975d9ab35287b66d6fb9abf75a3c9495b754a72f215cf12dc220c9a75d0f4",
       "building": "town_hall",
       "stage": "walls",
       "completed_model": "models/town_hall.glb",

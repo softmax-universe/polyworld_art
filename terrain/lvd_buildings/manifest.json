@@ -8,25 +8,25 @@
     {
       "name": "town_hall",
       "file": "models/town_hall.glb",
-      "triangles": 6842,
+      "triangles": 3420,
       "dimensions": [
         7.486725,
-        6.79646,
+        6.799604,
         4.909719
       ],
-      "sha256": "f89319a7bd948825928bd688d4c6a2cfa9719c99aef962ed814bc3eb7daa9291",
+      "sha256": "2d99af308fd129b3ee0beb1962cc2332d68aedc2ace1e28a9a1e2fd062d33775",
       "scale_from_original": 1.3274336283185841
     },
     {
       "name": "farm",
       "file": "models/farm.glb",
-      "triangles": 12396,
+      "triangles": 2720,
       "dimensions": [
-        3.475,
+        3.466823,
         0.95,
-        3.475
+        3.466823
       ],
-      "sha256": "62d3350ac8a45e099e54e1811552b19c1d815b02d808c38b01632a254fbd14b0",
+      "sha256": "d23981fb9a8cb3b8225abd422571faee594cc3a60c28feacf49490b34d136642",
       "scale_from_original": 1.0
     },
     {
