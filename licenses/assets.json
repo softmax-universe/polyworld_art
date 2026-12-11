@@ -567,6 +567,30 @@
       "origin": "Existing original project Ranger. Approved native game-shader preview on 2026-12-07; exact selectors, tint policy and file records in characters/chargen/source/gota/ranger/team_colors.json.",
       "changes": "Added explicit clothShades for the 12 hood and chest fabric primitives. Main, shadow and trim retain their relative shade factors. Geometry, default green materials, rig, animations and fixed leather remain unchanged. Source metadata and exporter recipes preserve selectors on rebuild. Refreshed both existing archer review portraits with the native renderer.",
       "notice": "LICENSE"
+    },
+    "cacAmethystUi": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors",
+      "title": "Cards and Casters Midnight Amethyst interface",
+      "origin": "Generated in December 2026 Cards and Casters interface sessions with the built-in image generation tool, from concepts the owner approved. Production frames, faces, panel tiles, settings controls and class glyphs were extracted from those images by Polyworld games/cac/tools/stage_*.py and the v2 delivery exporter. See cac/ui/amethyst-v2/PROVENANCE.md.",
+      "changes": "Kept the runtime layers the game loads, plus the assembled result frame and divider that the tests compare its tiles against. Reference sheets, previews, concept images, the 1x/2x review exports and authoring tools were left out.",
+      "notice": "LICENSE"
+    },
+    "gelasio": {
+      "license": "OFL-1.1",
+      "creator": "The Gelasio Project Authors",
+      "title": "Gelasio Bold",
+      "origin": "https://github.com/google/fonts/tree/main/ofl/gelasio",
+      "changes": "Static Bold (700) instance exported from Gelasio[wght].ttf with FontTools for the Pixie renderer. The OFL notice is unchanged.",
+      "notice": "cac/ui/amethyst-v2/fonts/Gelasio-OFL.txt"
+    },
+    "cacMenuArt": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors",
+      "title": "Cards and Casters menu artwork",
+      "origin": "Generated with GPT Image for the Cards and Casters Decks screen and multiplayer menus in November and December 2026; the owner confirmed the origin on 2026-12-11.",
+      "changes": "Moved unchanged from Polyworld games/cac/assets/menu.",
+      "notice": "LICENSE"
     }
   },
   "files": [
@@ -2230,13 +2254,6 @@
       "bytes": 3600
     },
     {
-      "path": "cac/cards/archive/overwork-2026-10-14.png",
-      "license": "CC0-1.0",
-      "source": "cacClassMageOctober14",
-      "sha256": "1a65ec4a5afe3cb7a752b21c9325f2580f3cca82c8b0292956e988576c3b5d22",
-      "bytes": 2748601
-    },
-    {
       "path": "cac/cards/art/ambusher.png",
       "license": "CC0-1.0",
       "source": "cacOctoberCards",
@@ -2629,6 +2646,748 @@
       "bytes": 2391
     },
     {
+      "path": "cac/ui/amethyst-v2/PROVENANCE.md",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "41ccec536fd298e05e5f2be2763e26be80cb97e1bb0c73fe742a7b93b55519a0",
+      "bytes": 7800
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-destructive-normal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "2ba2c3e9107e08a9c34b59407e33dcdb0232449ba677d9931a08e05be494a7e3",
+      "bytes": 549
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-icon-normal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "978dd705687343dc65165e3330e95e59c6dc958421dd4c8f78b984134430970f",
+      "bytes": 509
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-primary-disabled.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "60b525871281aeb67242a4ff6cd4c542d85d7678daa070d9ccbafd049c243f0a",
+      "bytes": 571
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-primary-hover.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d9c05a440e6b3ec9d4208aba36fd7ec17dbc6cbb795d96e5352eb32ae49d19af",
+      "bytes": 574
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-primary-normal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "8a9dee4760fd3c5a7a2823a44b9ebb56ba8a9f42249e434597ee0c5db44f51bf",
+      "bytes": 545
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-primary-pressed.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "c717a59d9e5b247f590d9e1546f31762f8a267e294bfc249a6868e1f63a831ba",
+      "bytes": 533
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-primary-prominent.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "2d95535deae1baefdcfd24700b20c15b41b5aca84e10c28b6bb2a458e4232eef",
+      "bytes": 605
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/button-secondary-compact.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "b37d5c761cca84f262c61ce3ba5b899f793b9721d1aaefce02ec54eef2e67ab8",
+      "bytes": 424
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/combo-open.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "17f3e6c8dc5ec0235744777c6926af6f58d4a52f2f6a3d7d5835ee806d084aa3",
+      "bytes": 524
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/dropdown.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "96d34f54ce7dabaac9b7f0ee74a37fcaa7ded97fc65f650b1ac93fdec54ff745",
+      "bytes": 842
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/match-hint.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "62d68d54ceb94477f517803e7f1cb58108550342d94b8562141af022f2e32656",
+      "bytes": 1028
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/match-player.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "adb5fac31fea9c7b8dcd444e4598e8a9967c058e2e7548796f34c20eb8a54c0a",
+      "bytes": 1872
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/match-result.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "a85793c9d55fdbe28e142018465d399c38bc57e9d4856dac6f4f4a5942d3ea91",
+      "bytes": 3058
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/match-turn-seal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "b311b902987ba426af4053e09304fc5ee8817e039d85a66a4d967e3a5f3808f8",
+      "bytes": 4138
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/menu-row-hover.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "6bbfbbd07245a457945728a71d55598156eb2769c7d30837f26cb4e62a6d681f",
+      "bytes": 366
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/menu-row-selected.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "fc8d551ad700439e365aaec3673b3e4f250c6aa826b7e839d5e32bed16fc7cde",
+      "bytes": 377
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/panel.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "358304947f621f29a8f8bb6176dc1b394e4bc5e0f585b054224d291afafd3441",
+      "bytes": 2166
+    },
+    {
+      "path": "cac/ui/amethyst-v2/faces/title.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "87e09a4b650aab8ff61d2fd881c9a3f5afb2eeee20773971694c1ed829e34650",
+      "bytes": 620
+    },
+    {
+      "path": "cac/ui/amethyst-v2/fonts/Gelasio-Bold.ttf",
+      "license": "OFL-1.1",
+      "source": "gelasio",
+      "sha256": "368c27865e8e773bd0306329af73cf54b0264b344f1fbb08a106ba8b727bb687",
+      "bytes": 107864
+    },
+    {
+      "path": "cac/ui/amethyst-v2/fonts/Gelasio-OFL.txt",
+      "license": "OFL-1.1",
+      "source": "gelasio",
+      "sha256": "b393cb01867c919b44381512120dc3e4c954c7b47e2035c405f3a324799a4d29",
+      "bytes": 4387
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-destructive-normal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "64c58897fef0c466b17ac9e3648d93e89033ba60e09ec4c878530e9a2675a08b",
+      "bytes": 15585
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-icon-normal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "627d4e654392fe49067fb8b2e661533c0857e597df0dd9549d12fd10c1ad3670",
+      "bytes": 7268
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-primary-disabled.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "6851dfade2fa0b2e5a5d97214cd485d7a7ef60b2d09a5b9a34fad7c2a4b999be",
+      "bytes": 14889
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-primary-focus.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "b9da0319012f3b9e0a6f393c87ce9ca90dcdde768dec1578252da135c26c0f14",
+      "bytes": 34940
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-primary-hover.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d23717f7a63ab3d99c1ee514a1e8e0f6505bd9552c36dc0cee48799e00362bb5",
+      "bytes": 21222
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-primary-normal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "4516cd1ae0aa96492347e783905e96f63f1b601f9e094f53c0dfe0ce74b2f935",
+      "bytes": 13873
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-primary-pressed.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "f21bd94708f57a82c3f67d21e7c92dc7ed1df1a951cf223f83aa823f5b910427",
+      "bytes": 14168
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-primary-prominent.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "a566cc63ea1e0b8d5f92c9dda6dce08f69ae0410be151493fe5c603995ca9e49",
+      "bytes": 18347
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/button-secondary-compact.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "3a1ea00148cbd7d864d30f475c6c04860346a535cbbfd5de0ac48e3c4968b81c",
+      "bytes": 7916
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/combo-open.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "a687889e281d659212b666db8732220c67bdeb4ac6991db6559270978ec094bf",
+      "bytes": 17660
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/dropdown.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "1cd8fe389b3e39a10a2d9c26a104f4244479c9d774af706634fe652f6db84f28",
+      "bytes": 19732
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-hint.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "b174675c2f59f2c8090f795acea0f9b1ad565753403b6efc5b35c2d163b631d0",
+      "bytes": 24372
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-player.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d352fdff36b7f43e8bd67ef1a5c8633f2b5b74cba90e8d6306e6def267a79320",
+      "bytes": 62443
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "6d9eb29faa96e87886f54b38b1e25fbd7263875e30e87be5a71402ec0c484c5e",
+      "bytes": 371674
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/0.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "7231db649fb525d24463f3d9cdb7465027efe9f36e39791cd9ff038fa075df9b",
+      "bytes": 2851
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/1.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "e2f5466715cedcb02c2dc6463dc1b0e86498261d430f99d9de1cff7a5f5ad2a5",
+      "bytes": 19311
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/10.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "9180e99ea9be0ec6c560e7b2133892fae015f6300216f2c68ca8ee2991e4461a",
+      "bytes": 31888
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/11.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "79c3a87b5555d750149ce042c8cbba37e6fc3044bddb61553f0dd1718bb62039",
+      "bytes": 2756
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/12.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "1e8420c124052232b7ce6533805f5d1fc0e04b755dcc7afa6227f87b5dbdc23a",
+      "bytes": 6838
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/13.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "831b2b63924550c67ff9d3cc1b80a152dbf33ae03f00715efb938e45588c54de",
+      "bytes": 17811
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/14.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "1a4ee8343f3883e430a26bb26231ecd446f1bc29cc1431b07ddd070239b2f2fc",
+      "bytes": 21107
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/15.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "f3d592e0f229828ba51d51cf12a0b6ba809cc9716d00d88eba7f88b8c851a9eb",
+      "bytes": 6932
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/16.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d945ee7c2254629051f8f1ffbeaa84b7b32c30fb75653e5f58c6887583b05d71",
+      "bytes": 2128
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/17.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "4a308270deb0704cd4d21a8d4f77a4445625a96d092d96b01e634df53df324cc",
+      "bytes": 763
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/18.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "a62e777268c0f433cc33c5fe0b3664cd33a1383c22e503a73e7c5b5887d68345",
+      "bytes": 680
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/19.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "6e7f907cdc3e3493024f368ba7016d3ec77b083365e7f78aa949c8536e9d4a2d",
+      "bytes": 2938
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/2.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "8ec82405f03c05fdde5d2de38ab6e4b9ac75dfb0b5cb925faad677e3ca50a782",
+      "bytes": 2895
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/20.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "f8f9ce08a85397307b31a6bd6a03e2d258d88baab715108abbc70673ffc54c21",
+      "bytes": 19987
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/21.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "3b69cb7fe3656deea4851624fb2cdaa8468304b8829a2e9ce522f63bda12b465",
+      "bytes": 3102
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/22.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "07f00535e852f237cd3b517582c6493ffdaf190fc8b806ff061919ffa07fcf35",
+      "bytes": 1302
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/23.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "ffd09033af9587e42a9e4de74c4c3c25ee0ba0b00e01c4ca613983f1b7027178",
+      "bytes": 1455
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/24.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "c9d07db6d50f707293d5cceba0ec6de82ed1bc400b28f4e0b7e6016bb2242c0f",
+      "bytes": 13958
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/25.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "7952c44277dcda664b19329ce46aaef6febb83b809243bf266773328946b4d3d",
+      "bytes": 10996
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/26.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "307ec77e8ac3432c9e305e673022d738212a30e122f7414ee91e2959d320c1de",
+      "bytes": 1258
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/27.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "b08b742ab14c17db5d60d4120a9d677fa0cecaa17a05f895df8156a9013cd70b",
+      "bytes": 10902
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/28.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "bbe42ef2838337696742860c21ca374d72dacb5c0b22f7f9b21db419b299d91c",
+      "bytes": 10748
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/29.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "bcb2dad6ef39fcb2a10dbdb3e8c03f717f648e0d944dac959dc460a137c40d0f",
+      "bytes": 10958
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/3.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "94e9d2c3cd924407455e0cf2839430f6ab34ad144170781fa386ecca46876a46",
+      "bytes": 855
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/30.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "c617c879e6cb591f08646918385c3a9c3af8df063d50368fc77ae0a88aff04ff",
+      "bytes": 11208
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/31.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d141292c171c2f720038b73604e885c56aa1163c9e8172e831e6fe810879af70",
+      "bytes": 3725
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/32.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "905fc1a60079df02452547eb781415ba0bac98be16b09f15b9afe6aa3c95d8e8",
+      "bytes": 1220
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/33.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "dfe419b2ea56d7f5b97be007d22996418ab10b37b0fa4f17d6b3017486acd752",
+      "bytes": 14076
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/34.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d0e00bcf50907c39c519889fc16b478384fd82efb3642c49f3775c8aeccf1c43",
+      "bytes": 11282
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/4.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "55e20f4bdaa615176c6f5a9ac1581e6e380a3b4433006458f7adc746df597b28",
+      "bytes": 709
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/5.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "23c60563af52504472ca43aa2224cb7b25e5f99725934cc80830ccebe2d1c671",
+      "bytes": 17747
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/6.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d4257c5a2486f5f16b60a36cfb472d14f08417a8594a199ccdd845668e28567e",
+      "bytes": 23287
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/7.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "30ff904b93cbdf96f8a717b4b88078768802f4fcfc4752e7dfbce767a7421941",
+      "bytes": 20053
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/8.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "44c851dcb78b80b217c7e76277c132d8980809942e3433c4a7655f970222c3d5",
+      "bytes": 40719
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-result/9.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "f353e3b3bf4c206e76a2b09bc9cb3baf6ef074ebae6fbf356ba0c5de5170b114",
+      "bytes": 26570
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/match-turn-seal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "f61b220db44332a01d9a1a57d2c536231c700418511972c3488f13557161e670",
+      "bytes": 145452
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/menu-row-hover.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "66a9504819989e07bb146b4f04db1fa5b4bc931ba47cee3c77f8866f7e5c132e",
+      "bytes": 2959
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/menu-row-selected.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "90d7ceb988750662f98d4cb0e178f5fa6d77f3a56cbc502137de1fec52c2d1f9",
+      "bytes": 7048
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/panel.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "26c911950403d9b87859aed2e1ceccbde846a530f33ba5e98659ec095888c816",
+      "bytes": 41169
+    },
+    {
+      "path": "cac/ui/amethyst-v2/frames/title.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "65012102100e6587d17fa034084e6b24dfdab57b68c3874675a4eccec728f5a6",
+      "bytes": 17661
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/check-selected.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "13daf47a28eb168d26ebfa1a566709154dca8e23e49d2cfe37e12cdc2857ddbd",
+      "bytes": 1002
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/chevron-down.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d4c949c4e110c5db271ae28d8ceaa7a56f2dbdd3eba7d9f8a0e26c1b7d1c32d7",
+      "bytes": 731
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/chevron-up.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "2b7dbadc3b065757bf04ab1b1724fbbebca8d195719c817b94543e4189d721b0",
+      "bytes": 697
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/class-archer.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "2cd890b6689e2cb422adadb44b65994e5a65cf22188dae09ec11b29cc6c7070c",
+      "bytes": 1962
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/class-mage.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "dd31a8705ba98308738e3b2aaa281fcb2f813c5f1c6dde76e55055de7b036eb2",
+      "bytes": 1116
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/class-warrior.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "9d74aa9ce030f0727dfcf76de0e955396998ee6e72d36a0d2f337a8a50ecf9c5",
+      "bytes": 1408
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/marker-menu.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "d240856a2dcd79332486e2118774392badbc855a30e12b37542cb4b769290b8d",
+      "bytes": 920
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/trash.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "a4f93cc179bc4bccc01bd9877753c0f5880756a117f9c3b4944e8769718cf6a7",
+      "bytes": 2093
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/1x/warning.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "9af180fca2e4c15312b89a28365730bff78e7f3a5a1bf26a21ceb867f0304116",
+      "bytes": 1809
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/PROVENANCE.md",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "c8fdf3feda4007d690e3309ed33b964b9401ef23c01ca9719ecbee12518afb8f",
+      "bytes": 937
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/class-archer.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "6c1c54419b28e2e067a710f9a9fce7297ae4aa37259520bf4dd905b65bb03445",
+      "bytes": 90841
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/class-mage.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "8235b8d379860a3aeb5e7782227e018ff45aae23716766a5f20cf4b858c297a1",
+      "bytes": 51002
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/class-warrior.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "351e813a56a21f359e5c552e5c1493a17f6c868218a0d513e97533105d7daa95",
+      "bytes": 55801
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "12406e75472a44a84a33d94c46f39d4c202fc2c8e0f6bfe764b6f40f167f8c94",
+      "bytes": 133222
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/0.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "cfc4989a681f47454b100b1d600a985d8f8635e3e57b9fe59412e5df14264f5d",
+      "bytes": 6718
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/1.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "7b9a13a6f4b6cbcf68fae22308a31bb13c16dbeef9d69b93ad8e5173c23768c3",
+      "bytes": 10320
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/2.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "1a50ac54de5d7a176796819904c1847fad32994cf5bbe130cf24375bd2be682a",
+      "bytes": 20218
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/3.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "f689386bc72d215b1303e356f95d9c1d88c9d8f83475ed5f317f259db20670e3",
+      "bytes": 42673
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/4.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "5c81a670f83f915fb1b3de3a163dad7f5fffa1fbec9cc75b21721d5109e30baf",
+      "bytes": 13304
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/5.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "be81acd61e838c7850ae50ae52cf06d467e01b05a425671fa7a62b660225aba4",
+      "bytes": 8481
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/6.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "6d1c52ee3dfca6b2fb9433b7f9c0acc98882e5cec406dd7c60cc2bd45cde0423",
+      "bytes": 2616
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/7.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "4d0f238b252d5127cc30344e05c6eb2a6633a75d53d8d108bd4d0e873c6ef7b9",
+      "bytes": 5009
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/8.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "383fd9f6c3fc9ac39e4b8ece7fb06bafddd1468dfff5fe40b1be19dd9a8913b7",
+      "bytes": 23834
+    },
+    {
+      "path": "cac/ui/amethyst-v2/icons/hd/match-result-divider/9.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "c350e179c55d95e7d075e739cb842081e3122adc4b75cca75c4d96adbdc190c7",
+      "bytes": 921
+    },
+    {
+      "path": "cac/ui/amethyst-v2/settings/radio-dot.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "9465a103379bf2f741d9e3218ef2dca83f1e8bccbcb574606bc2d41c777ca09d",
+      "bytes": 591
+    },
+    {
+      "path": "cac/ui/amethyst-v2/settings/radio-ring.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "34bca47ba6c4f23f21af09462f40b154b879969b4b0e8053f9afbdc5e07615b9",
+      "bytes": 5325
+    },
+    {
+      "path": "cac/ui/amethyst-v2/settings/slider-fill.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "c190da78271d9322352e42f2d1c1e04f372731390e0a5f152217322b7b25d680",
+      "bytes": 12271
+    },
+    {
+      "path": "cac/ui/amethyst-v2/settings/slider-thumb.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "b6d8d295eb120df1085830288cf583581780d32c35c4277fcf4d2f83fc85005a",
+      "bytes": 6846
+    },
+    {
+      "path": "cac/ui/amethyst-v2/settings/slider-track.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "68483d9b301581984de7540e76cfebfeef900d39b58f80edc29b7b3633e9b869",
+      "bytes": 12197
+    },
+    {
+      "path": "cac/ui/amethyst-v2/settings/tab-normal.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "e8f44b21bc3900914e2e52eaf4cb1877e2d49c3708d5eb637f248581d9f73279",
+      "bytes": 30531
+    },
+    {
+      "path": "cac/ui/amethyst-v2/settings/tab-selected.png",
+      "license": "CC0-1.0",
+      "source": "cacAmethystUi",
+      "sha256": "f1abef8ce8cc6d42acbf84981db59cf64d39f6e737a5b9eb716f81f466614f69",
+      "bytes": 30760
+    },
+    {
       "path": "cac/ui/hud/button-disabled.svg",
       "license": "CC0-1.0",
       "source": "cac",
@@ -2760,6 +3519,48 @@
       "source": "cac",
       "sha256": "ecb50c4a8ef1a8889866d61815a9a38720496a1ec3da009e81676cf741186f37",
       "bytes": 468
+    },
+    {
+      "path": "cac/ui/menu/binder-leather.png",
+      "license": "CC0-1.0",
+      "source": "cacMenuArt",
+      "sha256": "aa403319e0ec9b84716df4b3e612c786a847b245ba9b46c54ec81c085516a8dd",
+      "bytes": 3243298
+    },
+    {
+      "path": "cac/ui/menu/lobby-archer.png",
+      "license": "CC0-1.0",
+      "source": "cacMenuArt",
+      "sha256": "ee95911a69a02495f4ffbaef17a7931b7f3aeb608d0c91463cbafa67edaeecf1",
+      "bytes": 3066548
+    },
+    {
+      "path": "cac/ui/menu/lobby-mage.png",
+      "license": "CC0-1.0",
+      "source": "cacMenuArt",
+      "sha256": "dabcba4c77bfc85801130e9656380c5ac4275d5e498a52e55426b88cd55fde57",
+      "bytes": 2841334
+    },
+    {
+      "path": "cac/ui/menu/lobby-warrior.png",
+      "license": "CC0-1.0",
+      "source": "cacMenuArt",
+      "sha256": "e008182495b04e02ffe200d6b551b7e9afa71aa241e0848bdedeb48135eb5048",
+      "bytes": 2887935
+    },
+    {
+      "path": "cac/ui/menu/multiplayer-host.png",
+      "license": "CC0-1.0",
+      "source": "cacMenuArt",
+      "sha256": "7ea797489ec5743f6f64230d9c43d7d2b0e77ff99c5e39803c768b85730cf557",
+      "bytes": 2694090
+    },
+    {
+      "path": "cac/ui/menu/multiplayer-join.png",
+      "license": "CC0-1.0",
+      "source": "cacMenuArt",
+      "sha256": "eb8e3bffd7c552c6ad68901f98dfa7aa3fee6c1dfdf2402606bbc2118908c24c",
+      "bytes": 2794920
     },
     {
       "path": "cac/vfx/PROMPTS-ooze.md",
