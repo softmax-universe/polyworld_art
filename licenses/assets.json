@@ -663,6 +663,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "25 original square paintings resized to 128x128 RGBA.",
       "notice": "items/reborn_shop_provenance.md"
+    },
+    "embermaw-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Embermaw colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/embermaw_provenance.md"
     }
   },
   "files": [
@@ -1045,6 +1053,13 @@
       "bytes": 34385
     },
     {
+      "path": "abilities/embermaw_provenance.md",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "e069c4a857e6d517b61553d363e8e7c6d1ec73aa04c40d009383d8cac9633f15",
+      "bytes": 1271
+    },
+    {
       "path": "abilities/emberwake.md",
       "license": "CC0-1.0",
       "source": "cinderweaver-abilities",
@@ -1085,6 +1100,20 @@
       "source": "nightveil-abilities",
       "sha256": "a3b198784df1159af878bd3afa4263a532d940d599d0b57365aa3dc7ae816492",
       "bytes": 40391
+    },
+    {
+      "path": "abilities/faultbreaker.md",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "b550f879151fd1c0f066415171fe3d1a7472133302b007d40977157972bf7a79",
+      "bytes": 255
+    },
+    {
+      "path": "abilities/faultbreaker.png",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "62ed2dede260f6590e90fd7099fc242a560866b741b7f29dca00076f0e59d312",
+      "bytes": 42793
     },
     {
       "path": "abilities/final_measure.md",
@@ -1808,6 +1837,20 @@
       "bytes": 20606
     },
     {
+      "path": "abilities/ravager_tempo.md",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "f54b9001114419cbc8fec90917084df60d0bc51001c0793f5dc43ae2246c796f",
+      "bytes": 261
+    },
+    {
+      "path": "abilities/ravager_tempo.png",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "cb11d07b58020dc271a2e8e48b7a1d8553379850b93d4c225d59cd603a7c3cd0",
+      "bytes": 38863
+    },
+    {
       "path": "abilities/reborn_color_provenance.md",
       "license": "CC0-1.0",
       "source": "gota-reborn-colored-abilities",
@@ -1841,6 +1884,20 @@
       "source": "gota-reborn-colored-abilities",
       "sha256": "f7485a30feab276b7f8039646c4585c0817979aaa27261c26c3cb9b3301af206",
       "bytes": 40080
+    },
+    {
+      "path": "abilities/rending_scars.md",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "ef04aba721cfe63555e101035677ae9606a02742e9795f4550c0048a76f9aed5",
+      "bytes": 252
+    },
+    {
+      "path": "abilities/rending_scars.png",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "0b7b159cbfd2a8a23796cdae29c698a32cc1559f8bc6cbb7382dc7cfddc6ced6",
+      "bytes": 38189
     },
     {
       "path": "abilities/renewing_burst.md",
@@ -2499,6 +2556,20 @@
       "source": "ironbolt-abilities",
       "sha256": "4810b20fe44a8a859df271dbaadcee7ebe7bfa8c121c5fa98689bcf8a26fc12d",
       "bytes": 38933
+    },
+    {
+      "path": "abilities/vital_furnace.md",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "1db7dfa47e8f1adf5ea6d3ff6787c4e308ef6a6acf299f22732e60527c6eb237",
+      "bytes": 265
+    },
+    {
+      "path": "abilities/vital_furnace.png",
+      "license": "CC0-1.0",
+      "source": "embermaw-abilities",
+      "sha256": "e00d213b6aa3614a39028bf5b9af5d3b30c311ead54d6302f2c6c6597e627a6c",
+      "bytes": 40354
     },
     {
       "path": "abilities/void_blade.md",
