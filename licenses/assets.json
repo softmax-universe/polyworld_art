@@ -647,6 +647,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/veilbinder_provenance.md"
+    },
+    "nightveil-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Nightveil colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/nightveil_provenance.md"
     }
   },
   "files": [
@@ -1055,6 +1063,20 @@
       "source": "ironbolt-abilities",
       "sha256": "e9604fdbff12929560bad918f299b9e227338c4c9dd357ba502bb7758307efdf",
       "bytes": 37062
+    },
+    {
+      "path": "abilities/fatal_flourish.md",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "f0c900a0cb61fc439da44c4a1b352c5374c2f10e88fb903c007c2f508bf35692",
+      "bytes": 263
+    },
+    {
+      "path": "abilities/fatal_flourish.png",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "a3b198784df1159af878bd3afa4263a532d940d599d0b57365aa3dc7ae816492",
+      "bytes": 40391
     },
     {
       "path": "abilities/final_measure.md",
@@ -1575,6 +1597,20 @@
       "bytes": 27349
     },
     {
+      "path": "abilities/mist_shroud.md",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "678502023eed10a7f8a1fa6af09fb0455bd44ad4780ab3b7a04c0001eef3e08f",
+      "bytes": 252
+    },
+    {
+      "path": "abilities/mist_shroud.png",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "cfcef5e4601da9e5ed9c5743e5dd99528ac9a0bc59cb918583d53f73e15b55d5",
+      "bytes": 38098
+    },
+    {
       "path": "abilities/molten_fist.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1629,6 +1665,27 @@
       "source": "project",
       "sha256": "0dda58f362ed39e4172fa93d35c451dcdc5555130e1c820b94d3a2083321f449",
       "bytes": 28616
+    },
+    {
+      "path": "abilities/nightveil_provenance.md",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "a01ba813802fc92be8671da3573a4e9b549bc8cf1d0be2cb17f3caec5224bbe4",
+      "bytes": 1247
+    },
+    {
+      "path": "abilities/numbing_shard.md",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "5dd811ce3ed7f57f84508448f77fb25ac64c0fe42e01b7aa50ae014a855af972",
+      "bytes": 262
+    },
+    {
+      "path": "abilities/numbing_shard.png",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "e5b6e9d1284b1cd2439daa7c6d3dc01cb0b266ac26c7a6d4c9c722cf412c78e0",
+      "bytes": 40254
     },
     {
       "path": "abilities/outwalk_sigil.md",
@@ -2357,6 +2414,20 @@
       "source": "gota-reborn-colored-abilities",
       "sha256": "a7718e03e2b82da74c8e64d112c9dcf50be5f3c3156f027630f3b6a53e47a984",
       "bytes": 39185
+    },
+    {
+      "path": "abilities/umbral_step.md",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "ec663e31b62d09782105512b57f8cd830a6e45970d7e69b1fc6962ddc8bc89c9",
+      "bytes": 257
+    },
+    {
+      "path": "abilities/umbral_step.png",
+      "license": "CC0-1.0",
+      "source": "nightveil-abilities",
+      "sha256": "9f80f8dfbc1de4ec4b70b03bc51b49d4949e6b4da51e4ba4dddd5d4aff9c2174",
+      "bytes": 40096
     },
     {
       "path": "abilities/veilbinder_provenance.md",
