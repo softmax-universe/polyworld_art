@@ -4,7 +4,7 @@ Created for Polyworld on 2026-12-17 with built-in OpenAI image generation. Origi
 
 Common prompt:
 
-Create one original full-color square fantasy strategy ability icon painting. Rich saturated colors, luminous magic, strong material contrast, centered bold subject readable at 32 pixels, 3-5 large shape groups, dramatic dark painted background. No text, frames, UI badges, white clay glyphs, copied game art or franchise symbols. 
+Create one original full-color square fantasy strategy ability icon painting. Rich saturated colors, luminous magic, strong material contrast, centered bold subject readable at 32 pixels, 3-5 large shape groups, dramatic dark painted background. No text, frames, UI badges, white clay glyphs, copied game art or franchise symbols.
 
 Individual subjects:
 
