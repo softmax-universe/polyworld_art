@@ -599,6 +599,14 @@
       "origin": "Original project-generated artwork, 2026-12-17; no external image inputs.",
       "changes": "Generated individually, converted to grayscale, resized to 128x128 RGBA and centered with Polyworld icon tools.",
       "notice": "abilities/stormbound_knight_provenance.md"
+    },
+    "gota-reborn-duskwarden-icons": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Duskwarden original ability icons",
+      "origin": "Original project-generated artwork, 2026-12-17; no external image inputs.",
+      "changes": "Generated individually, finished as grayscale 128x128 RGBA icons and centered with Polyworld icon scripts.",
+      "notice": "abilities/duskwarden_provenance.md"
     }
   },
   "files": [
@@ -939,6 +947,13 @@
       "bytes": 39318
     },
     {
+      "path": "abilities/duskwarden_provenance.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "0a5cc7f920663ddb7c8b3195fd79951f75c4fb9218cf02d18ad90c2dee3a5e39",
+      "bytes": 1758
+    },
+    {
       "path": "abilities/echo_effigy.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1091,6 +1106,20 @@
       "source": "project",
       "sha256": "7195dbb304bc90f2f72b7c261d5ec62a9c67ae6a14d42f9923b473b7555b7324",
       "bytes": 36257
+    },
+    {
+      "path": "abilities/grave_coil.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "75c381cbc271bc1c62302e5b303ce3e925dfc4ae56d26554137c1b6f480466af",
+      "bytes": 204
+    },
+    {
+      "path": "abilities/grave_coil.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "3c18650f709a1606a6dabd0cd1bb6ec45a6a61fedae5524fbebea9e4ce34c4ce",
+      "bytes": 7848
     },
     {
       "path": "abilities/gravity_knot.md",
@@ -1555,6 +1584,20 @@
       "bytes": 33677
     },
     {
+      "path": "abilities/reclaimed_time.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "e8187ab5452336d2d281752aa41524013b1df6d88377c31d9242105e9d14ca66",
+      "bytes": 206
+    },
+    {
+      "path": "abilities/reclaimed_time.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "71897a291d956ed5d4dbd7bc882d05d20e00dd5b3aa766ad766f924a8921a836",
+      "bytes": 7935
+    },
+    {
       "path": "abilities/ricochet_disc.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1996,6 +2039,20 @@
       "bytes": 36327
     },
     {
+      "path": "abilities/umbral_shell.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "ea287755fd9d0a1900249b410147d2483667b1a6f0af8856687bfd45ce061261",
+      "bytes": 207
+    },
+    {
+      "path": "abilities/umbral_shell.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "87d2373d560d4e0cbfd25cf082e1b440c3c9abc1eeec840c7d1d4b6807ee344d",
+      "bytes": 8680
+    },
+    {
       "path": "abilities/venom_dagger.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2106,6 +2163,20 @@
       "source": "project",
       "sha256": "84409572be68acb6502729186159002e359f1689711ae625fce7472512bface9",
       "bytes": 29888
+    },
+    {
+      "path": "abilities/winterbrand.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "23d7781f94df70cc2ebab0bcca938b641c74eae4aef700f362a17d6b19c074a5",
+      "bytes": 201
+    },
+    {
+      "path": "abilities/winterbrand.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-duskwarden-icons",
+      "sha256": "8e83155494890fd4a344c6b47ea19c667fd7cbc275acf2f05cd9f7c75957abf4",
+      "bytes": 6744
     },
     {
       "path": "abilities/withering_idol.md",
