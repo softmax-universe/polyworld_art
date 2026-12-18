@@ -679,6 +679,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/iron_guardian_provenance.md"
+    },
+    "venom-archer-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Venom Archer colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/venom_archer_provenance.md"
     }
   },
   "files": [
@@ -781,6 +789,20 @@
       "bytes": 35596
     },
     {
+      "path": "abilities/barbed_scales.md",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "0cea1476561a3e11763aa36c9d4e0718cca1af787648ac7c3373e2e37c0cfb3a",
+      "bytes": 259
+    },
+    {
+      "path": "abilities/barbed_scales.png",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "552d00edaeaf40ae7ec4e3b948d7902413b7a9018320ddfd1565e210279c73b3",
+      "bytes": 41111
+    },
+    {
       "path": "abilities/battle_horn.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -849,6 +871,20 @@
       "source": "project",
       "sha256": "56cae679b8c7070b97a4e0e5528cdd756acac3d4013ab727e5ab5ae7fcc5c0d5",
       "bytes": 38114
+    },
+    {
+      "path": "abilities/caustic_bolts.md",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "0cfa1400f671f32a55cd5e06dfba2c3552dfb96a10ba32072ae34fd06faf4f54",
+      "bytes": 254
+    },
+    {
+      "path": "abilities/caustic_bolts.png",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "a28b6df3b958e40e4da8ceb0757469b022fe65f790990659aa300bdeb9b1407c",
+      "bytes": 35168
     },
     {
       "path": "abilities/chain_axe.md",
@@ -2573,6 +2609,13 @@
       "bytes": 1338
     },
     {
+      "path": "abilities/venom_archer_provenance.md",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "e1e13cdac0898cb7b54acb344d9606b8753b0885cec6b5320815617f9800cea4",
+      "bytes": 1280
+    },
+    {
       "path": "abilities/venom_dagger.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2613,6 +2656,20 @@
       "source": "project",
       "sha256": "262664b65ad6f675308929f19ad444ba7684f6c51eeab77bf080ed08ba191d7f",
       "bytes": 29891
+    },
+    {
+      "path": "abilities/virulent_sting.md",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "fb614144891573344850010bdfae2af6d7e5048cf08c65d3012bef161b9f9486",
+      "bytes": 282
+    },
+    {
+      "path": "abilities/virulent_sting.png",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "5cf4bbbfbe135a9b7a03844f0104c61777ab979503b5b0b1b090cd4a72fcca04",
+      "bytes": 39070
     },
     {
       "path": "abilities/vital_bolt.md",
@@ -2767,6 +2824,20 @@
       "source": "grove-sentinel-abilities",
       "sha256": "659bf113e3f88b6155ec0a26ed399ab377bc32e547b0896fbe396a8d95ca3cdd",
       "bytes": 38482
+    },
+    {
+      "path": "abilities/withering_venom.md",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "987e3e592194ffadf76936f8882db68ac17487423664dbaa01e76677f2a06550",
+      "bytes": 276
+    },
+    {
+      "path": "abilities/withering_venom.png",
+      "license": "CC0-1.0",
+      "source": "venom-archer-abilities",
+      "sha256": "2b2d907a68160391276672992f0db8a62dcf4f98ebad2d7e40f53caab92c8d47",
+      "bytes": 34742
     },
     {
       "path": "ability_sheets/missing_abilities.png",
