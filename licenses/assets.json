@@ -671,6 +671,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/embermaw_provenance.md"
+    },
+    "iron-guardian-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Iron Guardian colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/iron_guardian_provenance.md"
     }
   },
   "files": [
@@ -1431,6 +1439,20 @@
       "bytes": 33760
     },
     {
+      "path": "abilities/iron_challenge.md",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "787cf1ff9957672d9e86dbc14ce30c2704227dc7bb0bb4663ade0565ba753738",
+      "bytes": 273
+    },
+    {
+      "path": "abilities/iron_challenge.png",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "a36a44dd11d3fd6d4aa673b07525fed02fcf8d01522fd57b7611fb8420d90355",
+      "bytes": 41438
+    },
+    {
       "path": "abilities/iron_flail.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1443,6 +1465,13 @@
       "source": "project",
       "sha256": "e29373e2e48cbb0d49d00eacfbc5672b7c2fdf3839aabfec2ee4233d78893142",
       "bytes": 29925
+    },
+    {
+      "path": "abilities/iron_guardian_provenance.md",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "32d157093bcc97217546b6d5f8683e289959c10c4225b8587c93cd33aaa1b307",
+      "bytes": 1341
     },
     {
       "path": "abilities/ironbolt_provenance.md",
@@ -1914,6 +1943,20 @@
       "bytes": 40891
     },
     {
+      "path": "abilities/reprisal_whirl.md",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "954f323c2e373ffb169fe329fbf6079786d2c05ce11fbeff294e0ecf1eebbbea",
+      "bytes": 277
+    },
+    {
+      "path": "abilities/reprisal_whirl.png",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "5f15cee6eefa9d6614cc661e3728c8eece0922af9044dc0ff72f156a201d4071",
+      "bytes": 40747
+    },
+    {
       "path": "abilities/ricochet_disc.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2024,6 +2067,34 @@
       "source": "project",
       "sha256": "15639c51528c554a76439b5d86aa9d789935cceb82e3828f884688e60ab133ca",
       "bytes": 33680
+    },
+    {
+      "path": "abilities/searing_grudge.md",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "7debd0df4f5f0afee2a4b434aa58a7ca55b6ee20c5ae0fb21dea9ba3adc15b15",
+      "bytes": 274
+    },
+    {
+      "path": "abilities/searing_grudge.png",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "854c41884f7ab47bc6bfb03466a219b92a64b12ef5b44cff3dcecff484bd4289",
+      "bytes": 36526
+    },
+    {
+      "path": "abilities/severing_verdict.md",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "3ce8e02c6dddf1744016af29ac79ec5519bea4a64453fde7b31c6178ee14305b",
+      "bytes": 318
+    },
+    {
+      "path": "abilities/severing_verdict.png",
+      "license": "CC0-1.0",
+      "source": "iron-guardian-abilities",
+      "sha256": "8918856cf5bb32c42e05d65d7dcf5cfb5b11c910c27457f11e93b660aa0a6743",
+      "bytes": 41305
     },
     {
       "path": "abilities/shadow_cloak.md",
