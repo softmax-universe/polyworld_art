@@ -1,0 +1,44 @@
+{
+  "name": "Venom Archer",
+  "slug": "venom_archer",
+  "triangles": 19120,
+  "underBudget": true,
+  "budgetExclusive": 20000,
+  "nodes": {
+    "Eyes_Monster05": 576,
+    "Mouth_Atlas06": 576,
+    "Brow_Atlas13": 576,
+    "GotaHand.Left": 540,
+    "GotaHand.Right": 540,
+    "Head": 284,
+    "Nose_Tiny": 60,
+    "Gota_venom_archer_VenomLocks": 4080,
+    "Gota_venom_archer_Forearms": 1184,
+    "Gota_venom_archer_ViperTunic": 3166,
+    "Gota_venom_archer_BarbedScales": 368,
+    "Gota_venom_archer_Bracers": 328,
+    "Gota_venom_archer_PetalGuard": 1276,
+    "Gota_venom_archer_ViperTights": 1654,
+    "Gota_venom_archer_VenomBoots": 2228,
+    "Gota_venom_archer_DartBelt": 904,
+    "Gota_venom_archer_VenomVials": 780
+  },
+  "slots": [
+    "Chest",
+    "Leg",
+    "Hand",
+    "Foot",
+    "Back",
+    "Belt",
+    "Hair"
+  ],
+  "newClothingTextures": 0,
+  "normalizedWeights": true,
+  "reusedParts": [
+    "eyes/monster_05_viper",
+    "mouths/06_tense",
+    "eyebrows/13_slit",
+    "heads/base",
+    "noses/tiny"
+  ]
+}

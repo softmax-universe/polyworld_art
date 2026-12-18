@@ -1,0 +1,43 @@
+{
+  "name": "Iron Guardian",
+  "slug": "iron_guardian",
+  "triangles": 15904,
+  "underBudget": true,
+  "budgetExclusive": 20000,
+  "nodes": {
+    "Eyes_Atlas16": 576,
+    "Brow_IronGuardian": 576,
+    "Mouth_IronGuardian": 576,
+    "GotaSkinUpper": 1824,
+    "GotaHand.Right": 540,
+    "Head": 284,
+    "Nose_Tiny": 60,
+    "Gota_iron_guardian_Firebox": 284,
+    "Gota_iron_guardian_Hoops": 1136,
+    "Gota_iron_guardian_SmithArms": 632,
+    "Gota_iron_guardian_Yokes": 1536,
+    "Gota_iron_guardian_Chimneys": 312,
+    "Gota_iron_guardian_BellCuff": 1200,
+    "Gota_iron_guardian_GrudgeWraps": 768,
+    "Gota_iron_guardian_Knuckles": 920,
+    "Gota_iron_guardian_Breeches": 788,
+    "Gota_iron_guardian_IronClogs": 1280,
+    "Gota_iron_guardian_Belt": 568,
+    "Gota_iron_guardian_SplitApron": 2044
+  },
+  "slots": [
+    "Chest",
+    "Back",
+    "Belt",
+    "Leg",
+    "Foot",
+    "Hand"
+  ],
+  "newClothingTextures": 0,
+  "normalizedWeights": true,
+  "reusedParts": [
+    "eyes/16_determined",
+    "heads/base",
+    "noses/tiny"
+  ]
+}

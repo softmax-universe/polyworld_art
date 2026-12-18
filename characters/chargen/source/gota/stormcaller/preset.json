@@ -1,0 +1,98 @@
+{
+  "name": "Stormcaller",
+  "group": "Gota Reborn",
+  "pose": "A_TPose",
+  "skin": 17,
+  "hairColor": "White",
+  "pupilColor": "Blue",
+  "parts": [
+    {
+      "category": "Eyes",
+      "item": "07 Simple"
+    },
+    {
+      "category": "Mouth",
+      "item": "10 Laugh"
+    },
+    {
+      "category": "Brow",
+      "item": "11 Bushy"
+    },
+    {
+      "category": "Body",
+      "item": "Gota base"
+    },
+    {
+      "category": "Face",
+      "item": "Base"
+    },
+    {
+      "category": "Nose",
+      "item": "Tiny"
+    },
+    {
+      "category": "Ears",
+      "item": "None"
+    },
+    {
+      "category": "Hair",
+      "item": "Stormcaller cloud curls"
+    },
+    {
+      "category": "Beard",
+      "item": "Stormcaller laughing beard"
+    },
+    {
+      "category": "Earring",
+      "item": "None"
+    },
+    {
+      "category": "Eyewear",
+      "item": "None"
+    },
+    {
+      "category": "Headgear",
+      "item": "None"
+    },
+    {
+      "category": "Chest",
+      "item": "Stormcaller storm jacket"
+    },
+    {
+      "category": "Back",
+      "item": "Stormcaller thunder drums"
+    },
+    {
+      "category": "Hand",
+      "item": "Stormcaller conductor cuffs"
+    },
+    {
+      "category": "Leg",
+      "item": "Stormcaller cloud trousers"
+    },
+    {
+      "category": "Foot",
+      "item": "Stormcaller lightning shoes"
+    },
+    {
+      "category": "Left hand",
+      "item": "None"
+    },
+    {
+      "category": "Right hand",
+      "item": "None"
+    },
+    {
+      "category": "Jacket",
+      "item": "None"
+    },
+    {
+      "category": "Belt",
+      "item": "Stormcaller knotted rope"
+    },
+    {
+      "category": "Suspenders",
+      "item": "None"
+    }
+  ]
+}

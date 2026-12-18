@@ -1,0 +1,14 @@
+{
+  "name": "Iron Guardian grin",
+  "nodes": [
+    "Mouth_IronGuardian"
+  ],
+  "id": "mouths/gota_iron_guardian_mouth",
+  "files": [
+    "mouths/gota_iron_guardian_mouth.glb"
+  ],
+  "alignment": "good",
+  "skinNodes": [],
+  "hairShades": [],
+  "texture": "mouths/11_toothy_grin.png"
+}

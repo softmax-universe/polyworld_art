@@ -1,0 +1,19 @@
+{
+  "id": "clothing/pants/gota_stormcaller_leg",
+  "name": "Stormcaller cloud trousers",
+  "files": [
+    "clothing/pants/gota_stormcaller_leg.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_CloudTrousers"
+  ],
+  "hides": [
+    "GotaSkinLower"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

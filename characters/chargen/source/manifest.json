@@ -838,6 +838,20 @@
             "Mouth_Evil16"
           ],
           "texture": "mouths/evil_16_demon_grin.png"
+        },
+        {
+          "name": "Iron Guardian grin",
+          "nodes": [
+            "Mouth_IronGuardian"
+          ],
+          "id": "mouths/gota_iron_guardian_mouth",
+          "files": [
+            "mouths/gota_iron_guardian_mouth.glb"
+          ],
+          "alignment": "good",
+          "skinNodes": [],
+          "hairShades": [],
+          "texture": "mouths/11_toothy_grin.png"
         }
       ]
     },
@@ -996,6 +1010,21 @@
           "nodes": [
             "Brow_Atlas16"
           ]
+        },
+        {
+          "name": "Iron Guardian stern",
+          "nodes": [
+            "Brow_IronGuardian"
+          ],
+          "id": "eyebrows/gota_iron_guardian_brow",
+          "files": [
+            "eyebrows/gota_iron_guardian_brow.glb"
+          ],
+          "alignment": "both",
+          "skinNodes": [],
+          "hairShades": [],
+          "tint": "hair",
+          "texture": "eyebrows/08_stern.png"
         }
       ]
     },
@@ -1244,6 +1273,75 @@
           "hairShades": [],
           "hatShades": [],
           "clothShades": []
+        },
+        {
+          "id": "hair/gota_venom_archer_hair",
+          "name": "Venom Archer firetip locks",
+          "files": [
+            "hair/gota_venom_archer_hair.glb"
+          ],
+          "nodes": [
+            "Gota_venom_archer_VenomLocks"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "hair/gota_stormcaller_hair",
+          "name": "Stormcaller cloud curls",
+          "files": [
+            "hair/gota_stormcaller_hair.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_CloudCurls"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "hair/gota_frost_warden_hair",
+          "name": "Frost Warden swept snow bob",
+          "files": [
+            "hair/gota_frost_warden_hair.glb"
+          ],
+          "nodes": [
+            "Gota_frost_warden_Nape",
+            "Gota_frost_warden_Locks"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "hair/gota_hexcaster_hair",
+          "name": "Hexcaster swept hair",
+          "files": [
+            "hair/gota_hexcaster_hair.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_SweptHair"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
         }
       ]
     },
@@ -1433,6 +1531,23 @@
           ],
           "nodes": [
             "Gota_hades_Beard"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "beards/gota_stormcaller_beard",
+          "name": "Stormcaller laughing beard",
+          "files": [
+            "beards/gota_stormcaller_beard.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_MoustacheAndBeard"
           ],
           "hides": [],
           "alignment": "both",
@@ -2087,6 +2202,23 @@
               "shade": 1
             }
           ]
+        },
+        {
+          "id": "hats/gota_hexcaster_headgear",
+          "name": "Hexcaster fox mask",
+          "files": [
+            "hats/gota_hexcaster_headgear.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_FoxMask"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
         }
       ]
     },
@@ -2679,6 +2811,117 @@
               "shade": 1
             }
           ]
+        },
+        {
+          "id": "clothing/torsos/gota_iron_guardian_chest",
+          "name": "Iron Guardian furnace",
+          "files": [
+            "clothing/torsos/gota_iron_guardian_chest.glb"
+          ],
+          "nodes": [
+            "Gota_iron_guardian_Firebox",
+            "Gota_iron_guardian_Hoops",
+            "Gota_iron_guardian_Yokes",
+            "Gota_iron_guardian_SmithArms"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [
+            "Gota_iron_guardian_SmithArms"
+          ],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/torsos/gota_venom_archer_chest",
+          "name": "Venom Archer sleeveless tunic",
+          "files": [
+            "clothing/torsos/gota_venom_archer_chest.glb"
+          ],
+          "nodes": [
+            "Gota_venom_archer_ViperTunic",
+            "Gota_venom_archer_Forearms"
+          ],
+          "hides": [
+            "GotaSkinUpper"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [
+            "Gota_venom_archer_Forearms"
+          ],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/torsos/gota_stormcaller_chest",
+          "name": "Stormcaller storm jacket",
+          "files": [
+            "clothing/torsos/gota_stormcaller_chest.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_StormJacket"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/torsos/gota_frost_warden_chest",
+          "name": "Frost Warden snowdrop tunic",
+          "files": [
+            "clothing/torsos/gota_frost_warden_chest.glb"
+          ],
+          "nodes": [
+            "Gota_frost_warden_Tunic",
+            "Gota_frost_warden_Undersleeves",
+            "Gota_frost_warden_Scarf",
+            "Gota_frost_warden_Mantle",
+            "Gota_frost_warden_Frogs"
+          ],
+          "hides": [
+            "GotaSkinUpper"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/torsos/gota_hexcaster_chest",
+          "name": "Hexcaster doublet",
+          "files": [
+            "clothing/torsos/gota_hexcaster_chest.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_Doublet",
+            "Gota_hexcaster_WaistLining",
+            "Gota_hexcaster_Clasp0",
+            "Gota_hexcaster_Clasp1",
+            "Gota_hexcaster_Clasp2",
+            "Gota_hexcaster_FittedSleeveRight",
+            "Gota_hexcaster_BalloonSleeveRight",
+            "Gota_hexcaster_FittedSleeveLeft",
+            "Gota_hexcaster_BalloonSleeveLeft"
+          ],
+          "hides": [
+            "GotaSkinUpper"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
         }
       ]
     },
@@ -2759,6 +3002,105 @@
           "hairShades": [],
           "hatShades": [],
           "clothShades": []
+        },
+        {
+          "id": "clothing/backs/gota_iron_guardian_back",
+          "name": "Iron Guardian flues",
+          "files": [
+            "clothing/backs/gota_iron_guardian_back.glb"
+          ],
+          "nodes": [
+            "Gota_iron_guardian_Chimneys"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/backs/gota_venom_archer_back",
+          "name": "Venom Archer barbed scales",
+          "files": [
+            "clothing/backs/gota_venom_archer_back.glb"
+          ],
+          "nodes": [
+            "Gota_venom_archer_BarbedScales"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/backs/gota_stormcaller_back",
+          "name": "Stormcaller thunder drums",
+          "files": [
+            "clothing/backs/gota_stormcaller_back.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_Drums_Bracket",
+            "Gota_stormcaller_Drums_Plate",
+            "Gota_stormcaller_Drums_Rivets",
+            "Gota_stormcaller_Drums_Arc",
+            "Gota_stormcaller_Drums_Barrel0",
+            "Gota_stormcaller_Drums_Clamps0",
+            "Gota_stormcaller_Drums_Scroll0",
+            "Gota_stormcaller_Drums_Barrel1",
+            "Gota_stormcaller_Drums_Clamps1",
+            "Gota_stormcaller_Drums_Scroll1",
+            "Gota_stormcaller_Drums_Barrel2",
+            "Gota_stormcaller_Drums_Clamps2",
+            "Gota_stormcaller_Drums_Scroll2"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/backs/gota_frost_warden_back",
+          "name": "Frost Warden Winterwell",
+          "files": [
+            "clothing/backs/gota_frost_warden_back.glb"
+          ],
+          "nodes": [
+            "Gota_frost_warden_Well",
+            "Gota_frost_warden_Crystals"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/backs/gota_hexcaster_back",
+          "name": "Hexcaster fan ruff",
+          "files": [
+            "clothing/backs/gota_hexcaster_back.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_PaperRuff",
+            "Gota_hexcaster_RearRuff"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
         }
       ]
     },
@@ -2777,6 +3119,104 @@
             "Astronaut_WristSealLeft",
             "Astronaut_GloveRight",
             "Astronaut_WristSealRight"
+          ],
+          "hides": [
+            "GotaHand.Left",
+            "GotaHand.Right",
+            "Hand.Left",
+            "Hand.Right"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/gloves/gota_iron_guardian_hand",
+          "name": "Iron Guardian bell and wraps",
+          "files": [
+            "clothing/gloves/gota_iron_guardian_hand.glb"
+          ],
+          "nodes": [
+            "Gota_iron_guardian_GrudgeWraps",
+            "Gota_iron_guardian_BellCuff",
+            "Gota_iron_guardian_Knuckles"
+          ],
+          "hides": [
+            "GotaHand.Left",
+            "Hand.Left"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/gloves/gota_venom_archer_hand",
+          "name": "Venom Archer wrist guards",
+          "files": [
+            "clothing/gloves/gota_venom_archer_hand.glb"
+          ],
+          "nodes": [
+            "Gota_venom_archer_Bracers"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/gloves/gota_stormcaller_hand",
+          "name": "Stormcaller conductor cuffs",
+          "files": [
+            "clothing/gloves/gota_stormcaller_hand.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_ConductorCuffs"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/gloves/gota_frost_warden_hand",
+          "name": "Frost Warden coral cuffs",
+          "files": [
+            "clothing/gloves/gota_frost_warden_hand.glb"
+          ],
+          "nodes": [
+            "Gota_frost_warden_Cuffs"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/gloves/gota_hexcaster_hand",
+          "name": "Hexcaster silk gloves",
+          "files": [
+            "clothing/gloves/gota_hexcaster_hand.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_GloveRight",
+            "Gota_hexcaster_GauntletRight",
+            "Gota_hexcaster_GloveLeft",
+            "Gota_hexcaster_GauntletLeft"
           ],
           "hides": [
             "GotaHand.Left",
@@ -3302,6 +3742,107 @@
               "shade": 1
             }
           ]
+        },
+        {
+          "id": "clothing/pants/gota_iron_guardian_leg",
+          "name": "Iron Guardian breeches",
+          "files": [
+            "clothing/pants/gota_iron_guardian_leg.glb"
+          ],
+          "nodes": [
+            "Gota_iron_guardian_Breeches"
+          ],
+          "hides": [
+            "GotaSkinLower"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/pants/gota_venom_archer_leg",
+          "name": "Venom Archer spiral tights",
+          "files": [
+            "clothing/pants/gota_venom_archer_leg.glb"
+          ],
+          "nodes": [
+            "Gota_venom_archer_ViperTights",
+            "Gota_venom_archer_PetalGuard"
+          ],
+          "hides": [
+            "GotaSkinLower"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/pants/gota_stormcaller_leg",
+          "name": "Stormcaller cloud trousers",
+          "files": [
+            "clothing/pants/gota_stormcaller_leg.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_CloudTrousers"
+          ],
+          "hides": [
+            "GotaSkinLower"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/pants/gota_frost_warden_leg",
+          "name": "Frost Warden wool leggings",
+          "files": [
+            "clothing/pants/gota_frost_warden_leg.glb"
+          ],
+          "nodes": [
+            "Gota_frost_warden_Leggings"
+          ],
+          "hides": [
+            "GotaSkinLower"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/pants/gota_hexcaster_leg",
+          "name": "Hexcaster harlequin breeches",
+          "files": [
+            "clothing/pants/gota_hexcaster_leg.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_HarlequinRight",
+            "Gota_hexcaster_StockingRight",
+            "Gota_hexcaster_GarterRight",
+            "Gota_hexcaster_HarlequinLeft",
+            "Gota_hexcaster_StockingLeft",
+            "Gota_hexcaster_GarterLeft"
+          ],
+          "hides": [
+            "GotaSkinLower"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
         }
       ]
     },
@@ -3769,6 +4310,122 @@
             "Astronaut_BootRight",
             "Astronaut_SoleRight",
             "Astronaut_AnkleSealRight"
+          ],
+          "hides": [
+            "Foot.Left",
+            "Foot.Right",
+            "GotaFoot.Left",
+            "GotaFoot.Right"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/boots/gota_iron_guardian_foot",
+          "name": "Iron Guardian clogs",
+          "files": [
+            "clothing/boots/gota_iron_guardian_foot.glb"
+          ],
+          "nodes": [
+            "Gota_iron_guardian_IronClogs"
+          ],
+          "hides": [
+            "Foot.Left",
+            "Foot.Right",
+            "GotaFoot.Left",
+            "GotaFoot.Right"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/boots/gota_venom_archer_foot",
+          "name": "Venom Archer climbing boots",
+          "files": [
+            "clothing/boots/gota_venom_archer_foot.glb"
+          ],
+          "nodes": [
+            "Gota_venom_archer_VenomBoots"
+          ],
+          "hides": [
+            "Foot.Left",
+            "Foot.Right",
+            "GotaFoot.Left",
+            "GotaFoot.Right"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/boots/gota_stormcaller_foot",
+          "name": "Stormcaller lightning shoes",
+          "files": [
+            "clothing/boots/gota_stormcaller_foot.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_LightningShoes"
+          ],
+          "hides": [
+            "Foot.Left",
+            "Foot.Right",
+            "GotaFoot.Left",
+            "GotaFoot.Right"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/boots/gota_frost_warden_foot",
+          "name": "Frost Warden snowdrop boots",
+          "files": [
+            "clothing/boots/gota_frost_warden_foot.glb"
+          ],
+          "nodes": [
+            "Gota_frost_warden_snowboot_Left",
+            "Gota_frost_warden_snowboot_Right"
+          ],
+          "hides": [
+            "Foot.Left",
+            "Foot.Right",
+            "GotaFoot.Left",
+            "GotaFoot.Right"
+          ],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/boots/gota_hexcaster_foot",
+          "name": "Hexcaster stage slippers",
+          "files": [
+            "clothing/boots/gota_hexcaster_foot.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_SlipperRight",
+            "Gota_hexcaster_AnkleLiningRight",
+            "Gota_hexcaster_ShoeClaspRight",
+            "Gota_hexcaster_SlipperLeft",
+            "Gota_hexcaster_AnkleLiningLeft",
+            "Gota_hexcaster_ShoeClaspLeft"
           ],
           "hides": [
             "Foot.Left",
@@ -4631,6 +5288,98 @@
           "nodes": [
             "Astronaut_Belt",
             "Astronaut_Buckle"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/belts/gota_iron_guardian_belt",
+          "name": "Iron Guardian smith apron",
+          "files": [
+            "clothing/belts/gota_iron_guardian_belt.glb"
+          ],
+          "nodes": [
+            "Gota_iron_guardian_Belt",
+            "Gota_iron_guardian_SplitApron"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/belts/gota_venom_archer_belt",
+          "name": "Venom Archer dart belt",
+          "files": [
+            "clothing/belts/gota_venom_archer_belt.glb"
+          ],
+          "nodes": [
+            "Gota_venom_archer_DartBelt",
+            "Gota_venom_archer_VenomVials"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/belts/gota_stormcaller_belt",
+          "name": "Stormcaller knotted rope",
+          "files": [
+            "clothing/belts/gota_stormcaller_belt.glb"
+          ],
+          "nodes": [
+            "Gota_stormcaller_KnottedRope"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/belts/gota_frost_warden_belt",
+          "name": "Frost Warden petal overskirt",
+          "files": [
+            "clothing/belts/gota_frost_warden_belt.glb"
+          ],
+          "nodes": [
+            "Gota_frost_warden_Lining",
+            "Gota_frost_warden_Snowdrops"
+          ],
+          "hides": [],
+          "alignment": "both",
+          "singleFile": true,
+          "skinNodes": [],
+          "hairShades": [],
+          "hatShades": [],
+          "clothShades": []
+        },
+        {
+          "id": "clothing/belts/gota_hexcaster_belt",
+          "name": "Hexcaster swallowtails",
+          "files": [
+            "clothing/belts/gota_hexcaster_belt.glb"
+          ],
+          "nodes": [
+            "Gota_hexcaster_Sash",
+            "Gota_hexcaster_SwallowtailRight",
+            "Gota_hexcaster_ControlRodRight",
+            "Gota_hexcaster_SwallowtailLeft",
+            "Gota_hexcaster_ControlRodLeft"
           ],
           "hides": [],
           "alignment": "both",
@@ -7531,6 +8280,496 @@
         {
           "category": "Belt",
           "item": "Astronaut belt"
+        },
+        {
+          "category": "Suspenders",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "name": "Iron Guardian",
+      "group": "Gota Reborn",
+      "pose": "A_TPose",
+      "skin": 1,
+      "hairColor": "Chestnut",
+      "pupilColor": "Amber",
+      "parts": [
+        {
+          "category": "Eyes",
+          "item": "16 Determined"
+        },
+        {
+          "category": "Brow",
+          "item": "Iron Guardian stern"
+        },
+        {
+          "category": "Mouth",
+          "item": "Iron Guardian grin"
+        },
+        {
+          "category": "Body",
+          "item": "Gota base"
+        },
+        {
+          "category": "Face",
+          "item": "Base"
+        },
+        {
+          "category": "Nose",
+          "item": "Tiny"
+        },
+        {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "None"
+        },
+        {
+          "category": "Beard",
+          "item": "None"
+        },
+        {
+          "category": "Earring",
+          "item": "None"
+        },
+        {
+          "category": "Eyewear",
+          "item": "None"
+        },
+        {
+          "category": "Headgear",
+          "item": "None"
+        },
+        {
+          "category": "Chest",
+          "item": "Iron Guardian furnace"
+        },
+        {
+          "category": "Back",
+          "item": "Iron Guardian flues"
+        },
+        {
+          "category": "Hand",
+          "item": "Iron Guardian bell and wraps"
+        },
+        {
+          "category": "Leg",
+          "item": "Iron Guardian breeches"
+        },
+        {
+          "category": "Foot",
+          "item": "Iron Guardian clogs"
+        },
+        {
+          "category": "Left hand",
+          "item": "None"
+        },
+        {
+          "category": "Right hand",
+          "item": "Berserker axe"
+        },
+        {
+          "category": "Jacket",
+          "item": "None"
+        },
+        {
+          "category": "Belt",
+          "item": "Iron Guardian smith apron"
+        },
+        {
+          "category": "Suspenders",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "name": "Venom Archer",
+      "group": "Gota Reborn",
+      "skin": 13,
+      "hairColor": "Jet black",
+      "pupilColor": "Chartreuse",
+      "parts": [
+        {
+          "category": "Eyes",
+          "item": "Monster 05 Viper"
+        },
+        {
+          "category": "Mouth",
+          "item": "06 Tense"
+        },
+        {
+          "category": "Brow",
+          "item": "13 Slit"
+        },
+        {
+          "category": "Body",
+          "item": "Gota base"
+        },
+        {
+          "category": "Face",
+          "item": "Base"
+        },
+        {
+          "category": "Nose",
+          "item": "Tiny"
+        },
+        {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "Venom Archer firetip locks"
+        },
+        {
+          "category": "Beard",
+          "item": "None"
+        },
+        {
+          "category": "Earring",
+          "item": "None"
+        },
+        {
+          "category": "Eyewear",
+          "item": "None"
+        },
+        {
+          "category": "Headgear",
+          "item": "None"
+        },
+        {
+          "category": "Chest",
+          "item": "Venom Archer sleeveless tunic"
+        },
+        {
+          "category": "Back",
+          "item": "Venom Archer barbed scales"
+        },
+        {
+          "category": "Hand",
+          "item": "Venom Archer wrist guards"
+        },
+        {
+          "category": "Leg",
+          "item": "Venom Archer spiral tights"
+        },
+        {
+          "category": "Foot",
+          "item": "Venom Archer climbing boots"
+        },
+        {
+          "category": "Left hand",
+          "item": "Ranger bow"
+        },
+        {
+          "category": "Right hand",
+          "item": "Ranger arrow"
+        },
+        {
+          "category": "Jacket",
+          "item": "None"
+        },
+        {
+          "category": "Belt",
+          "item": "Venom Archer dart belt"
+        },
+        {
+          "category": "Suspenders",
+          "item": "None"
+        }
+      ],
+      "pose": "A_TPose"
+    },
+    {
+      "name": "Stormcaller",
+      "group": "Gota Reborn",
+      "pose": "A_TPose",
+      "skin": 17,
+      "hairColor": "White",
+      "pupilColor": "Blue",
+      "parts": [
+        {
+          "category": "Eyes",
+          "item": "07 Simple"
+        },
+        {
+          "category": "Mouth",
+          "item": "10 Laugh"
+        },
+        {
+          "category": "Brow",
+          "item": "11 Bushy"
+        },
+        {
+          "category": "Body",
+          "item": "Gota base"
+        },
+        {
+          "category": "Face",
+          "item": "Base"
+        },
+        {
+          "category": "Nose",
+          "item": "Tiny"
+        },
+        {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "Stormcaller cloud curls"
+        },
+        {
+          "category": "Beard",
+          "item": "Stormcaller laughing beard"
+        },
+        {
+          "category": "Earring",
+          "item": "None"
+        },
+        {
+          "category": "Eyewear",
+          "item": "None"
+        },
+        {
+          "category": "Headgear",
+          "item": "None"
+        },
+        {
+          "category": "Chest",
+          "item": "Stormcaller storm jacket"
+        },
+        {
+          "category": "Back",
+          "item": "Stormcaller thunder drums"
+        },
+        {
+          "category": "Hand",
+          "item": "Stormcaller conductor cuffs"
+        },
+        {
+          "category": "Leg",
+          "item": "Stormcaller cloud trousers"
+        },
+        {
+          "category": "Foot",
+          "item": "Stormcaller lightning shoes"
+        },
+        {
+          "category": "Left hand",
+          "item": "Zeus lightning orb"
+        },
+        {
+          "category": "Right hand",
+          "item": "Zeus lightning bolt"
+        },
+        {
+          "category": "Jacket",
+          "item": "None"
+        },
+        {
+          "category": "Belt",
+          "item": "Stormcaller knotted rope"
+        },
+        {
+          "category": "Suspenders",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "name": "Frost Warden",
+      "group": "Gota Reborn",
+      "pose": "A_TPose",
+      "skin": 16,
+      "hairColor": "Silver",
+      "pupilColor": "Blue",
+      "parts": [
+        {
+          "category": "Eyes",
+          "item": "09 Soft"
+        },
+        {
+          "category": "Mouth",
+          "item": "01 Relaxed smile"
+        },
+        {
+          "category": "Brow",
+          "item": "01 Soft arch"
+        },
+        {
+          "category": "Body",
+          "item": "Gota base"
+        },
+        {
+          "category": "Face",
+          "item": "Base"
+        },
+        {
+          "category": "Nose",
+          "item": "Tiny"
+        },
+        {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "Frost Warden swept snow bob"
+        },
+        {
+          "category": "Beard",
+          "item": "None"
+        },
+        {
+          "category": "Earring",
+          "item": "None"
+        },
+        {
+          "category": "Eyewear",
+          "item": "None"
+        },
+        {
+          "category": "Headgear",
+          "item": "None"
+        },
+        {
+          "category": "Chest",
+          "item": "Frost Warden snowdrop tunic"
+        },
+        {
+          "category": "Back",
+          "item": "Frost Warden Winterwell"
+        },
+        {
+          "category": "Hand",
+          "item": "Frost Warden coral cuffs"
+        },
+        {
+          "category": "Leg",
+          "item": "Frost Warden wool leggings"
+        },
+        {
+          "category": "Foot",
+          "item": "Frost Warden snowdrop boots"
+        },
+        {
+          "category": "Left hand",
+          "item": "Lich orb"
+        },
+        {
+          "category": "Right hand",
+          "item": "Lich staff"
+        },
+        {
+          "category": "Jacket",
+          "item": "None"
+        },
+        {
+          "category": "Belt",
+          "item": "Frost Warden petal overskirt"
+        },
+        {
+          "category": "Suspenders",
+          "item": "None"
+        }
+      ]
+    },
+    {
+      "name": "Hexcaster",
+      "group": "Gota Reborn",
+      "pose": "A_TPose",
+      "skin": 17,
+      "hairColor": "Violet",
+      "pupilColor": "Green",
+      "parts": [
+        {
+          "category": "Eyes",
+          "item": "08 Sly"
+        },
+        {
+          "category": "Mouth",
+          "item": "16 Sly grin"
+        },
+        {
+          "category": "Brow",
+          "item": "14 Cocky"
+        },
+        {
+          "category": "Body",
+          "item": "Gota base"
+        },
+        {
+          "category": "Face",
+          "item": "Base"
+        },
+        {
+          "category": "Nose",
+          "item": "Tiny"
+        },
+        {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "Hexcaster swept hair"
+        },
+        {
+          "category": "Beard",
+          "item": "None"
+        },
+        {
+          "category": "Earring",
+          "item": "None"
+        },
+        {
+          "category": "Eyewear",
+          "item": "None"
+        },
+        {
+          "category": "Headgear",
+          "item": "Hexcaster fox mask"
+        },
+        {
+          "category": "Chest",
+          "item": "Hexcaster doublet"
+        },
+        {
+          "category": "Back",
+          "item": "Hexcaster fan ruff"
+        },
+        {
+          "category": "Hand",
+          "item": "Hexcaster silk gloves"
+        },
+        {
+          "category": "Leg",
+          "item": "Hexcaster harlequin breeches"
+        },
+        {
+          "category": "Foot",
+          "item": "Hexcaster stage slippers"
+        },
+        {
+          "category": "Left hand",
+          "item": "Hades soul"
+        },
+        {
+          "category": "Right hand",
+          "item": "Druid staff"
+        },
+        {
+          "category": "Jacket",
+          "item": "None"
+        },
+        {
+          "category": "Belt",
+          "item": "Hexcaster swallowtails"
         },
         {
           "category": "Suspenders",

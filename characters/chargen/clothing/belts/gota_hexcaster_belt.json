@@ -1,0 +1,21 @@
+{
+  "id": "clothing/belts/gota_hexcaster_belt",
+  "name": "Hexcaster swallowtails",
+  "files": [
+    "clothing/belts/gota_hexcaster_belt.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_Sash",
+    "Gota_hexcaster_SwallowtailRight",
+    "Gota_hexcaster_ControlRodRight",
+    "Gota_hexcaster_SwallowtailLeft",
+    "Gota_hexcaster_ControlRodLeft"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

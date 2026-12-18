@@ -1,0 +1,22 @@
+{
+  "id": "clothing/torsos/gota_iron_guardian_chest",
+  "name": "Iron Guardian furnace",
+  "files": [
+    "clothing/torsos/gota_iron_guardian_chest.glb"
+  ],
+  "nodes": [
+    "Gota_iron_guardian_Firebox",
+    "Gota_iron_guardian_Hoops",
+    "Gota_iron_guardian_Yokes",
+    "Gota_iron_guardian_SmithArms"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [
+    "Gota_iron_guardian_SmithArms"
+  ],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

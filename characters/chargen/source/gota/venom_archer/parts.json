@@ -1,0 +1,142 @@
+[
+  {
+    "category": "Chest",
+    "id": "clothing/torsos/gota_venom_archer_chest",
+    "name": "Venom Archer sleeveless tunic",
+    "files": [
+      "clothing/torsos/gota_venom_archer_chest.glb"
+    ],
+    "nodes": [
+      "Gota_venom_archer_ViperTunic",
+      "Gota_venom_archer_Forearms"
+    ],
+    "hides": [
+      "GotaSkinUpper"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [
+      "Gota_venom_archer_Forearms"
+    ],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Leg",
+    "id": "clothing/pants/gota_venom_archer_leg",
+    "name": "Venom Archer spiral tights",
+    "files": [
+      "clothing/pants/gota_venom_archer_leg.glb"
+    ],
+    "nodes": [
+      "Gota_venom_archer_ViperTights",
+      "Gota_venom_archer_PetalGuard"
+    ],
+    "hides": [
+      "GotaSkinLower"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hand",
+    "id": "clothing/gloves/gota_venom_archer_hand",
+    "name": "Venom Archer wrist guards",
+    "files": [
+      "clothing/gloves/gota_venom_archer_hand.glb"
+    ],
+    "nodes": [
+      "Gota_venom_archer_Bracers"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Foot",
+    "id": "clothing/boots/gota_venom_archer_foot",
+    "name": "Venom Archer climbing boots",
+    "files": [
+      "clothing/boots/gota_venom_archer_foot.glb"
+    ],
+    "nodes": [
+      "Gota_venom_archer_VenomBoots"
+    ],
+    "hides": [
+      "Foot.Left",
+      "Foot.Right",
+      "GotaFoot.Left",
+      "GotaFoot.Right"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Back",
+    "id": "clothing/backs/gota_venom_archer_back",
+    "name": "Venom Archer barbed scales",
+    "files": [
+      "clothing/backs/gota_venom_archer_back.glb"
+    ],
+    "nodes": [
+      "Gota_venom_archer_BarbedScales"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Belt",
+    "id": "clothing/belts/gota_venom_archer_belt",
+    "name": "Venom Archer dart belt",
+    "files": [
+      "clothing/belts/gota_venom_archer_belt.glb"
+    ],
+    "nodes": [
+      "Gota_venom_archer_DartBelt",
+      "Gota_venom_archer_VenomVials"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hair",
+    "id": "hair/gota_venom_archer_hair",
+    "name": "Venom Archer firetip locks",
+    "files": [
+      "hair/gota_venom_archer_hair.glb"
+    ],
+    "nodes": [
+      "Gota_venom_archer_VenomLocks"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  }
+]

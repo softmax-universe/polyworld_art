@@ -1,0 +1,19 @@
+{
+  "id": "clothing/pants/gota_iron_guardian_leg",
+  "name": "Iron Guardian breeches",
+  "files": [
+    "clothing/pants/gota_iron_guardian_leg.glb"
+  ],
+  "nodes": [
+    "Gota_iron_guardian_Breeches"
+  ],
+  "hides": [
+    "GotaSkinLower"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

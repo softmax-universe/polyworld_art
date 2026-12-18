@@ -1,0 +1,128 @@
+[
+  {
+    "category": "Chest",
+    "id": "clothing/torsos/gota_iron_guardian_chest",
+    "name": "Iron Guardian furnace",
+    "files": [
+      "clothing/torsos/gota_iron_guardian_chest.glb"
+    ],
+    "nodes": [
+      "Gota_iron_guardian_Firebox",
+      "Gota_iron_guardian_Hoops",
+      "Gota_iron_guardian_Yokes",
+      "Gota_iron_guardian_SmithArms"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [
+      "Gota_iron_guardian_SmithArms"
+    ],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Back",
+    "id": "clothing/backs/gota_iron_guardian_back",
+    "name": "Iron Guardian flues",
+    "files": [
+      "clothing/backs/gota_iron_guardian_back.glb"
+    ],
+    "nodes": [
+      "Gota_iron_guardian_Chimneys"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Belt",
+    "id": "clothing/belts/gota_iron_guardian_belt",
+    "name": "Iron Guardian smith apron",
+    "files": [
+      "clothing/belts/gota_iron_guardian_belt.glb"
+    ],
+    "nodes": [
+      "Gota_iron_guardian_Belt",
+      "Gota_iron_guardian_SplitApron"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Leg",
+    "id": "clothing/pants/gota_iron_guardian_leg",
+    "name": "Iron Guardian breeches",
+    "files": [
+      "clothing/pants/gota_iron_guardian_leg.glb"
+    ],
+    "nodes": [
+      "Gota_iron_guardian_Breeches"
+    ],
+    "hides": [
+      "GotaSkinLower"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Foot",
+    "id": "clothing/boots/gota_iron_guardian_foot",
+    "name": "Iron Guardian clogs",
+    "files": [
+      "clothing/boots/gota_iron_guardian_foot.glb"
+    ],
+    "nodes": [
+      "Gota_iron_guardian_IronClogs"
+    ],
+    "hides": [
+      "Foot.Left",
+      "Foot.Right",
+      "GotaFoot.Left",
+      "GotaFoot.Right"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hand",
+    "id": "clothing/gloves/gota_iron_guardian_hand",
+    "name": "Iron Guardian bell and wraps",
+    "files": [
+      "clothing/gloves/gota_iron_guardian_hand.glb"
+    ],
+    "nodes": [
+      "Gota_iron_guardian_GrudgeWraps",
+      "Gota_iron_guardian_BellCuff",
+      "Gota_iron_guardian_Knuckles"
+    ],
+    "hides": [
+      "GotaHand.Left",
+      "Hand.Left"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  }
+]

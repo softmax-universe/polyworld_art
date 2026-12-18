@@ -1,0 +1,18 @@
+{
+  "id": "hair/gota_frost_warden_hair",
+  "name": "Frost Warden swept snow bob",
+  "files": [
+    "hair/gota_frost_warden_hair.glb"
+  ],
+  "nodes": [
+    "Gota_frost_warden_Nape",
+    "Gota_frost_warden_Locks"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

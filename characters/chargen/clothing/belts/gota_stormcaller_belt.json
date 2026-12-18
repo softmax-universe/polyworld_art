@@ -1,0 +1,17 @@
+{
+  "id": "clothing/belts/gota_stormcaller_belt",
+  "name": "Stormcaller knotted rope",
+  "files": [
+    "clothing/belts/gota_stormcaller_belt.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_KnottedRope"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

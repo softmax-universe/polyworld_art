@@ -1,0 +1,27 @@
+{
+  "id": "clothing/boots/gota_hexcaster_foot",
+  "name": "Hexcaster stage slippers",
+  "files": [
+    "clothing/boots/gota_hexcaster_foot.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_SlipperRight",
+    "Gota_hexcaster_AnkleLiningRight",
+    "Gota_hexcaster_ShoeClaspRight",
+    "Gota_hexcaster_SlipperLeft",
+    "Gota_hexcaster_AnkleLiningLeft",
+    "Gota_hexcaster_ShoeClaspLeft"
+  ],
+  "hides": [
+    "Foot.Left",
+    "Foot.Right",
+    "GotaFoot.Left",
+    "GotaFoot.Right"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

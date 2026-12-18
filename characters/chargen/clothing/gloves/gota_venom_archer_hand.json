@@ -1,0 +1,17 @@
+{
+  "id": "clothing/gloves/gota_venom_archer_hand",
+  "name": "Venom Archer wrist guards",
+  "files": [
+    "clothing/gloves/gota_venom_archer_hand.glb"
+  ],
+  "nodes": [
+    "Gota_venom_archer_Bracers"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

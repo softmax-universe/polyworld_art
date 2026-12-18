@@ -719,6 +719,14 @@
       "origin": "characters/chargen/source/gota/reborn_kitbash/README.md",
       "changes": "Recombined existing project-generated rigged parts and palettes into five presets; rendered portraits using the Polyworld toon renderer. No external artwork or new geometry.",
       "notice": "LICENSE"
+    },
+    "gotaRebornOutfits": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors",
+      "title": "GotA Reborn modular hero clothing, accessories and portraits",
+      "origin": "characters/chargen/source/gota/reborn_outfits/README.md",
+      "changes": "Modeled original swappable garments and accessories in Blender from project-generated A-pose turnarounds. Bound the parts to the existing CharGen humanoid, reused project face components, and assembled the five GotA Reborn presets.",
+      "notice": "LICENSE"
     }
   },
   "files": [
@@ -5210,6 +5218,20 @@
       "bytes": 308
     },
     {
+      "path": "characters/chargen/beards/gota_stormcaller_beard.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "2dfeac6b15e96d9f6fe0c2b98e827a7d0776f8388b40bef787edaf5580bfdbd6",
+      "bytes": 41792
+    },
+    {
+      "path": "characters/chargen/beards/gota_stormcaller_beard.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "248aa0552362cc3e3ec56fd52ec0a066f807d76e295b3453135bfff4eb5427ca",
+      "bytes": 340
+    },
+    {
       "path": "characters/chargen/beards/gota_zeus_beard.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -5329,6 +5351,20 @@
       "bytes": 423
     },
     {
+      "path": "characters/chargen/clothing/backs/gota_frost_warden_back.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "784697a6349504f94c704e82bb7640ba6134b1beb363ed0edea425dd86061ae3",
+      "bytes": 52128
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_frost_warden_back.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "28ddabc1e60054eca0f0ea5930bb99a29f90749012715bdf96335586ded9f7cb",
+      "bytes": 375
+    },
+    {
       "path": "characters/chargen/clothing/backs/gota_hades_back.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -5343,6 +5379,34 @@
       "bytes": 321
     },
     {
+      "path": "characters/chargen/clothing/backs/gota_hexcaster_back.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "747da3d6bfd54b552b460b34f9379c27f160d809da4a458e1332eacb3e729aea",
+      "bytes": 104424
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_hexcaster_back.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "41cc184e3616611953f8984d0fd14d034a6a6ff03719278f556c09a85762888c",
+      "bytes": 363
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_iron_guardian_back.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "6439683e5340694bb9af4bc5047227ef45a9c94c6adf1e2a432af9b6dd871344",
+      "bytes": 34012
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_iron_guardian_back.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "9d8e9b9a55b81487bbf03a6239079ff35e59c04d367c922ab70aafde5b64e7f9",
+      "bytes": 344
+    },
+    {
       "path": "characters/chargen/clothing/backs/gota_ranger_back.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -5355,6 +5419,34 @@
       "source": "project",
       "sha256": "7009652bd0cd024633037ee62cf101270f5fe2ebd07e44b55bb16eb44654fe0a",
       "bytes": 409
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_stormcaller_back.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "43421830a06a1e305b339aefae0040b8244a78c9071e40ac0b2824158c485cb0",
+      "bytes": 171436
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_stormcaller_back.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "e25fe7b1b8501727012c9784c3954fc8377a33a4724f1cd0b27e52aaf0adb272",
+      "bytes": 798
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_venom_archer_back.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "15cacbefb6a5ca201a6c4ec383be3bdc8dd1f01c4e4d55ef099d3921d2cc5e6a",
+      "bytes": 27936
+    },
+    {
+      "path": "characters/chargen/clothing/backs/gota_venom_archer_back.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "28b2e5d346373e34e4fbbfc472b537b2a587dd8bc5ff7c7b516f1ef7ecd63923",
+      "bytes": 352
     },
     {
       "path": "characters/chargen/clothing/backs/gota_zeus_back.glb",
@@ -5511,6 +5603,20 @@
       "bytes": 388
     },
     {
+      "path": "characters/chargen/clothing/belts/gota_frost_warden_belt.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "35bdabaf2ab710792030c201f1a919157a017f5636a6a7025950096301c85e6f",
+      "bytes": 94108
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_frost_warden_belt.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "74bfe8e8b42e97717440edc0ef5fbc4401ff6e4c70cff2a22e245b0de1ac0802",
+      "bytes": 383
+    },
+    {
       "path": "characters/chargen/clothing/belts/gota_hades_belt.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -5523,6 +5629,34 @@
       "source": "project",
       "sha256": "3946e5ff7d408ce2eda928893a78095d26fb3b1de02bac33677dbbbc002779cb",
       "bytes": 774
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_hexcaster_belt.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "bade50a0b97ff123c436530d138bbecc068c3e4c826dbe06d88d7e4ee19d0253",
+      "bytes": 73904
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_hexcaster_belt.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "d416b3a46f1cb922aeba8cd212fe44dd06cae660dc8b121d57e780f04bbbd7a6",
+      "bytes": 483
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_iron_guardian_belt.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "e662951ee8dc2ca0bb9966e5b8d83d07bd1a4d8f0ab999c1da5194c73ac36044",
+      "bytes": 116636
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_iron_guardian_belt.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "b56ec9a2e90b4e8f784f645014160aa4883387020419947a8f3bfad3442823f4",
+      "bytes": 383
     },
     {
       "path": "characters/chargen/clothing/belts/gota_lich_belt.glb",
@@ -5553,6 +5687,20 @@
       "bytes": 318
     },
     {
+      "path": "characters/chargen/clothing/belts/gota_stormcaller_belt.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "31e616e7c857b0f7104e09d90b421b3e1e7806f799e2d26cf7254ab63e5660cc",
+      "bytes": 87740
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_stormcaller_belt.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "0a30761d52f7decbe8cccf32ff421e9c5c257f4864911f2e142aa345ce2a4c55",
+      "bytes": 346
+    },
+    {
       "path": "characters/chargen/clothing/belts/gota_vanguard_knight_belt.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -5565,6 +5713,20 @@
       "source": "project",
       "sha256": "695a21ab4eb903f22bd2aad941370a236ef0e06f3755f5c858c8de5fd0ae9c4c",
       "bytes": 382
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_venom_archer_belt.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "f5e398285d6228d4954c2b0cb995e3bdf251af996dcfd7f790d23042ed7a6ce8",
+      "bytes": 90236
+    },
+    {
+      "path": "characters/chargen/clothing/belts/gota_venom_archer_belt.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "71b31033553499c6ed0ed4e836da1a595e3c5f40c6cd3c7102253b89d664599f",
+      "bytes": 380
     },
     {
       "path": "characters/chargen/clothing/belts/gota_warlock_belt.glb",
@@ -5784,6 +5946,20 @@
       "bytes": 422
     },
     {
+      "path": "characters/chargen/clothing/boots/gota_frost_warden_foot.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "881d3ea3a686b70fe409b379363e480d563c8c276ecc69e9b27f505c8ce391f8",
+      "bytes": 105612
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_frost_warden_foot.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "edadbb22d27b53f79c33896e84fec8c28cbb31bb5ce343a060df1814c7e8d3b7",
+      "bytes": 474
+    },
+    {
       "path": "characters/chargen/clothing/boots/gota_hades_foot.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -5796,6 +5972,34 @@
       "source": "project",
       "sha256": "21d3383ff96dc5892b8dc5d011f6f7448db03dfb4470640bf5bb3a583df3a2d6",
       "bytes": 747
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_hexcaster_foot.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "94c3f91cfe200bca711c64e8ff775ac34853c855cb58bc1c3d395038d7ae6f9f",
+      "bytes": 49332
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_hexcaster_foot.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "38f106341680581298625b614cc2988e637372df0de7407da2f428d5f0bf4860",
+      "bytes": 605
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_iron_guardian_foot.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "350afa7a2bc10ff45e2a48e4adc1bfa2c1c8c990d7e66b8e4b279e1e9e417f29",
+      "bytes": 57596
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_iron_guardian_foot.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "0c14058341e47455a07f625eac1a5da0e7c8ff451d43708e437f0a7d251abda5",
+      "bytes": 425
     },
     {
       "path": "characters/chargen/clothing/boots/gota_lich_foot.glb",
@@ -5826,6 +6030,20 @@
       "bytes": 509
     },
     {
+      "path": "characters/chargen/clothing/boots/gota_stormcaller_foot.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "fa0732e3570086c176def649ee4430f7f5fd724293160f2dcca02e3d129b93d0",
+      "bytes": 36280
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_stormcaller_foot.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "a8b789be950f540e268f57d3947427ec7a9d47801027df2167dc8d20b44108b1",
+      "bytes": 432
+    },
+    {
       "path": "characters/chargen/clothing/boots/gota_vanguard_knight_foot.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -5838,6 +6056,20 @@
       "source": "project",
       "sha256": "47d77fd5eb9c9bdd5911578bee9e8dc8e77a3c661e0a2d16402863c7fe54b3d5",
       "bytes": 555
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_venom_archer_foot.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "359d0b326d814c3f9ba1ead612a434a4d7b574889d52c92ba48be5fbee1894f8",
+      "bytes": 86240
+    },
+    {
+      "path": "characters/chargen/clothing/boots/gota_venom_archer_foot.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "c528a3c125268358e6268666cdc705afffbef083fce4d24ac51e85eb4a4040d5",
+      "bytes": 431
     },
     {
       "path": "characters/chargen/clothing/boots/gota_warlock_foot.glb",
@@ -5887,6 +6119,76 @@
       "license": "CC0-1.0",
       "bytes": 486,
       "sha256": "f12669898a5e4f78744d228e31da46dfbaea6b530f020b7ade4d9970bbdf8eab"
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_frost_warden_hand.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "3b6e83d50d5ac88848715d1a1b92bb4d87e8abaa562e8c1363925e0fdbeb114c",
+      "bytes": 32932
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_frost_warden_hand.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "4b15dfb85763ce2c68393cd51b5f3652848bd13a5d6ccb8310782507c68fd3ff",
+      "bytes": 345
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_hexcaster_hand.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "7659c0483c8f274e3322da43ed030dec7eb5d5095631ee5ac5e6c7a610444c51",
+      "bytes": 118332
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_hexcaster_hand.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "0d79f1ad46c347487240c3850e5ca252fdea6ea6dc74c5c5278add2edeedcaa9",
+      "bytes": 521
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_iron_guardian_hand.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "7adba102e8fa8561779a9a946233fe72a67eb807367893fa7fc767ee31906caa",
+      "bytes": 143536
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_iron_guardian_hand.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "aad8511b1550316a8ce6406fcde77fc706b2a2ec597edbdf18b7b57f51391bba",
+      "bytes": 468
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_stormcaller_hand.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "295f2bc0d3295d3fb5b4c02a05a5adbc6448b96a06a82fc73b3148f0b88ef5e0",
+      "bytes": 38680
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_stormcaller_hand.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "a6799a5912b947dffef9ac17515f618a48b2075db9ca26039d18d8f0ff151646",
+      "bytes": 354
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_venom_archer_hand.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "3eefa4f87a31cf979f324878aeab7957b54acab6cfc6f18420eb5377e5fcc44a",
+      "bytes": 19356
+    },
+    {
+      "path": "characters/chargen/clothing/gloves/gota_venom_archer_hand.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "122589886afba323a68becd7fa445275926adc4c479a8abc8b294acc05e293c5",
+      "bytes": 348
     },
     {
       "path": "characters/chargen/clothing/jackets/gnome_jacket.glb",
@@ -6106,6 +6408,20 @@
       "bytes": 845
     },
     {
+      "path": "characters/chargen/clothing/pants/gota_frost_warden_leg.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "b0e1b944fa831fb33af63f5de5b33984dd1a729f969f281c26674c4e90cec0fd",
+      "bytes": 26940
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_frost_warden_leg.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "a2aeb5a768d0b9c47ae5f0823ec7242484a5b9c70abb0bee537324c572bfda6a",
+      "bytes": 369
+    },
+    {
       "path": "characters/chargen/clothing/pants/gota_hades_leg.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -6118,6 +6434,34 @@
       "source": "project",
       "sha256": "48f24c71d30f231fe3a2c45e038d050716c19d20b942271e0d53484a64e8efc9",
       "bytes": 902
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_hexcaster_leg.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "c6464c1ff22834482086e51e90cdb0d0381ebbb85f7340d8f021e6941ceba97c",
+      "bytes": 88788
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_hexcaster_leg.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "32cc786e019e111681461d25b5c22cf4efc60232e1e06b3df2e214ebeed914cf",
+      "bytes": 542
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_iron_guardian_leg.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "2f716767029b49355ea8363f569b38f37f7d77462bbeb4346da1e9c37d09aba7",
+      "bytes": 35032
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_iron_guardian_leg.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "9f51af8dc27d9c7061f58e78bb7a936b6bf6b16547ed95297616f3548ca1b836",
+      "bytes": 368
     },
     {
       "path": "characters/chargen/clothing/pants/gota_lich_leg.glb",
@@ -6148,6 +6492,20 @@
       "bytes": 488
     },
     {
+      "path": "characters/chargen/clothing/pants/gota_stormcaller_leg.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "4124c8865397efb6681fbcd1e758b263c163164838ef8f39dc9ebc5eae4ecd22",
+      "bytes": 34356
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_stormcaller_leg.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "48431375f3561cdfa4eb8ee0c4ef70d3550274a8db783f8538b0d147220c31c6",
+      "bytes": 371
+    },
+    {
       "path": "characters/chargen/clothing/pants/gota_vanguard_knight_leg.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -6160,6 +6518,20 @@
       "source": "project",
       "sha256": "91e1d2be87217e330f3e505e1ce3e363df74e182bef470c90f534adc9120525a",
       "bytes": 848
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_venom_archer_leg.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "2b6fdab17528c6e073030ad875ab0f0bb39fb16b3a6d4d3d6eea1ae1f50d7140",
+      "bytes": 122312
+    },
+    {
+      "path": "characters/chargen/clothing/pants/gota_venom_archer_leg.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "5708737b117362eef9c88dadbb37869db45f842d209a3c371adb951a6f55f763",
+      "bytes": 408
     },
     {
       "path": "characters/chargen/clothing/pants/gota_warlock_leg.glb",
@@ -6449,6 +6821,20 @@
       "bytes": 1135
     },
     {
+      "path": "characters/chargen/clothing/torsos/gota_frost_warden_chest.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "53a8db9117a7b9775de8c02b58d7a99bf4e8a0e13431916e5d928c12e184460d",
+      "bytes": 140504
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_frost_warden_chest.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "5c50fb1d96de21a424e62c45885456af361dd9de482b0ad0a4739e13a19801bc",
+      "bytes": 505
+    },
+    {
       "path": "characters/chargen/clothing/torsos/gota_hades_chest.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -6461,6 +6847,34 @@
       "source": "project",
       "sha256": "02c9534b754b91e6cd89078d53c216754f67cdc11d385aa59b76e1c37f77a2f2",
       "bytes": 1011
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_hexcaster_chest.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "927038071b8d63a9cf9bb1d6a6c450e7fe29738b10e7504b9c503d0fe59350f8",
+      "bytes": 97596
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_hexcaster_chest.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "a314ab136613d71c85c32b323bdfd3bad54538474a02278a49e9d07b7f6cd693",
+      "bytes": 637
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_iron_guardian_chest.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "405dd6c14e2bc7141ac0cf9c1de7e4d3aedad3db7d9ace5fd8e21886740d486c",
+      "bytes": 159648
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_iron_guardian_chest.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "8583e87ee50016887c8918175d74ae6511c2a3484fbb03ff1222d7cd08e05ae4",
+      "bytes": 487
     },
     {
       "path": "characters/chargen/clothing/torsos/gota_lich_chest.glb",
@@ -6491,6 +6905,20 @@
       "bytes": 1346
     },
     {
+      "path": "characters/chargen/clothing/torsos/gota_stormcaller_chest.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "6400a918701c09703af73689f514f2596468b1b1a9ff700521e6bd9c0847d21d",
+      "bytes": 39076
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_stormcaller_chest.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "97dcdf9bc552fa268bf5f0f7cb21810abe54552535ddea5d1c87997367c31607",
+      "bytes": 350
+    },
+    {
       "path": "characters/chargen/clothing/torsos/gota_vanguard_knight_chest.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -6503,6 +6931,20 @@
       "source": "chargenKnightColors",
       "bytes": 1403,
       "sha256": "dc03177d782b54c5cad302677e2732a4c60de6b6592f6f0449fabf66a52c9aef"
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_venom_archer_chest.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "4c59b6582b985b6149c793414a42ed68edfd2367d1fdb9929cef9bb985ecff06",
+      "bytes": 148116
+    },
+    {
+      "path": "characters/chargen/clothing/torsos/gota_venom_archer_chest.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "6c62d8090d5896ffd86dcf92734a94bf777672afb77c2d9daa0b2cb6edfc958c",
+      "bytes": 450
     },
     {
       "path": "characters/chargen/clothing/torsos/gota_warlock_chest.glb",
@@ -6535,9 +6977,9 @@
     {
       "path": "characters/chargen/colors/eyes.json",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "fc43329b30549bf644205b26cb38c0e8fb7783bc93b1d08160ede827f845aea5",
-      "bytes": 831
+      "source": "gotaRebornOutfits",
+      "sha256": "3efb5b36a2a2aabab9cf851ef836ed68f65e8a78289f0ffe1d44872097b2aafd",
+      "bytes": 918
     },
     {
       "path": "characters/chargen/colors/hair.json",
@@ -6965,6 +7407,20 @@
       "source": "project",
       "sha256": "9ad42bf98e33c42d3d2ffd8175523252fa42333388bca8134ec985e705aad2fa",
       "bytes": 16307
+    },
+    {
+      "path": "characters/chargen/eyebrows/gota_iron_guardian_brow.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "788589924e6490a0fc0577ede5d0e992dc218a8d9ac50d505fab3e330bba3be8",
+      "bytes": 28112
+    },
+    {
+      "path": "characters/chargen/eyebrows/gota_iron_guardian_brow.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "68cf07362b3bce947dc7fe294b0436f3753885ae759dd4110f9c7c36e28e167f",
+      "bytes": 301
     },
     {
       "path": "characters/chargen/eyes/01_bright.glb",
@@ -8171,6 +8627,20 @@
       "bytes": 366
     },
     {
+      "path": "characters/chargen/hair/gota_frost_warden_hair.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "ce30f1c82f3de59a5ac38d4de04225ee0a5cda08ebf4a906e6c7f60337167069",
+      "bytes": 107004
+    },
+    {
+      "path": "characters/chargen/hair/gota_frost_warden_hair.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "214833fcd954c00bd9e8636864c21658f6f37081ccef32d4bb2995f103ccc13c",
+      "bytes": 356
+    },
+    {
       "path": "characters/chargen/hair/gota_hades_hair.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -8185,6 +8655,20 @@
       "bytes": 481
     },
     {
+      "path": "characters/chargen/hair/gota_hexcaster_hair.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "48bd01c206001b6c6a352431355ed5780632b535ee8fec4b556f64061b1e0737",
+      "bytes": 105928
+    },
+    {
+      "path": "characters/chargen/hair/gota_hexcaster_hair.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "bbff80a156a13d618b42b3dfedd73d8652249cc0a005618dd3868595cd3df49c",
+      "bytes": 314
+    },
+    {
       "path": "characters/chargen/hair/gota_ranger_hair.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -8197,6 +8681,34 @@
       "source": "project",
       "sha256": "0c1ac8a1bbdaa3a60fc490753f0439fdbce2a3fb5ade1a456ee3923855ef3b49",
       "bytes": 304
+    },
+    {
+      "path": "characters/chargen/hair/gota_stormcaller_hair.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "046fa1154fa3e76389bc83448252ce167f4c7ad4723cefb7ec3ac9e3cdedd539",
+      "bytes": 153944
+    },
+    {
+      "path": "characters/chargen/hair/gota_stormcaller_hair.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "1b95a5c60b781f088c2d7b06481e56fd0600ad1a396d79f471d831b5e4347bf6",
+      "bytes": 324
+    },
+    {
+      "path": "characters/chargen/hair/gota_venom_archer_hair.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "8aaa72dd81b864e55b4270476ab2373dad27aab806e14188a0a3658353015228",
+      "bytes": 134640
+    },
+    {
+      "path": "characters/chargen/hair/gota_venom_archer_hair.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "6669e4ff871b7fee4ed666134d87a43e03a103c7739351314a2cf3c9a747cf3e",
+      "bytes": 330
     },
     {
       "path": "characters/chargen/hair/gota_zeus_hair.glb",
@@ -8416,6 +8928,20 @@
       "bytes": 746
     },
     {
+      "path": "characters/chargen/hats/gota_hexcaster_headgear.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "e5db90885c2ef998a7a3c50775155271500b17450c8855626bcd5f674783655c",
+      "bytes": 39028
+    },
+    {
+      "path": "characters/chargen/hats/gota_hexcaster_headgear.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "45f527f243be2c20b572af38fd2e833d8d3956b1469eca1b3ebba5dd7968761b",
+      "bytes": 318
+    },
+    {
       "path": "characters/chargen/hats/gota_lich_headgear.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -8530,9 +9056,9 @@
     {
       "path": "characters/chargen/manifest.json",
       "license": "CC0-1.0",
-      "source": "gotaRebornKitbash",
-      "sha256": "ee28b71055398546787c85b9741433a5639e66ced7115f164b6c50cbfb1817b4",
-      "bytes": 76016
+      "source": "gotaRebornOutfits",
+      "sha256": "37e0e9d2f53644fffcdd52574659795922785297ca8c2f7e96cc4a2f4a36539e",
+      "bytes": 76254
     },
     {
       "path": "characters/chargen/mouths/01_relaxed_smile.glb",
@@ -9207,6 +9733,20 @@
       "bytes": 44642
     },
     {
+      "path": "characters/chargen/mouths/gota_iron_guardian_mouth.glb",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "56b192af31019828f941acda617202d56f7751fce46f2b5fed906d2946b8ac44",
+      "bytes": 28120
+    },
+    {
+      "path": "characters/chargen/mouths/gota_iron_guardian_mouth.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "2e086ab34ce7f9c8f9ac52174eb6e39822176bbcb1220a875366443cc7513ab9",
+      "bytes": 285
+    },
+    {
       "path": "characters/chargen/mouths/neutral.glb",
       "license": "CC0-1.0",
       "source": "project",
@@ -9321,23 +9861,23 @@
     {
       "path": "characters/chargen/portraits/frost_warden.profile.png",
       "license": "CC0-1.0",
-      "source": "gotaRebornKitbash",
-      "sha256": "a1cefce2296cd0f17cb5d3efbcfaf04997136eeb3abf26df9111cfb671ecd75d",
-      "bytes": 35447
+      "source": "gotaRebornOutfits",
+      "sha256": "a5e5ce10d9b9f7b9241601359bd3fea22f3716f7c8bae9b1477e72fee5a4da0c",
+      "bytes": 39509
     },
     {
       "path": "characters/chargen/portraits/hexcaster.profile.png",
       "license": "CC0-1.0",
-      "source": "gotaRebornKitbash",
-      "sha256": "367b95f9ed540a4ba66b825869fc65a7ceddc571032047b0d0bd786844e7e9dd",
-      "bytes": 22062
+      "source": "gotaRebornOutfits",
+      "sha256": "154b9dce887c3960c0b7ddb2c168c25ab94b5409ab971867cc79b4939b35cdac",
+      "bytes": 42628
     },
     {
       "path": "characters/chargen/portraits/iron_guardian.profile.png",
       "license": "CC0-1.0",
-      "source": "gotaRebornKitbash",
-      "sha256": "067a19be938b373afe9c570cd8ec6987c7bb415d52b20a3d312fe4998fe276ea",
-      "bytes": 30806
+      "source": "gotaRebornOutfits",
+      "sha256": "2161aaeb3eb6cadcd204da71156341c8d162967c3841a2fc6912b924e247a35b",
+      "bytes": 29921
     },
     {
       "path": "characters/chargen/portraits/lich.profile.png",
@@ -9482,9 +10022,9 @@
     {
       "path": "characters/chargen/portraits/stormcaller.profile.png",
       "license": "CC0-1.0",
-      "source": "gotaRebornKitbash",
-      "sha256": "5cb1daefc4663997bad8581d1a6908ec135879deb2866e4f8dc66f1ab8ad4bbf",
-      "bytes": 38061
+      "source": "gotaRebornOutfits",
+      "sha256": "66acef44c63ec8b0d2f86d25674d89568f18ac7abbaa80fcbd63815fe1bf7a08",
+      "bytes": 39484
     },
     {
       "path": "characters/chargen/portraits/vanguard_knight.profile.png",
@@ -9496,9 +10036,9 @@
     {
       "path": "characters/chargen/portraits/venom_archer.profile.png",
       "license": "CC0-1.0",
-      "source": "gotaRebornKitbash",
-      "sha256": "3cc154936f20710e4f1324bf9d989e22cb1dbc51019ec9a4053fbb98dff071c2",
-      "bytes": 26735
+      "source": "gotaRebornOutfits",
+      "sha256": "ff1d31c2f7f4fe35b00da0844a3e2d23b3604e991c53cbc93b1a62be33dfcff5",
+      "bytes": 32216
     },
     {
       "path": "characters/chargen/portraits/warlock.profile.png",
@@ -10789,6 +11329,41 @@
       "bytes": 2872
     },
     {
+      "path": "characters/chargen/source/gota/frost_warden/hero.blend",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "3fdc2096ce731d236fe4ad4267d064bb43f7fe2db8f700a69915910172dfc3d7",
+      "bytes": 9584168
+    },
+    {
+      "path": "characters/chargen/source/gota/frost_warden/parts.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "d0b7526a970790db2376a681eb9c02bc32ff2f175ea8adace448fca9edb5d2bb",
+      "bytes": 3257
+    },
+    {
+      "path": "characters/chargen/source/gota/frost_warden/preset.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "b019232bfa7c4573252ed7140799978822e82af7cfc3ddabe84dfc81b713a0a6",
+      "bytes": 1689
+    },
+    {
+      "path": "characters/chargen/source/gota/frost_warden/turnaround.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "37328247ad4ec335381a7cddc851a5a5b688689e94b96aee7ef71218b16f87fc",
+      "bytes": 1387217
+    },
+    {
+      "path": "characters/chargen/source/gota/frost_warden/verification.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "f2d2eb02756312ca07d611f8867f786c64ca7c043cb2775e6de057cb280f3a4a",
+      "bytes": 1187
+    },
+    {
       "path": "characters/chargen/source/gota/gods/audit.json",
       "license": "CC0-1.0",
       "source": "project",
@@ -10859,6 +11434,41 @@
       "bytes": 3295
     },
     {
+      "path": "characters/chargen/source/gota/hexcaster/hero.blend",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "2706a091189690cf12ab2cd8132ea377eead47928bd336706363411fa8e4b18e",
+      "bytes": 9587905
+    },
+    {
+      "path": "characters/chargen/source/gota/hexcaster/parts.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "dcf51bb1a530b59b6e98d09dc760edc7ab867181f6b0b7a61d4202b304311f92",
+      "bytes": 4342
+    },
+    {
+      "path": "characters/chargen/source/gota/hexcaster/preset.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "47ed01b745de9eeb9cf2a6a8db1056e32035ebea0a7c86be94a5eaf47a89bb08",
+      "bytes": 1659
+    },
+    {
+      "path": "characters/chargen/source/gota/hexcaster/turnaround.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "483eb853c9f28f5479f57fc846efa42eb15f4c2eb0bfe6cb42676fc7ca305928",
+      "bytes": 1323648
+    },
+    {
+      "path": "characters/chargen/source/gota/hexcaster/verification.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "060b792e1ddf94196a76077ac9a26f5eea44b16dd29d89b8ed70ec84b157f501",
+      "bytes": 1902
+    },
+    {
       "path": "characters/chargen/source/gota/hoods/judgment.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -10871,6 +11481,41 @@
       "source": "project",
       "sha256": "533082ecb29aeec40014284dd42ad49fd7faa32f394b901f6e5f8a1f67786677",
       "bytes": 1527
+    },
+    {
+      "path": "characters/chargen/source/gota/iron_guardian/hero.blend",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "9b44fef1308d83c0fc7d199781d5085431e3ba593c008b32fcfbd164d23db895",
+      "bytes": 9554254
+    },
+    {
+      "path": "characters/chargen/source/gota/iron_guardian/parts.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "75f2d121030610d36abccb4df62131ac4065f090126b7207fc2c99a39f107f6c",
+      "bytes": 2868
+    },
+    {
+      "path": "characters/chargen/source/gota/iron_guardian/preset.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "a87fc0cf5ca398d076a825babc6e3f9d47f5d51b03b6f186da3c8a06b004a1b3",
+      "bytes": 1663
+    },
+    {
+      "path": "characters/chargen/source/gota/iron_guardian/turnaround.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "2e922c7b1ce4ab33833935354caa77ffe28b6c078909ba37b2e38ec32aa8a179",
+      "bytes": 1127412
+    },
+    {
+      "path": "characters/chargen/source/gota/iron_guardian/verification.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "566ba1037aa89261e861ab498b1426f6a7febcca0f545e1fd95abca161a02d0a",
+      "bytes": 1037
     },
     {
       "path": "characters/chargen/source/gota/lich/authoring.md",
@@ -11027,6 +11672,118 @@
       "bytes": 12121
     },
     {
+      "path": "characters/chargen/source/gota/reborn_outfits/README.md",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "8c9f90ce86da47b8760e29261351d9cd8b1baade3dc7e13dd0e2502391e2143a",
+      "bytes": 7219
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/build_workshop.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "21c242606071985f6234cf62add46db83da68047c47c795de170a23b48c501f8",
+      "bytes": 19896
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/concept_prompts.md",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "64d0e72c8eed54c7202ae0c42d45fe04773879fd2f8af7950361522e6ea75c53",
+      "bytes": 36803
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/export_heroes.nim",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "59d13de1326186529ca153c2e5c83215629e7859fefbdf503cf72772b33fb425",
+      "bytes": 1603
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/gallery.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "b1100d362b8852c13e435dced6268700b9f57c9e70558e6edf9f8963f1f32ae0",
+      "bytes": 11284
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/lineup.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "f971fce4e90e29787426c20552a5bfd46ca3f70c891584447aad280eec83e373",
+      "bytes": 3688
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/portable.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "e42de7d3cc7cb7ac4b2d88af7a55a6ef6d720b76251f1e1fbee78bbecedfe09f",
+      "bytes": 7565
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/register.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "6cac9380f1c69568e4e34f2a7648192a7e8cfb01734da55e135c20c2ace2c4d3",
+      "bytes": 2432
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/render_turnarounds.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "a9ad84912f1600fea2a13ef929eac8a57177a16e97adba12097226ce3e64f2c6",
+      "bytes": 8884
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/verify_outfits.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "8256e41f3229d4dd104ed3b8faa83ee78dc710dacf27c041d3cd9514811d2c32",
+      "bytes": 5060
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_outfits/verify_workshop.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "81ab1213809fed952bd9a64c017e2200a72c20bc0001a78ac90b03f2c50fad88",
+      "bytes": 10075
+    },
+    {
+      "path": "characters/chargen/source/gota/stormcaller/hero.blend",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "3fc6452267b700cb5e2fa85b0df0d02e68be3455b4aed43d648efd269ce2b99f",
+      "bytes": 9600018
+    },
+    {
+      "path": "characters/chargen/source/gota/stormcaller/parts.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "6c69cc328b9aee07ea2d68c1dfb30d2bbc6a200169abdd41098bf0f1d96c48d3",
+      "bytes": 3829
+    },
+    {
+      "path": "characters/chargen/source/gota/stormcaller/preset.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "a1e25fd130f3557ee71e9fbf943ee0661637e9a5ada922306432f387a4a9cc74",
+      "bytes": 1693
+    },
+    {
+      "path": "characters/chargen/source/gota/stormcaller/turnaround.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "5d478c125a87dc0b784b953473eb95bac89660298cc77926e132ff727426928e",
+      "bytes": 1769399
+    },
+    {
+      "path": "characters/chargen/source/gota/stormcaller/verification.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "3ede37099c1ed3e354448fceb292bae5013bad7884ee060b8b1b6f502ec7ef64",
+      "bytes": 1490
+    },
+    {
       "path": "characters/chargen/source/gota/vanguard_knight/animation_verification.json",
       "license": "CC0-1.0",
       "source": "project",
@@ -11102,6 +11859,41 @@
       "source": "project",
       "sha256": "27f3b00ac3bbef7d1487a762a7ce9d77eeb0ff29d9530103c669a1d42bc1fd13",
       "bytes": 2516
+    },
+    {
+      "path": "characters/chargen/source/gota/venom_archer/hero.blend",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "d2ca8ecb0bb1733566d01bcb9ce5a71ba128db86f1f84d78526f6c38201a2f0f",
+      "bytes": 9694541
+    },
+    {
+      "path": "characters/chargen/source/gota/venom_archer/parts.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "0cf7f9bb9be069240c157e4eff50c7e40b0f562b600c30422f5bb96889025bb5",
+      "bytes": 3143
+    },
+    {
+      "path": "characters/chargen/source/gota/venom_archer/preset.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "a1137451074347bfca4a57ee31c7e5924de2fbaa8f46e14a9ce3a86dddc4b09f",
+      "bytes": 1693
+    },
+    {
+      "path": "characters/chargen/source/gota/venom_archer/turnaround.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "ad94cc790824d601cf43d3f41b3e0be43a4ead1fb8d1bc7788bc8c740a5d96bf",
+      "bytes": 1206962
+    },
+    {
+      "path": "characters/chargen/source/gota/venom_archer/verification.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornOutfits",
+      "sha256": "e3ab54eb35b582be4702037621696c6e58ae5039474541ba273335868e84496f",
+      "bytes": 1019
     },
     {
       "path": "characters/chargen/source/gota/warlock/authoring.md",
@@ -11323,9 +12115,9 @@
     {
       "path": "characters/chargen/source/manifest.json",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "91e57613ad65ac9ed182c1869ab3a2196661beec3a734634285c79affdd1abbc",
-      "bytes": 186840
+      "source": "gotaRebornOutfits",
+      "sha256": "2d2c853a39e3964061cf9d2c0b4e9c76fe2e00f54035b3e0e5027f504446ddb8",
+      "bytes": 218972
     },
     {
       "path": "characters/chargen/source/model.json",
@@ -11667,8 +12459,8 @@
       "path": "characters/chargen/source/scripts/finalize_gota.py",
       "license": "MIT",
       "source": "code",
-      "sha256": "14a69b15d62b21361975512d0f00453c8291cc9d3ddb914d11790fc7debc0f91",
-      "bytes": 2651
+      "sha256": "12b35bc45a79845e0d9583366b44f41cd125d5f73e5802546463d69d58010423",
+      "bytes": 2884
     },
     {
       "path": "characters/chargen/source/scripts/gallery_gota.py",
@@ -11716,8 +12508,8 @@
       "path": "characters/chargen/source/scripts/gota_common.py",
       "license": "MIT",
       "source": "code",
-      "bytes": 21304,
-      "sha256": "6a5ee47dd1aafb08627b5c885174ce6f17cef9a3165ec23d1b21f64c9b1245f5"
+      "sha256": "6c04323073dfe682094dfd9241e5c40fd23b00879064b6edfaf9593b95101591",
+      "bytes": 21415
     },
     {
       "path": "characters/chargen/source/scripts/gota_crossbowman.py",
@@ -11748,6 +12540,27 @@
       "bytes": 9758
     },
     {
+      "path": "characters/chargen/source/scripts/gota_frost_warden.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "5777362bfbb2e8ee8ff83531c0937ed1d726a3ac0e1e504b0ab1cb3cb4320750",
+      "bytes": 12747
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_frost_warden_boots.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "c1a1187c0b0c7521b73b112edade80b779f664c99219bbbbec4d2e54cb6f14f8",
+      "bytes": 6710
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_frost_warden_hair.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "02d09049f5eed2798e913de125fcb2f5e8a43741ba05eb52a250114de2a96f4a",
+      "bytes": 7723
+    },
+    {
       "path": "characters/chargen/source/scripts/gota_hades.py",
       "license": "MIT",
       "source": "code",
@@ -11760,6 +12573,27 @@
       "source": "code",
       "sha256": "2ec034f7ceb419ae9b0c0038d9455eac28300ce075546891a6353c71d4d1760e",
       "bytes": 9506
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_hexcaster.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "aad683f3d61df5f01849ef860e7db727c253bd492412c63b2b82b555fdbe310e",
+      "bytes": 17383
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_iron_guardian.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "7e774fbab4dabc132215a084fd8b8d5b3679de21c7405f365da2407d8c6cd8fa",
+      "bytes": 16112
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_iron_guardian_face.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "b8f6604581bd327b43252380b895eb84172fd0b571800a8dbbb15491bfbbcbab",
+      "bytes": 3339
     },
     {
       "path": "characters/chargen/source/scripts/gota_lich.py",
@@ -11776,11 +12610,39 @@
       "bytes": 11617
     },
     {
+      "path": "characters/chargen/source/scripts/gota_stormcaller.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "9d03bfc7f443df08399d49952450a6c099b3f42c7332704d11c58a4fd76764bb",
+      "bytes": 12040
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_stormcaller_drums.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "b39a32da0adbb157d3f11ff82626c03a9e8aeaafcf3c199dedd5f3a57bcdc585",
+      "bytes": 7391
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_stormcaller_head.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "c6287eba2fb6d4e407e7eab50cb5f2da37964446c241f214f8b7e4f23ea50fe5",
+      "bytes": 7454
+    },
+    {
       "path": "characters/chargen/source/scripts/gota_vanguard_knight.py",
       "license": "MIT",
       "source": "code",
       "sha256": "023b9063055262eab0eb29f32a9e4e33018156c48a4c1bb0ec567e28e82950dd",
       "bytes": 10162
+    },
+    {
+      "path": "characters/chargen/source/scripts/gota_venom_archer.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "c2683e14326ebe6a073f73126367488ba200fe9d435db28b027c87405af904d6",
+      "bytes": 13880
     },
     {
       "path": "characters/chargen/source/scripts/gota_warlock.py",
@@ -11865,6 +12727,13 @@
       "source": "code",
       "sha256": "e47e5fcfbbc64fb0d3d599fdd8320e269b75c0345751df47aff45bf8a546be30",
       "bytes": 10425
+    },
+    {
+      "path": "characters/chargen/source/scripts/hexcaster_hair.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "108559d9a22812e22fce23736e3ab6c5212fe8117d0fad6efa5c7c9cf9d54f34",
+      "bytes": 11315
     },
     {
       "path": "characters/chargen/source/scripts/import_animations.py",
@@ -12005,6 +12874,13 @@
       "source": "code",
       "sha256": "846f3aacf57af76418e1e04b1370e54dc715a160a9cd8ddfc31d824313c749d0",
       "bytes": 6222
+    },
+    {
+      "path": "characters/chargen/source/scripts/venom_locks.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "339b40bf087bd6b218970340c28699380c487b4513f57bb9fbe8ca9edd6d0590",
+      "bytes": 8437
     },
     {
       "path": "characters/chargen/source/scripts/verify_astronaut.py",

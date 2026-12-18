@@ -1,0 +1,98 @@
+{
+  "name": "Frost Warden",
+  "group": "Gota Reborn",
+  "pose": "A_TPose",
+  "skin": 16,
+  "hairColor": "Silver",
+  "pupilColor": "Blue",
+  "parts": [
+    {
+      "category": "Eyes",
+      "item": "09 Soft"
+    },
+    {
+      "category": "Mouth",
+      "item": "01 Relaxed smile"
+    },
+    {
+      "category": "Brow",
+      "item": "01 Soft arch"
+    },
+    {
+      "category": "Body",
+      "item": "Gota base"
+    },
+    {
+      "category": "Face",
+      "item": "Base"
+    },
+    {
+      "category": "Nose",
+      "item": "Tiny"
+    },
+    {
+      "category": "Ears",
+      "item": "None"
+    },
+    {
+      "category": "Hair",
+      "item": "Frost Warden swept snow bob"
+    },
+    {
+      "category": "Beard",
+      "item": "None"
+    },
+    {
+      "category": "Earring",
+      "item": "None"
+    },
+    {
+      "category": "Eyewear",
+      "item": "None"
+    },
+    {
+      "category": "Headgear",
+      "item": "None"
+    },
+    {
+      "category": "Chest",
+      "item": "Frost Warden snowdrop tunic"
+    },
+    {
+      "category": "Back",
+      "item": "Frost Warden Winterwell"
+    },
+    {
+      "category": "Hand",
+      "item": "Frost Warden coral cuffs"
+    },
+    {
+      "category": "Leg",
+      "item": "Frost Warden wool leggings"
+    },
+    {
+      "category": "Foot",
+      "item": "Frost Warden snowdrop boots"
+    },
+    {
+      "category": "Left hand",
+      "item": "None"
+    },
+    {
+      "category": "Right hand",
+      "item": "None"
+    },
+    {
+      "category": "Jacket",
+      "item": "None"
+    },
+    {
+      "category": "Belt",
+      "item": "Frost Warden petal overskirt"
+    },
+    {
+      "category": "Suspenders",
+      "item": "None"
+    }
+  ]
+}

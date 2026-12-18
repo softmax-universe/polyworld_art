@@ -1,0 +1,18 @@
+{
+  "id": "clothing/backs/gota_frost_warden_back",
+  "name": "Frost Warden Winterwell",
+  "files": [
+    "clothing/backs/gota_frost_warden_back.glb"
+  ],
+  "nodes": [
+    "Gota_frost_warden_Well",
+    "Gota_frost_warden_Crystals"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

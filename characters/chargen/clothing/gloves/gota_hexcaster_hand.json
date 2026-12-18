@@ -1,0 +1,25 @@
+{
+  "id": "clothing/gloves/gota_hexcaster_hand",
+  "name": "Hexcaster silk gloves",
+  "files": [
+    "clothing/gloves/gota_hexcaster_hand.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_GloveRight",
+    "Gota_hexcaster_GauntletRight",
+    "Gota_hexcaster_GloveLeft",
+    "Gota_hexcaster_GauntletLeft"
+  ],
+  "hides": [
+    "GotaHand.Left",
+    "GotaHand.Right",
+    "Hand.Left",
+    "Hand.Right"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

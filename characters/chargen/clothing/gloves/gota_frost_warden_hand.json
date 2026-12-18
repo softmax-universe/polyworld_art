@@ -1,0 +1,17 @@
+{
+  "id": "clothing/gloves/gota_frost_warden_hand",
+  "name": "Frost Warden coral cuffs",
+  "files": [
+    "clothing/gloves/gota_frost_warden_hand.glb"
+  ],
+  "nodes": [
+    "Gota_frost_warden_Cuffs"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "clothing/torsos/gota_frost_warden_chest",
+  "name": "Frost Warden snowdrop tunic",
+  "files": [
+    "clothing/torsos/gota_frost_warden_chest.glb"
+  ],
+  "nodes": [
+    "Gota_frost_warden_Tunic",
+    "Gota_frost_warden_Undersleeves",
+    "Gota_frost_warden_Scarf",
+    "Gota_frost_warden_Mantle",
+    "Gota_frost_warden_Frogs"
+  ],
+  "hides": [
+    "GotaSkinUpper"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

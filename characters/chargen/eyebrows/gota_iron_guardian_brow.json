@@ -1,0 +1,15 @@
+{
+  "name": "Iron Guardian stern",
+  "nodes": [
+    "Brow_IronGuardian"
+  ],
+  "id": "eyebrows/gota_iron_guardian_brow",
+  "files": [
+    "eyebrows/gota_iron_guardian_brow.glb"
+  ],
+  "alignment": "both",
+  "skinNodes": [],
+  "hairShades": [],
+  "tint": "hair",
+  "texture": "eyebrows/08_stern.png"
+}

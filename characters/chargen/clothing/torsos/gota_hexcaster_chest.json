@@ -1,0 +1,27 @@
+{
+  "id": "clothing/torsos/gota_hexcaster_chest",
+  "name": "Hexcaster doublet",
+  "files": [
+    "clothing/torsos/gota_hexcaster_chest.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_Doublet",
+    "Gota_hexcaster_WaistLining",
+    "Gota_hexcaster_Clasp0",
+    "Gota_hexcaster_Clasp1",
+    "Gota_hexcaster_Clasp2",
+    "Gota_hexcaster_FittedSleeveRight",
+    "Gota_hexcaster_BalloonSleeveRight",
+    "Gota_hexcaster_FittedSleeveLeft",
+    "Gota_hexcaster_BalloonSleeveLeft"
+  ],
+  "hides": [
+    "GotaSkinUpper"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

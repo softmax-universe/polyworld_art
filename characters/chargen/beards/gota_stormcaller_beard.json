@@ -1,0 +1,17 @@
+{
+  "id": "beards/gota_stormcaller_beard",
+  "name": "Stormcaller laughing beard",
+  "files": [
+    "beards/gota_stormcaller_beard.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_MoustacheAndBeard"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

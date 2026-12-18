@@ -1,0 +1,24 @@
+{
+  "id": "clothing/pants/gota_hexcaster_leg",
+  "name": "Hexcaster harlequin breeches",
+  "files": [
+    "clothing/pants/gota_hexcaster_leg.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_HarlequinRight",
+    "Gota_hexcaster_StockingRight",
+    "Gota_hexcaster_GarterRight",
+    "Gota_hexcaster_HarlequinLeft",
+    "Gota_hexcaster_StockingLeft",
+    "Gota_hexcaster_GarterLeft"
+  ],
+  "hides": [
+    "GotaSkinLower"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

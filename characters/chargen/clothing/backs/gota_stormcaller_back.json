@@ -1,0 +1,29 @@
+{
+  "id": "clothing/backs/gota_stormcaller_back",
+  "name": "Stormcaller thunder drums",
+  "files": [
+    "clothing/backs/gota_stormcaller_back.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_Drums_Bracket",
+    "Gota_stormcaller_Drums_Plate",
+    "Gota_stormcaller_Drums_Rivets",
+    "Gota_stormcaller_Drums_Arc",
+    "Gota_stormcaller_Drums_Barrel0",
+    "Gota_stormcaller_Drums_Clamps0",
+    "Gota_stormcaller_Drums_Scroll0",
+    "Gota_stormcaller_Drums_Barrel1",
+    "Gota_stormcaller_Drums_Clamps1",
+    "Gota_stormcaller_Drums_Scroll1",
+    "Gota_stormcaller_Drums_Barrel2",
+    "Gota_stormcaller_Drums_Clamps2",
+    "Gota_stormcaller_Drums_Scroll2"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

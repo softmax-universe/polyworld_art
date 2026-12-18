@@ -401,7 +401,8 @@ def exportParts(ctx, parts):
       hides += ['GotaSkinLower']
     data = dict(id=identity, name=entry['name'], files=[identity + '.glb'],
       nodes=names, hides=sorted(set(hides)), alignment='both', singleFile=True,
-      skinNodes=[], hairShades=[], hatShades=[], clothShades=[])
+      skinNodes=list(entry.get('skinNodes', [])), hairShades=[], hatShades=[], clothShades=[])
+    assert set(data['skinNodes']).issubset(names), (identity, data['skinNodes'])
     if ctx.slug == 'vanguard_knight':
       shades = []
       for node in doc['nodes']:

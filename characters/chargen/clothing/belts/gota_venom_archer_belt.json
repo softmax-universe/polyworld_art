@@ -1,0 +1,18 @@
+{
+  "id": "clothing/belts/gota_venom_archer_belt",
+  "name": "Venom Archer dart belt",
+  "files": [
+    "clothing/belts/gota_venom_archer_belt.glb"
+  ],
+  "nodes": [
+    "Gota_venom_archer_DartBelt",
+    "Gota_venom_archer_VenomVials"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "clothing/backs/gota_venom_archer_back",
+  "name": "Venom Archer barbed scales",
+  "files": [
+    "clothing/backs/gota_venom_archer_back.glb"
+  ],
+  "nodes": [
+    "Gota_venom_archer_BarbedScales"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

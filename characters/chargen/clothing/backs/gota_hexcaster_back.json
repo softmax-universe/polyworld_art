@@ -1,0 +1,18 @@
+{
+  "id": "clothing/backs/gota_hexcaster_back",
+  "name": "Hexcaster fan ruff",
+  "files": [
+    "clothing/backs/gota_hexcaster_back.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_PaperRuff",
+    "Gota_hexcaster_RearRuff"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

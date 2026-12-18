@@ -1,0 +1,18 @@
+{
+  "id": "clothing/belts/gota_frost_warden_belt",
+  "name": "Frost Warden petal overskirt",
+  "files": [
+    "clothing/belts/gota_frost_warden_belt.glb"
+  ],
+  "nodes": [
+    "Gota_frost_warden_Lining",
+    "Gota_frost_warden_Snowdrops"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

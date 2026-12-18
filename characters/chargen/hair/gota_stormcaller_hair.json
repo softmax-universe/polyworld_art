@@ -1,0 +1,17 @@
+{
+  "id": "hair/gota_stormcaller_hair",
+  "name": "Stormcaller cloud curls",
+  "files": [
+    "hair/gota_stormcaller_hair.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_CloudCurls"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

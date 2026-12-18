@@ -1,0 +1,49 @@
+{
+  "name": "Frost Warden",
+  "slug": "frost_warden",
+  "triangles": 15078,
+  "underBudget": true,
+  "budgetExclusive": 20000,
+  "nodes": {
+    "Eyes_Atlas09": 576,
+    "Mouth_Atlas01": 49,
+    "Brow_Atlas01": 197,
+    "GotaHand.Left": 540,
+    "GotaHand.Right": 540,
+    "Head": 284,
+    "Nose_Tiny": 60,
+    "Gota_frost_warden_Locks": 1468,
+    "Gota_frost_warden_Nape": 1192,
+    "Gota_frost_warden_Frogs": 1308,
+    "Gota_frost_warden_Mantle": 952,
+    "Gota_frost_warden_Scarf": 576,
+    "Gota_frost_warden_Tunic": 436,
+    "Gota_frost_warden_Undersleeves": 520,
+    "Gota_frost_warden_Crystals": 48,
+    "Gota_frost_warden_Well": 784,
+    "Gota_frost_warden_Cuffs": 760,
+    "Gota_frost_warden_Leggings": 596,
+    "Gota_frost_warden_snowboot_Left": 1136,
+    "Gota_frost_warden_snowboot_Right": 1136,
+    "Gota_frost_warden_Lining": 648,
+    "Gota_frost_warden_Snowdrops": 1272
+  },
+  "slots": [
+    "Hair",
+    "Chest",
+    "Leg",
+    "Belt",
+    "Hand",
+    "Back",
+    "Foot"
+  ],
+  "newClothingTextures": 0,
+  "normalizedWeights": true,
+  "reusedParts": [
+    "eyes/09_soft",
+    "mouths/01_relaxed_smile",
+    "eyebrows/01_soft_arch",
+    "heads/base",
+    "noses/tiny"
+  ]
+}

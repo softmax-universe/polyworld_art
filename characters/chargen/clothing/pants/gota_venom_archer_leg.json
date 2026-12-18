@@ -1,0 +1,20 @@
+{
+  "id": "clothing/pants/gota_venom_archer_leg",
+  "name": "Venom Archer spiral tights",
+  "files": [
+    "clothing/pants/gota_venom_archer_leg.glb"
+  ],
+  "nodes": [
+    "Gota_venom_archer_ViperTights",
+    "Gota_venom_archer_PetalGuard"
+  ],
+  "hides": [
+    "GotaSkinLower"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

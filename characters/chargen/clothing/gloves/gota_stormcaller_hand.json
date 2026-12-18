@@ -1,0 +1,17 @@
+{
+  "id": "clothing/gloves/gota_stormcaller_hand",
+  "name": "Stormcaller conductor cuffs",
+  "files": [
+    "clothing/gloves/gota_stormcaller_hand.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_ConductorCuffs"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

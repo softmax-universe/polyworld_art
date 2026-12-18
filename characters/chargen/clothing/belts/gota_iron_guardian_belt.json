@@ -1,0 +1,18 @@
+{
+  "id": "clothing/belts/gota_iron_guardian_belt",
+  "name": "Iron Guardian smith apron",
+  "files": [
+    "clothing/belts/gota_iron_guardian_belt.glb"
+  ],
+  "nodes": [
+    "Gota_iron_guardian_Belt",
+    "Gota_iron_guardian_SplitApron"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

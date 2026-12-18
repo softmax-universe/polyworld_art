@@ -1,0 +1,17 @@
+{
+  "id": "hair/gota_venom_archer_hair",
+  "name": "Venom Archer firetip locks",
+  "files": [
+    "hair/gota_venom_archer_hair.glb"
+  ],
+  "nodes": [
+    "Gota_venom_archer_VenomLocks"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

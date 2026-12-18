@@ -1,0 +1,17 @@
+{
+  "id": "clothing/torsos/gota_stormcaller_chest",
+  "name": "Stormcaller storm jacket",
+  "files": [
+    "clothing/torsos/gota_stormcaller_chest.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_StormJacket"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

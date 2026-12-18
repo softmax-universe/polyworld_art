@@ -1,0 +1,22 @@
+{
+  "id": "clothing/boots/gota_venom_archer_foot",
+  "name": "Venom Archer climbing boots",
+  "files": [
+    "clothing/boots/gota_venom_archer_foot.glb"
+  ],
+  "nodes": [
+    "Gota_venom_archer_VenomBoots"
+  ],
+  "hides": [
+    "Foot.Left",
+    "Foot.Right",
+    "GotaFoot.Left",
+    "GotaFoot.Right"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

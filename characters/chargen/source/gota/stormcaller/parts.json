@@ -1,0 +1,165 @@
+[
+  {
+    "category": "Chest",
+    "id": "clothing/torsos/gota_stormcaller_chest",
+    "name": "Stormcaller storm jacket",
+    "files": [
+      "clothing/torsos/gota_stormcaller_chest.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_StormJacket"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hand",
+    "id": "clothing/gloves/gota_stormcaller_hand",
+    "name": "Stormcaller conductor cuffs",
+    "files": [
+      "clothing/gloves/gota_stormcaller_hand.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_ConductorCuffs"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Leg",
+    "id": "clothing/pants/gota_stormcaller_leg",
+    "name": "Stormcaller cloud trousers",
+    "files": [
+      "clothing/pants/gota_stormcaller_leg.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_CloudTrousers"
+    ],
+    "hides": [
+      "GotaSkinLower"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Belt",
+    "id": "clothing/belts/gota_stormcaller_belt",
+    "name": "Stormcaller knotted rope",
+    "files": [
+      "clothing/belts/gota_stormcaller_belt.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_KnottedRope"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Foot",
+    "id": "clothing/boots/gota_stormcaller_foot",
+    "name": "Stormcaller lightning shoes",
+    "files": [
+      "clothing/boots/gota_stormcaller_foot.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_LightningShoes"
+    ],
+    "hides": [
+      "Foot.Left",
+      "Foot.Right",
+      "GotaFoot.Left",
+      "GotaFoot.Right"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hair",
+    "id": "hair/gota_stormcaller_hair",
+    "name": "Stormcaller cloud curls",
+    "files": [
+      "hair/gota_stormcaller_hair.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_CloudCurls"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Beard",
+    "id": "beards/gota_stormcaller_beard",
+    "name": "Stormcaller laughing beard",
+    "files": [
+      "beards/gota_stormcaller_beard.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_MoustacheAndBeard"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Back",
+    "id": "clothing/backs/gota_stormcaller_back",
+    "name": "Stormcaller thunder drums",
+    "files": [
+      "clothing/backs/gota_stormcaller_back.glb"
+    ],
+    "nodes": [
+      "Gota_stormcaller_Drums_Bracket",
+      "Gota_stormcaller_Drums_Plate",
+      "Gota_stormcaller_Drums_Rivets",
+      "Gota_stormcaller_Drums_Arc",
+      "Gota_stormcaller_Drums_Barrel0",
+      "Gota_stormcaller_Drums_Clamps0",
+      "Gota_stormcaller_Drums_Scroll0",
+      "Gota_stormcaller_Drums_Barrel1",
+      "Gota_stormcaller_Drums_Clamps1",
+      "Gota_stormcaller_Drums_Scroll1",
+      "Gota_stormcaller_Drums_Barrel2",
+      "Gota_stormcaller_Drums_Clamps2",
+      "Gota_stormcaller_Drums_Scroll2"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  }
+]

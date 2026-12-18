@@ -13,6 +13,9 @@ def finalize(slug):
   folder = Source/'gota'/slug
   preset = json.loads((folder/'preset.json').read_text())
   report = json.loads((folder/'verification.json').read_text())
+  partsFile = folder/'parts.json'
+  parts = json.loads(partsFile.read_text()) if partsFile.is_file() else []
+  skinNodes = {name for item in parts for name in item.get('skinNodes', [])}
   bpy.ops.wm.open_mainfile(filepath=str(folder/'hero.blend'))
   rig, body = bpy.data.objects['CharacterRig'], bpy.data.objects['Body']
   if 'GotaSkinUpper' in report['nodes'] and not bpy.data.objects.get('GotaSkinUpper'):
@@ -37,7 +40,8 @@ def finalize(slug):
       visible=obj.name in report['nodes']
       obj.hide_set(not visible)
       obj.hide_render=not visible
-      if visible and (obj.name.startswith(('GotaSkin','GotaHand','GotaFoot','Nose','Ears')) or obj.name=='Head'):
+      if visible and (obj.name.startswith(('GotaSkin','GotaHand','GotaFoot','Nose','Ears'))
+                      or obj.name=='Head' or obj.name in skinNodes):
         for i,mat in enumerate(obj.data.materials):
           copied=mat.copy()
           copied.diffuse_color=(*rgb,1)

@@ -1,0 +1,23 @@
+{
+  "id": "clothing/boots/gota_frost_warden_foot",
+  "name": "Frost Warden snowdrop boots",
+  "files": [
+    "clothing/boots/gota_frost_warden_foot.glb"
+  ],
+  "nodes": [
+    "Gota_frost_warden_snowboot_Left",
+    "Gota_frost_warden_snowboot_Right"
+  ],
+  "hides": [
+    "Foot.Left",
+    "Foot.Right",
+    "GotaFoot.Left",
+    "GotaFoot.Right"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

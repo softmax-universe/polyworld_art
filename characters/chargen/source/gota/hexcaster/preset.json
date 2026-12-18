@@ -1,0 +1,98 @@
+{
+  "name": "Hexcaster",
+  "group": "Gota Reborn",
+  "pose": "A_TPose",
+  "skin": 17,
+  "hairColor": "Violet",
+  "pupilColor": "Green",
+  "parts": [
+    {
+      "category": "Eyes",
+      "item": "08 Sly"
+    },
+    {
+      "category": "Mouth",
+      "item": "16 Sly grin"
+    },
+    {
+      "category": "Brow",
+      "item": "14 Cocky"
+    },
+    {
+      "category": "Body",
+      "item": "Gota base"
+    },
+    {
+      "category": "Face",
+      "item": "Base"
+    },
+    {
+      "category": "Nose",
+      "item": "Tiny"
+    },
+    {
+      "category": "Ears",
+      "item": "None"
+    },
+    {
+      "category": "Hair",
+      "item": "Hexcaster swept hair"
+    },
+    {
+      "category": "Beard",
+      "item": "None"
+    },
+    {
+      "category": "Earring",
+      "item": "None"
+    },
+    {
+      "category": "Eyewear",
+      "item": "None"
+    },
+    {
+      "category": "Headgear",
+      "item": "Hexcaster fox mask"
+    },
+    {
+      "category": "Chest",
+      "item": "Hexcaster doublet"
+    },
+    {
+      "category": "Back",
+      "item": "Hexcaster fan ruff"
+    },
+    {
+      "category": "Hand",
+      "item": "Hexcaster silk gloves"
+    },
+    {
+      "category": "Leg",
+      "item": "Hexcaster harlequin breeches"
+    },
+    {
+      "category": "Foot",
+      "item": "Hexcaster stage slippers"
+    },
+    {
+      "category": "Left hand",
+      "item": "None"
+    },
+    {
+      "category": "Right hand",
+      "item": "None"
+    },
+    {
+      "category": "Jacket",
+      "item": "None"
+    },
+    {
+      "category": "Belt",
+      "item": "Hexcaster swallowtails"
+    },
+    {
+      "category": "Suspenders",
+      "item": "None"
+    }
+  ]
+}

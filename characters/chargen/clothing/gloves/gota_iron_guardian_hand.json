@@ -1,0 +1,22 @@
+{
+  "id": "clothing/gloves/gota_iron_guardian_hand",
+  "name": "Iron Guardian bell and wraps",
+  "files": [
+    "clothing/gloves/gota_iron_guardian_hand.glb"
+  ],
+  "nodes": [
+    "Gota_iron_guardian_GrudgeWraps",
+    "Gota_iron_guardian_BellCuff",
+    "Gota_iron_guardian_Knuckles"
+  ],
+  "hides": [
+    "GotaHand.Left",
+    "Hand.Left"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

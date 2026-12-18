@@ -1,0 +1,98 @@
+{
+  "name": "Venom Archer",
+  "group": "Gota Reborn",
+  "skin": 13,
+  "hairColor": "Jet black",
+  "pupilColor": "Chartreuse",
+  "parts": [
+    {
+      "category": "Eyes",
+      "item": "Monster 05 Viper"
+    },
+    {
+      "category": "Mouth",
+      "item": "06 Tense"
+    },
+    {
+      "category": "Brow",
+      "item": "13 Slit"
+    },
+    {
+      "category": "Body",
+      "item": "Gota base"
+    },
+    {
+      "category": "Face",
+      "item": "Base"
+    },
+    {
+      "category": "Nose",
+      "item": "Tiny"
+    },
+    {
+      "category": "Ears",
+      "item": "None"
+    },
+    {
+      "category": "Hair",
+      "item": "Venom Archer firetip locks"
+    },
+    {
+      "category": "Beard",
+      "item": "None"
+    },
+    {
+      "category": "Earring",
+      "item": "None"
+    },
+    {
+      "category": "Eyewear",
+      "item": "None"
+    },
+    {
+      "category": "Headgear",
+      "item": "None"
+    },
+    {
+      "category": "Chest",
+      "item": "Venom Archer sleeveless tunic"
+    },
+    {
+      "category": "Back",
+      "item": "Venom Archer barbed scales"
+    },
+    {
+      "category": "Hand",
+      "item": "Venom Archer wrist guards"
+    },
+    {
+      "category": "Leg",
+      "item": "Venom Archer spiral tights"
+    },
+    {
+      "category": "Foot",
+      "item": "Venom Archer climbing boots"
+    },
+    {
+      "category": "Left hand",
+      "item": "None"
+    },
+    {
+      "category": "Right hand",
+      "item": "None"
+    },
+    {
+      "category": "Jacket",
+      "item": "None"
+    },
+    {
+      "category": "Belt",
+      "item": "Venom Archer dart belt"
+    },
+    {
+      "category": "Suspenders",
+      "item": "None"
+    }
+  ],
+  "pose": "A_TPose"
+}

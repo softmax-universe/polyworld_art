@@ -1,0 +1,98 @@
+{
+  "name": "Iron Guardian",
+  "group": "Gota Reborn",
+  "pose": "A_TPose",
+  "skin": 1,
+  "hairColor": "Chestnut",
+  "pupilColor": "Amber",
+  "parts": [
+    {
+      "category": "Eyes",
+      "item": "16 Determined"
+    },
+    {
+      "category": "Brow",
+      "item": "Iron Guardian stern"
+    },
+    {
+      "category": "Mouth",
+      "item": "Iron Guardian grin"
+    },
+    {
+      "category": "Body",
+      "item": "Gota base"
+    },
+    {
+      "category": "Face",
+      "item": "Base"
+    },
+    {
+      "category": "Nose",
+      "item": "Tiny"
+    },
+    {
+      "category": "Ears",
+      "item": "None"
+    },
+    {
+      "category": "Hair",
+      "item": "None"
+    },
+    {
+      "category": "Beard",
+      "item": "None"
+    },
+    {
+      "category": "Earring",
+      "item": "None"
+    },
+    {
+      "category": "Eyewear",
+      "item": "None"
+    },
+    {
+      "category": "Headgear",
+      "item": "None"
+    },
+    {
+      "category": "Chest",
+      "item": "Iron Guardian furnace"
+    },
+    {
+      "category": "Back",
+      "item": "Iron Guardian flues"
+    },
+    {
+      "category": "Hand",
+      "item": "Iron Guardian bell and wraps"
+    },
+    {
+      "category": "Leg",
+      "item": "Iron Guardian breeches"
+    },
+    {
+      "category": "Foot",
+      "item": "Iron Guardian clogs"
+    },
+    {
+      "category": "Left hand",
+      "item": "None"
+    },
+    {
+      "category": "Right hand",
+      "item": "None"
+    },
+    {
+      "category": "Jacket",
+      "item": "None"
+    },
+    {
+      "category": "Belt",
+      "item": "Iron Guardian smith apron"
+    },
+    {
+      "category": "Suspenders",
+      "item": "None"
+    }
+  ]
+}

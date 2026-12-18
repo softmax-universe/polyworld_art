@@ -1,0 +1,22 @@
+{
+  "id": "clothing/boots/gota_stormcaller_foot",
+  "name": "Stormcaller lightning shoes",
+  "files": [
+    "clothing/boots/gota_stormcaller_foot.glb"
+  ],
+  "nodes": [
+    "Gota_stormcaller_LightningShoes"
+  ],
+  "hides": [
+    "Foot.Left",
+    "Foot.Right",
+    "GotaFoot.Left",
+    "GotaFoot.Right"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

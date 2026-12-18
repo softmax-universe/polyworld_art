@@ -1,0 +1,17 @@
+{
+  "id": "hats/gota_hexcaster_headgear",
+  "name": "Hexcaster fox mask",
+  "files": [
+    "hats/gota_hexcaster_headgear.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_FoxMask"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

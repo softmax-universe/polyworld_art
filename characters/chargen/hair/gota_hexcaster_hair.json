@@ -1,0 +1,17 @@
+{
+  "id": "hair/gota_hexcaster_hair",
+  "name": "Hexcaster swept hair",
+  "files": [
+    "hair/gota_hexcaster_hair.glb"
+  ],
+  "nodes": [
+    "Gota_hexcaster_SweptHair"
+  ],
+  "hides": [],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

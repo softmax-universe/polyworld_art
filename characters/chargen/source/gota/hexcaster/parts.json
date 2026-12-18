@@ -1,0 +1,186 @@
+[
+  {
+    "category": "Chest",
+    "id": "clothing/torsos/gota_hexcaster_chest",
+    "name": "Hexcaster doublet",
+    "files": [
+      "clothing/torsos/gota_hexcaster_chest.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_Doublet",
+      "Gota_hexcaster_WaistLining",
+      "Gota_hexcaster_Clasp0",
+      "Gota_hexcaster_Clasp1",
+      "Gota_hexcaster_Clasp2",
+      "Gota_hexcaster_FittedSleeveRight",
+      "Gota_hexcaster_BalloonSleeveRight",
+      "Gota_hexcaster_FittedSleeveLeft",
+      "Gota_hexcaster_BalloonSleeveLeft"
+    ],
+    "hides": [
+      "GotaSkinUpper"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Leg",
+    "id": "clothing/pants/gota_hexcaster_leg",
+    "name": "Hexcaster harlequin breeches",
+    "files": [
+      "clothing/pants/gota_hexcaster_leg.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_HarlequinRight",
+      "Gota_hexcaster_StockingRight",
+      "Gota_hexcaster_GarterRight",
+      "Gota_hexcaster_HarlequinLeft",
+      "Gota_hexcaster_StockingLeft",
+      "Gota_hexcaster_GarterLeft"
+    ],
+    "hides": [
+      "GotaSkinLower"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Foot",
+    "id": "clothing/boots/gota_hexcaster_foot",
+    "name": "Hexcaster stage slippers",
+    "files": [
+      "clothing/boots/gota_hexcaster_foot.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_SlipperRight",
+      "Gota_hexcaster_AnkleLiningRight",
+      "Gota_hexcaster_ShoeClaspRight",
+      "Gota_hexcaster_SlipperLeft",
+      "Gota_hexcaster_AnkleLiningLeft",
+      "Gota_hexcaster_ShoeClaspLeft"
+    ],
+    "hides": [
+      "Foot.Left",
+      "Foot.Right",
+      "GotaFoot.Left",
+      "GotaFoot.Right"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hand",
+    "id": "clothing/gloves/gota_hexcaster_hand",
+    "name": "Hexcaster silk gloves",
+    "files": [
+      "clothing/gloves/gota_hexcaster_hand.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_GloveRight",
+      "Gota_hexcaster_GauntletRight",
+      "Gota_hexcaster_GloveLeft",
+      "Gota_hexcaster_GauntletLeft"
+    ],
+    "hides": [
+      "GotaHand.Left",
+      "GotaHand.Right",
+      "Hand.Left",
+      "Hand.Right"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Belt",
+    "id": "clothing/belts/gota_hexcaster_belt",
+    "name": "Hexcaster swallowtails",
+    "files": [
+      "clothing/belts/gota_hexcaster_belt.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_Sash",
+      "Gota_hexcaster_SwallowtailRight",
+      "Gota_hexcaster_ControlRodRight",
+      "Gota_hexcaster_SwallowtailLeft",
+      "Gota_hexcaster_ControlRodLeft"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Back",
+    "id": "clothing/backs/gota_hexcaster_back",
+    "name": "Hexcaster fan ruff",
+    "files": [
+      "clothing/backs/gota_hexcaster_back.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_PaperRuff",
+      "Gota_hexcaster_RearRuff"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hair",
+    "id": "hair/gota_hexcaster_hair",
+    "name": "Hexcaster swept hair",
+    "files": [
+      "hair/gota_hexcaster_hair.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_SweptHair"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Headgear",
+    "id": "hats/gota_hexcaster_headgear",
+    "name": "Hexcaster fox mask",
+    "files": [
+      "hats/gota_hexcaster_headgear.glb"
+    ],
+    "nodes": [
+      "Gota_hexcaster_FoxMask"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  }
+]

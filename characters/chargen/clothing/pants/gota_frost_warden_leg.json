@@ -1,0 +1,19 @@
+{
+  "id": "clothing/pants/gota_frost_warden_leg",
+  "name": "Frost Warden wool leggings",
+  "files": [
+    "clothing/pants/gota_frost_warden_leg.glb"
+  ],
+  "nodes": [
+    "Gota_frost_warden_Leggings"
+  ],
+  "hides": [
+    "GotaSkinLower"
+  ],
+  "alignment": "both",
+  "singleFile": true,
+  "skinNodes": [],
+  "hairShades": [],
+  "hatShades": [],
+  "clothShades": []
+}

@@ -1,0 +1,145 @@
+[
+  {
+    "category": "Hair",
+    "id": "hair/gota_frost_warden_hair",
+    "name": "Frost Warden swept snow bob",
+    "files": [
+      "hair/gota_frost_warden_hair.glb"
+    ],
+    "nodes": [
+      "Gota_frost_warden_Nape",
+      "Gota_frost_warden_Locks"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Chest",
+    "id": "clothing/torsos/gota_frost_warden_chest",
+    "name": "Frost Warden snowdrop tunic",
+    "files": [
+      "clothing/torsos/gota_frost_warden_chest.glb"
+    ],
+    "nodes": [
+      "Gota_frost_warden_Tunic",
+      "Gota_frost_warden_Undersleeves",
+      "Gota_frost_warden_Scarf",
+      "Gota_frost_warden_Mantle",
+      "Gota_frost_warden_Frogs"
+    ],
+    "hides": [
+      "GotaSkinUpper"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Leg",
+    "id": "clothing/pants/gota_frost_warden_leg",
+    "name": "Frost Warden wool leggings",
+    "files": [
+      "clothing/pants/gota_frost_warden_leg.glb"
+    ],
+    "nodes": [
+      "Gota_frost_warden_Leggings"
+    ],
+    "hides": [
+      "GotaSkinLower"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Belt",
+    "id": "clothing/belts/gota_frost_warden_belt",
+    "name": "Frost Warden petal overskirt",
+    "files": [
+      "clothing/belts/gota_frost_warden_belt.glb"
+    ],
+    "nodes": [
+      "Gota_frost_warden_Lining",
+      "Gota_frost_warden_Snowdrops"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Hand",
+    "id": "clothing/gloves/gota_frost_warden_hand",
+    "name": "Frost Warden coral cuffs",
+    "files": [
+      "clothing/gloves/gota_frost_warden_hand.glb"
+    ],
+    "nodes": [
+      "Gota_frost_warden_Cuffs"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Back",
+    "id": "clothing/backs/gota_frost_warden_back",
+    "name": "Frost Warden Winterwell",
+    "files": [
+      "clothing/backs/gota_frost_warden_back.glb"
+    ],
+    "nodes": [
+      "Gota_frost_warden_Well",
+      "Gota_frost_warden_Crystals"
+    ],
+    "hides": [],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  },
+  {
+    "category": "Foot",
+    "id": "clothing/boots/gota_frost_warden_foot",
+    "name": "Frost Warden snowdrop boots",
+    "files": [
+      "clothing/boots/gota_frost_warden_foot.glb"
+    ],
+    "nodes": [
+      "Gota_frost_warden_snowboot_Left",
+      "Gota_frost_warden_snowboot_Right"
+    ],
+    "hides": [
+      "Foot.Left",
+      "Foot.Right",
+      "GotaFoot.Left",
+      "GotaFoot.Right"
+    ],
+    "alignment": "both",
+    "singleFile": true,
+    "skinNodes": [],
+    "hairShades": [],
+    "hatShades": [],
+    "clothShades": []
+  }
+]

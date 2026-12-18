@@ -3020,21 +3020,21 @@
       "name": "Iron Guardian",
       "group": "Gota Reborn",
       "pose": "A_TPose",
-      "skin": 17,
+      "skin": 1,
       "hairColor": "Chestnut",
       "pupilColor": "Amber",
       "parts": [
         {
           "category": "Eyes",
-          "item": "14 Angular"
-        },
-        {
-          "category": "Mouth",
-          "item": "03 Neutral"
+          "item": "16 Determined"
         },
         {
           "category": "Brow",
-          "item": "08 Stern"
+          "item": "Iron Guardian stern"
+        },
+        {
+          "category": "Mouth",
+          "item": "Iron Guardian grin"
         },
         {
           "category": "Body",
@@ -3070,27 +3070,27 @@
         },
         {
           "category": "Headgear",
-          "item": "Gota Berserker gold crest"
+          "item": "None"
         },
         {
           "category": "Chest",
-          "item": "Gota Death Knight cuirass and cape"
+          "item": "Iron Guardian furnace"
         },
         {
           "category": "Back",
-          "item": "None"
+          "item": "Iron Guardian flues"
         },
         {
           "category": "Hand",
-          "item": "None"
+          "item": "Iron Guardian bell and wraps"
         },
         {
           "category": "Leg",
-          "item": "Vanguard Knight legs"
+          "item": "Iron Guardian breeches"
         },
         {
           "category": "Foot",
-          "item": "Vanguard Knight boots"
+          "item": "Iron Guardian clogs"
         },
         {
           "category": "Left hand",
@@ -3106,7 +3106,7 @@
         },
         {
           "category": "Belt",
-          "item": "Gota Berserker hexagon belt"
+          "item": "Iron Guardian smith apron"
         },
         {
           "category": "Suspenders",
@@ -3119,51 +3119,19 @@
       "group": "Gota Reborn",
       "skin": 13,
       "hairColor": "Jet black",
-      "pupilColor": "Green",
+      "pupilColor": "Chartreuse",
       "parts": [
         {
           "category": "Eyes",
-          "item": "14 Angular"
-        },
-        {
-          "category": "Brow",
-          "item": "02 Confident"
+          "item": "Monster 05 Viper"
         },
         {
           "category": "Mouth",
-          "item": "03 Neutral"
+          "item": "06 Tense"
         },
         {
-          "category": "Nose",
-          "item": "Tiny"
-        },
-        {
-          "category": "Ears",
-          "item": "Round"
-        },
-        {
-          "category": "Hair",
-          "item": "None"
-        },
-        {
-          "category": "Foot",
-          "item": "Gota Demon Hunter boots"
-        },
-        {
-          "category": "Leg",
-          "item": "Gota Demon Hunter leggings"
-        },
-        {
-          "category": "Belt",
-          "item": "Gota Druid Warden hexagon belt"
-        },
-        {
-          "category": "Chest",
-          "item": "Gota Demon Hunter harness"
-        },
-        {
-          "category": "Headgear",
-          "item": "Ranger fitted hood"
+          "category": "Brow",
+          "item": "13 Slit"
         },
         {
           "category": "Body",
@@ -3172,6 +3140,18 @@
         {
           "category": "Face",
           "item": "Base"
+        },
+        {
+          "category": "Nose",
+          "item": "Tiny"
+        },
+        {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "Venom Archer firetip locks"
         },
         {
           "category": "Beard",
@@ -3186,12 +3166,28 @@
           "item": "None"
         },
         {
+          "category": "Headgear",
+          "item": "None"
+        },
+        {
+          "category": "Chest",
+          "item": "Venom Archer sleeveless tunic"
+        },
+        {
           "category": "Back",
-          "item": "Ranger light quiver"
+          "item": "Venom Archer barbed scales"
         },
         {
           "category": "Hand",
-          "item": "None"
+          "item": "Venom Archer wrist guards"
+        },
+        {
+          "category": "Leg",
+          "item": "Venom Archer spiral tights"
+        },
+        {
+          "category": "Foot",
+          "item": "Venom Archer climbing boots"
         },
         {
           "category": "Left hand",
@@ -3204,6 +3200,10 @@
         {
           "category": "Jacket",
           "item": "None"
+        },
+        {
+          "category": "Belt",
+          "item": "Venom Archer dart belt"
         },
         {
           "category": "Suspenders",
@@ -3221,24 +3221,16 @@
       "pupilColor": "Blue",
       "parts": [
         {
-          "category": "Hair",
-          "item": "Zeus hair"
-        },
-        {
           "category": "Eyes",
-          "item": "01 Bright"
+          "item": "07 Simple"
         },
         {
           "category": "Mouth",
-          "item": "03 Neutral"
+          "item": "10 Laugh"
         },
         {
           "category": "Brow",
-          "item": "01 Soft arch"
-        },
-        {
-          "category": "Ears",
-          "item": "Round"
+          "item": "11 Bushy"
         },
         {
           "category": "Body",
@@ -3253,8 +3245,16 @@
           "item": "Tiny"
         },
         {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "Stormcaller cloud curls"
+        },
+        {
           "category": "Beard",
-          "item": "Zeus beard"
+          "item": "Stormcaller laughing beard"
         },
         {
           "category": "Earring",
@@ -3266,27 +3266,27 @@
         },
         {
           "category": "Headgear",
-          "item": "Zeus laurel crown"
+          "item": "None"
         },
         {
           "category": "Chest",
-          "item": "Gota Arcanist violet robe"
+          "item": "Stormcaller storm jacket"
         },
         {
           "category": "Back",
-          "item": "None"
+          "item": "Stormcaller thunder drums"
         },
         {
           "category": "Hand",
-          "item": "None"
+          "item": "Stormcaller conductor cuffs"
         },
         {
           "category": "Leg",
-          "item": "Gota Arcanist leggings"
+          "item": "Stormcaller cloud trousers"
         },
         {
           "category": "Foot",
-          "item": "Gota Arcanist boots"
+          "item": "Stormcaller lightning shoes"
         },
         {
           "category": "Left hand",
@@ -3302,7 +3302,7 @@
         },
         {
           "category": "Belt",
-          "item": "Zeus belt"
+          "item": "Stormcaller knotted rope"
         },
         {
           "category": "Suspenders",
@@ -3314,21 +3314,17 @@
       "name": "Frost Warden",
       "group": "Gota Reborn",
       "pose": "A_TPose",
-      "skin": 20,
-      "hairColor": "White",
+      "skin": 16,
+      "hairColor": "Silver",
       "pupilColor": "Blue",
       "parts": [
         {
-          "category": "Hair",
-          "item": "12 Wolf cut"
-        },
-        {
           "category": "Eyes",
-          "item": "04 Calm"
+          "item": "09 Soft"
         },
         {
           "category": "Mouth",
-          "item": "03 Neutral"
+          "item": "01 Relaxed smile"
         },
         {
           "category": "Brow",
@@ -3351,6 +3347,10 @@
           "item": "None"
         },
         {
+          "category": "Hair",
+          "item": "Frost Warden swept snow bob"
+        },
+        {
           "category": "Beard",
           "item": "None"
         },
@@ -3364,27 +3364,27 @@
         },
         {
           "category": "Headgear",
-          "item": "Gota Arcanist circlet"
+          "item": "None"
         },
         {
           "category": "Chest",
-          "item": "Gota Lich ivory edged robe"
+          "item": "Frost Warden snowdrop tunic"
         },
         {
           "category": "Back",
-          "item": "None"
+          "item": "Frost Warden Winterwell"
         },
         {
           "category": "Hand",
-          "item": "None"
+          "item": "Frost Warden coral cuffs"
         },
         {
           "category": "Leg",
-          "item": "Gota Lich trousers"
+          "item": "Frost Warden wool leggings"
         },
         {
           "category": "Foot",
-          "item": "Gota Lich boots"
+          "item": "Frost Warden snowdrop boots"
         },
         {
           "category": "Left hand",
@@ -3400,7 +3400,7 @@
         },
         {
           "category": "Belt",
-          "item": "Gota Arcanist amethyst belt"
+          "item": "Frost Warden petal overskirt"
         },
         {
           "category": "Suspenders",
@@ -3412,8 +3412,8 @@
       "name": "Hexcaster",
       "group": "Gota Reborn",
       "pose": "A_TPose",
-      "skin": 20,
-      "hairColor": "Soft black",
+      "skin": 17,
+      "hairColor": "Violet",
       "pupilColor": "Green",
       "parts": [
         {
@@ -3422,23 +3422,11 @@
         },
         {
           "category": "Mouth",
-          "item": "03 Neutral"
+          "item": "16 Sly grin"
         },
         {
           "category": "Brow",
-          "item": "10 Mischievous"
-        },
-        {
-          "category": "Hair",
-          "item": "None"
-        },
-        {
-          "category": "Beard",
-          "item": "None"
-        },
-        {
-          "category": "Ears",
-          "item": "None"
+          "item": "14 Cocky"
         },
         {
           "category": "Body",
@@ -3453,6 +3441,18 @@
           "item": "Tiny"
         },
         {
+          "category": "Ears",
+          "item": "None"
+        },
+        {
+          "category": "Hair",
+          "item": "Hexcaster swept hair"
+        },
+        {
+          "category": "Beard",
+          "item": "None"
+        },
+        {
           "category": "Earring",
           "item": "None"
         },
@@ -3462,27 +3462,27 @@
         },
         {
           "category": "Headgear",
-          "item": "Gnome pointed"
+          "item": "Hexcaster fox mask"
         },
         {
           "category": "Chest",
-          "item": "Gota Warlock robe"
+          "item": "Hexcaster doublet"
         },
         {
           "category": "Back",
-          "item": "None"
+          "item": "Hexcaster fan ruff"
         },
         {
           "category": "Hand",
-          "item": "None"
+          "item": "Hexcaster silk gloves"
         },
         {
           "category": "Leg",
-          "item": "Gota Warlock trousers"
+          "item": "Hexcaster harlequin breeches"
         },
         {
           "category": "Foot",
-          "item": "Gota Warlock boots"
+          "item": "Hexcaster stage slippers"
         },
         {
           "category": "Left hand",
@@ -3498,14 +3498,13 @@
         },
         {
           "category": "Belt",
-          "item": "Gota Lich diamond belt"
+          "item": "Hexcaster swallowtails"
         },
         {
           "category": "Suspenders",
           "item": "None"
         }
-      ],
-      "hatColor": "Purple"
+      ]
     }
   ],
   "defaultAnimation": "Walk_Loop",
