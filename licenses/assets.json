@@ -703,9 +703,31 @@
       "origin": "Original text-only project generation on 2026-12-18",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/frost_warden_provenance.md"
+    },
+    "hexcaster-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Hexcaster original ability artwork",
+      "origin": "Original text-only project generation on 2026-12-18",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/hexcaster_provenance.md"
     }
   },
   "files": [
+    {
+      "path": "abilities/aether_leech.md",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "8730bd3a341232d3413dab862f44a55e0aa82e5841353765ffd472e09a91a52f",
+      "bytes": 323
+    },
+    {
+      "path": "abilities/aether_leech.png",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "b4cddbce2485c6ebf899b96451983d9177a74bc6c45fb4ee65aaf786b7f79147",
+      "bytes": 40780
+    },
     {
       "path": "abilities/aether_siphon.md",
       "license": "CC0-1.0",
@@ -992,6 +1014,20 @@
       "source": "project",
       "sha256": "b2615204f8260fa27399bac4c35ea8b37f5f1f40fff6c005e3d9c7814ae98be1",
       "bytes": 34215
+    },
+    {
+      "path": "abilities/critter_curse.md",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "277cc6a37ad509559bffcb191941c2548e8e7f3d5ab017f89ace7979882aa7a6",
+      "bytes": 328
+    },
+    {
+      "path": "abilities/critter_curse.png",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "61e226f5aac9e9552090552ec06f28c8654a1a6384bd6835b42e53aa6f990aac",
+      "bytes": 39538
     },
     {
       "path": "abilities/crystal_crown.md",
@@ -1454,6 +1490,13 @@
       "source": "project",
       "sha256": "bdf1cd12978ac261dc3a960d7b29cedd7fe1152141fffb5fc82720e6e3a9a9f4",
       "bytes": 28234
+    },
+    {
+      "path": "abilities/hexcaster_provenance.md",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "81a2b864486614e2246e42e16bd0d0beb2d872040b4b18c941b3623f176ac538",
+      "bytes": 1349
     },
     {
       "path": "abilities/hush_bell.md",
@@ -2058,6 +2101,20 @@
       "bytes": 30592
     },
     {
+      "path": "abilities/riftspikes.md",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "560555b8c1bd1110e0f2a7501eb908020da72ca404029268fd8822699944c9cc",
+      "bytes": 291
+    },
+    {
+      "path": "abilities/riftspikes.png",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "d0605ee3d665ca58603a3a04594d986f2da83432f23c0da931dcdedec1be1489",
+      "bytes": 39340
+    },
+    {
       "path": "abilities/riftwake.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2336,6 +2393,20 @@
       "source": "gota-reborn-colored-abilities",
       "sha256": "b326b7f899401dd073f46dde296df1babcf897a25bd6730b090c17ec840c496c",
       "bytes": 38257
+    },
+    {
+      "path": "abilities/soul_rupture.md",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "dc13d31f4fa6c5ae9317175b672aff011c35dae8e19d4e2bdfcda7be85792d68",
+      "bytes": 308
+    },
+    {
+      "path": "abilities/soul_rupture.png",
+      "license": "CC0-1.0",
+      "source": "hexcaster-abilities",
+      "sha256": "64d21f8a02a2bc5dcbb05e4ccab5474512850c012f79ed897369b4887272a9c1",
+      "bytes": 40336
     },
     {
       "path": "abilities/spellglass_mirror.md",
