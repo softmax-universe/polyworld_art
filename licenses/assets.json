@@ -639,6 +639,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/grove_sentinel_provenance.md"
+    },
+    "veilbinder-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Veilbinder colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/veilbinder_provenance.md"
     }
   },
   "files": [
@@ -1441,6 +1449,20 @@
       "bytes": 34432
     },
     {
+      "path": "abilities/last_ember.md",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "04fb47ea7c1b943f752935b63d0c113eb7ebc678af401a90a04e2e355c3f6147",
+      "bytes": 267
+    },
+    {
+      "path": "abilities/last_ember.png",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "f603281d7fbbc405073d90996417ea768f06406f849e7b0fb41f0f39d60ba389",
+      "bytes": 37352
+    },
+    {
       "path": "abilities/lightning_storm.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1523,6 +1545,20 @@
       "source": "project",
       "sha256": "026b6fd6a81f0f97e0fe20eccf9c072df654ae036673a3d79538d505c82e4d0b",
       "bytes": 21098
+    },
+    {
+      "path": "abilities/mending_cascade.md",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "45cca208bb676cd440894daabcc6c63e02faf3d55def84e6f88a775caba8869f",
+      "bytes": 270
+    },
+    {
+      "path": "abilities/mending_cascade.png",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "a4997ed2ac95487fa1bfb1ef6cfc6607524ae568c6d6e407551707e6e9b033e7",
+      "bytes": 42731
     },
     {
       "path": "abilities/meteor_strike.md",
@@ -2281,6 +2317,20 @@
       "bytes": 39452
     },
     {
+      "path": "abilities/twilight_loom.md",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "4b8f01272d087afd9c514cc7620627b24ce7132f5f394744d023f7cf581083b0",
+      "bytes": 304
+    },
+    {
+      "path": "abilities/twilight_loom.png",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "2f3e7521cc332d14f2b09f51dc3a3df67879689826233f911c0fa894ae7319b4",
+      "bytes": 44095
+    },
+    {
       "path": "abilities/twinwell_seal.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2309,6 +2359,13 @@
       "bytes": 39185
     },
     {
+      "path": "abilities/veilbinder_provenance.md",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "2854153cd4e1325df6610a1d545cf779d5154d193e9fdb5dd62788981de0ed3e",
+      "bytes": 1338
+    },
+    {
       "path": "abilities/venom_dagger.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2321,6 +2378,20 @@
       "source": "project",
       "sha256": "c3562f3e4e58f6471b8c3bc34a5db5dca65e2300505253da7fa5332dfdbe1097",
       "bytes": 27033
+    },
+    {
+      "path": "abilities/venom_thread.md",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "c6aa04fab9ea13b78ee1acd24cddf7a6751b1636241e08a71aa73e376c7af8db",
+      "bytes": 249
+    },
+    {
+      "path": "abilities/venom_thread.png",
+      "license": "CC0-1.0",
+      "source": "veilbinder-abilities",
+      "sha256": "58c397a31036a6f5ff5f4d48f456c3c040f0bccf3a9df5cb0e94f3c7644646f2",
+      "bytes": 38578
     },
     {
       "path": "abilities/verdant_arrow.md",
