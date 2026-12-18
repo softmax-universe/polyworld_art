@@ -655,6 +655,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/nightveil_provenance.md"
+    },
+    "reborn-items": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Reborn shop item paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "25 original square paintings resized to 128x128 RGBA.",
+      "notice": "items/reborn_shop_provenance.md"
     }
   },
   "files": [
@@ -15303,6 +15311,20 @@
       "bytes": 27251
     },
     {
+      "path": "items/briar_crown.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "d254d8d28a33a59d00c0f71baaeff9b430d893f69b41317a57778d6c0566ca70",
+      "bytes": 189
+    },
+    {
+      "path": "items/briar_crown.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "d63e345e1412c7a08660ec906a0cd9fef8effeab5a2e44dfb6ed37b7789f62fb",
+      "bytes": 40749
+    },
+    {
       "path": "items/briar_ruby_ring.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15329,6 +15351,20 @@
       "source": "project",
       "sha256": "dde3484d2292804c403ed67214fb7153cabf29548afe8c024c51ec80e3957f59",
       "bytes": 26240
+    },
+    {
+      "path": "items/bud_band.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "6383c58563bf9d4e17c7b21bd7458c7bd723ebd4270c8872cae460177f38bfc7",
+      "bytes": 171
+    },
+    {
+      "path": "items/bud_band.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "416e97b37eec8748f40706ac3b7bd197963b402871f51270275778d4746043fc",
+      "bytes": 33510
     },
     {
       "path": "items/cinder_smoke_bomb.md",
@@ -15387,6 +15423,20 @@
       "bytes": 27653
     },
     {
+      "path": "items/copperweave.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "3e83fee9e17ff581402e283253e8562639069191ec5574a62819d91eb755d94d",
+      "bytes": 168
+    },
+    {
+      "path": "items/copperweave.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "49b8140473292138378eedd7248953edae0e57401d43174198b4d0bf061d1561",
+      "bytes": 45196
+    },
+    {
       "path": "items/crimson_dagger.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15401,6 +15451,34 @@
       "bytes": 19119
     },
     {
+      "path": "items/dawn_vessel.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "409adab659fb47bf387dfd1ab233c404d69c2c24adc5a34905a51c12e2689c3a",
+      "bytes": 172
+    },
+    {
+      "path": "items/dawn_vessel.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "84563415bb9796852091480a20869e57a98a2d5f9913f99106bcaefdaed15059",
+      "bytes": 40620
+    },
+    {
+      "path": "items/deepglass.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "31e6bed820b146d406e63be8402992c8e131d2d32d28cf288be02f8d9bb3316d",
+      "bytes": 186
+    },
+    {
+      "path": "items/deepglass.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "67e01098df203d2ffc436cd5819f36a36631c02dd5e0ed1e8bd824ad38989afe",
+      "bytes": 37251
+    },
+    {
       "path": "items/deepvein_pickaxe.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15413,6 +15491,20 @@
       "source": "project",
       "sha256": "bc803ff8f04d7f585e5517195411c913599ac0499ba5866166b963f4288e95d4",
       "bytes": 22737
+    },
+    {
+      "path": "items/dew_balm.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "30c812cf2e5761b4f57e3138a2114737660166cbbbc3ec99895ddb6c13c987c9",
+      "bytes": 183
+    },
+    {
+      "path": "items/dew_balm.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "740bd584439ee5389d9fcb681b5c57480a7bff04ca5edfd2abacf498ae7c61d1",
+      "bytes": 41447
     },
     {
       "path": "items/diamond_link_bracelet.md",
@@ -15485,6 +15577,20 @@
       "bytes": 26801
     },
     {
+      "path": "items/ember_sash.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "335c3bcaffdd222b09d532ce919a254f73b50f6ed5fe0f328b6c59eb286ee2f2",
+      "bytes": 159
+    },
+    {
+      "path": "items/ember_sash.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "de52ae12889cae513874bc9c2955e1774cc27f3461c3ea9cf76600b780fd3969",
+      "bytes": 38290
+    },
+    {
       "path": "items/emberheart_rubies.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15541,6 +15647,20 @@
       "bytes": 23393
     },
     {
+      "path": "items/everflame.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "f45b1d7d2a7e6078bc5570ec36d8354f0d252fd61fdec803378174ef88a27f45",
+      "bytes": 170
+    },
+    {
+      "path": "items/everflame.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "0f25ad9ebd8cb5063c8f3e38499cb55c29576b5ff8c9f41ad6e80dd6294d12b5",
+      "bytes": 38758
+    },
+    {
       "path": "items/farwatch_spyglass.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15583,6 +15703,20 @@
       "bytes": 24339
     },
     {
+      "path": "items/frenzy_wheel.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "536b1f9eb1a3cb811dbca8d29f66092c08f30878418ac3d4aa0537022d17ba68",
+      "bytes": 190
+    },
+    {
+      "path": "items/frenzy_wheel.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "412e56febdd00f7af092baf369beaa96e5a12c039a61d7243761666ccc5a9700",
+      "bytes": 39361
+    },
+    {
       "path": "items/frostpoint_diamond_ring.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15595,6 +15729,20 @@
       "source": "project",
       "sha256": "4f4032ad94419d5b458291835f6a59e49d84c5ed94c4611abc4f6e34154ffa19",
       "bytes": 23594
+    },
+    {
+      "path": "items/gale_spurs.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "33c50476e75bb022457ba1102db05d550b1d6a866b6881e93d88cf3c817cc6bc",
+      "bytes": 194
+    },
+    {
+      "path": "items/gale_spurs.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "e975b47b04a1ff4aa376305a4548403ed02dd13f14837df6d12e2dad8f19c835",
+      "bytes": 40221
     },
     {
       "path": "items/gemfall_necklace.md",
@@ -15639,6 +15787,20 @@
       "bytes": 23841
     },
     {
+      "path": "items/glacier_shell.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "914d8d2d357442f54d452cebe173cbc26efff0d0814be892ce359f70de34b507",
+      "bytes": 182
+    },
+    {
+      "path": "items/glacier_shell.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "2311b5f1dd450b8a4236312ff70421b3c07da3c4c82a8eb1c6c3e73031a96c09",
+      "bytes": 43417
+    },
+    {
       "path": "items/glassweave_bracers.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15681,6 +15843,34 @@
       "bytes": 256818
     },
     {
+      "path": "items/heartfruit.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "928e7217eeb5fdb6980e67ef75e46a23f80cf824d7f0ea2938fdd6d99063b19b",
+      "bytes": 185
+    },
+    {
+      "path": "items/heartfruit.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "fec649f3f4966c7a38b847590fff7446131957c3812eb680f71fea1ffb46deb8",
+      "bytes": 35116
+    },
+    {
+      "path": "items/hearth_map.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "e0a4ad0601c7b8d70bac35576acb6e63d5e8873a9c5120ca94860b62e4cdcea9",
+      "bytes": 189
+    },
+    {
+      "path": "items/hearth_map.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "35fa5e2591fc1d7dadc24840c1b07868a5c8b4dd8ba619ed19d96e965288e057",
+      "bytes": 39211
+    },
+    {
       "path": "items/hearthamber_band.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15707,6 +15897,20 @@
       "source": "project",
       "sha256": "30c3eb5fa5765a8e12e8ce43a6c1bcaf36f8bfd96cce7c3ce538ceefa0b2bd43",
       "bytes": 20940
+    },
+    {
+      "path": "items/inkwing.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "9aeb5d896fc365990cd79f67b5db20730ddc4f7512c9dc39a65f746461568509",
+      "bytes": 173
+    },
+    {
+      "path": "items/inkwing.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "2dec855a66b5db017e1bb04b73649a40eed55e8bfda20515069330c5d5d37b05",
+      "bytes": 39285
     },
     {
       "path": "items/ironbark_pauldrons.md",
@@ -15749,6 +15953,20 @@
       "source": "project",
       "sha256": "f9b30adeb478dd00050e711b68cc6efbb1da04da6b50a86062b9f41e4bd14028",
       "bytes": 22580
+    },
+    {
+      "path": "items/leafstep.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "06d88514aebf777219b273741652b35f70328dbb18c20ab715309dc6cb19efa7",
+      "bytes": 181
+    },
+    {
+      "path": "items/leafstep.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "56b3bfe10238777a9164e322df5481e8d4b030aba6a70f9860624c65b7d8355b",
+      "bytes": 39515
     },
     {
       "path": "items/leather_gauntlets.md",
@@ -15863,6 +16081,20 @@
       "bytes": 29192
     },
     {
+      "path": "items/mist_phial.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "2df8227f8148c72aefe25772e9f6e7951b95e4cc7b006886739ce2a0ca94aa22",
+      "bytes": 185
+    },
+    {
+      "path": "items/mist_phial.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "37232c64c000a3cffaced6c41557bf81c01d93ee4215536bd2d04b702ea57157",
+      "bytes": 36606
+    },
+    {
       "path": "items/mooncap_mushroom.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15919,6 +16151,20 @@
       "bytes": 28145
     },
     {
+      "path": "items/moonwell_urn.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "305513b319314dee5fd5d425473fe234d18da09ff860f00bdf051e280d9bc8db",
+      "bytes": 184
+    },
+    {
+      "path": "items/moonwell_urn.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "0ab995a92f06ffbedc011b3d3c9c8fedb06c2cb0dcfd81e9dd67b4a8ccd92527",
+      "bytes": 41052
+    },
+    {
       "path": "items/mosscrest_signet.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -15961,6 +16207,20 @@
       "bytes": 25918
     },
     {
+      "path": "items/orchard_seal.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "41d763b34fdc9635ef0f62fe882db0bf97e28e3758be17f130ac7dc3417c78fb",
+      "bytes": 193
+    },
+    {
+      "path": "items/orchard_seal.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "59604de7ce3f50f7d0b6081b0a153a1fcf98f7d41c4dfbfeff88c01dca56f3ef",
+      "bytes": 39002
+    },
+    {
       "path": "items/poison_potion.md",
       "license": "CC0-1.0",
       "source": "gotaPotionColors",
@@ -15987,6 +16247,20 @@
       "source": "project",
       "sha256": "9d25a15e2f34499bee86f6372d6fcf7d526a5632afd5d67c6a0c22acb2a91b0e",
       "bytes": 27799
+    },
+    {
+      "path": "items/prism_striders.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "b93e264ced5eb9a6c7969f62e476d6a3e35824842526b87b3ea179bc0fc3aaa6",
+      "bytes": 212
+    },
+    {
+      "path": "items/prism_striders.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "0703d88d746035b9172d7e86bd96bc027ffa552660f128a5fb73b255c1f4b23f",
+      "bytes": 38786
     },
     {
       "path": "items/rallying_horn.md",
@@ -16029,6 +16303,27 @@
       "source": "project",
       "sha256": "c62ca9b0c23436f2a559af6a56efad643d44c3c290748f9e45334158368bfda7",
       "bytes": 20606
+    },
+    {
+      "path": "items/reborn_shop_provenance.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "bdbf6928e989d5e56aacab4c0c3e6d040cb216f27fce206f218b0140d4a1b665",
+      "bytes": 2977
+    },
+    {
+      "path": "items/rift_cleaver.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "8474ca37999aebe2b4ab35ae38561368624d7cec962821e8832cc8c47deca504",
+      "bytes": 199
+    },
+    {
+      "path": "items/rift_cleaver.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "fec77cd7c106a843b4840dc103fb9bae417d80ed95c554613d1861c3080bd259",
+      "bytes": 36139
     },
     {
       "path": "items/river_treads.md",
@@ -16185,6 +16480,34 @@
       "bytes": 26791
     },
     {
+      "path": "items/spark_grip.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "201d88a5c2b2c2c4ff6706cb29aa8cb50dc03956007013cafa546e208169e017",
+      "bytes": 199
+    },
+    {
+      "path": "items/spark_grip.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "84815e5de3cf22ce99f1efeb43426ca1d58a68bd5a732e406dad6e3eb8e88c6e",
+      "bytes": 39788
+    },
+    {
+      "path": "items/star_crucible.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "6e0d34ca88a029f4a57a35abd69f37948c7450866a1be8a2a1e40d06603f28d3",
+      "bytes": 197
+    },
+    {
+      "path": "items/star_crucible.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "2b55fdbae8977df2120619f0e438116839bcabea153cdbc9fe8815c0eeefb143",
+      "bytes": 41332
+    },
+    {
       "path": "items/star_iron_ore.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -16281,6 +16604,20 @@
       "source": "project",
       "sha256": "c75213e50e37c6fd9cccd65d49d343340cd6a468f5c16fcab1ec8964230df574",
       "bytes": 26887
+    },
+    {
+      "path": "items/sun_sprig.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "6750c9af7476961547b0f81fb4a5de47ea82d4bb34b438a314a10ea7fa0d14b6",
+      "bytes": 176
+    },
+    {
+      "path": "items/sun_sprig.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "f44753f645971d4aaabad15bf0f521aa543ec0951b4ac0395321dfcb785698fe",
+      "bytes": 35961
     },
     {
       "path": "items/sunburst_bolts.md",
@@ -16395,6 +16732,20 @@
       "bytes": 21604
     },
     {
+      "path": "items/tidewalkers.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "4a178dbb5d66c096f4bef4eff8e36969d39e91aedab321ab42232adbedafc985",
+      "bytes": 200
+    },
+    {
+      "path": "items/tidewalkers.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "5dcb17fe1c58ce7dc414629e6a3baeef53946c815d162ad02634aaa15dda79da",
+      "bytes": 42997
+    },
+    {
       "path": "items/topaz_sun_hairpin.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -16421,6 +16772,20 @@
       "source": "project",
       "sha256": "cfc8bb89277cbd44f5750368dea0cc1e721ac59d50e94fdbb043f25448d909dc",
       "bytes": 24260
+    },
+    {
+      "path": "items/twin_fangs.md",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "fe58ca1a907fb475ce8a97f8ca718d23ced1f8c5ba791fe9775df7779501a308",
+      "bytes": 179
+    },
+    {
+      "path": "items/twin_fangs.png",
+      "license": "CC0-1.0",
+      "source": "reborn-items",
+      "sha256": "be1a09db50eee4a7c47145e54ad84021190a5581a5ad3940ff38e6af8e0b3e11",
+      "bytes": 38515
     },
     {
       "path": "items/twinflame_whetstone.md",
