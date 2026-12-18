@@ -623,6 +623,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four separate illustrations resized to complete 128x128 RGBA paintings.",
       "notice": "abilities/ironbolt_provenance.md"
+    },
+    "cinderweaver-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Cinderweaver colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/cinderweaver_provenance.md"
     }
   },
   "files": [
@@ -823,6 +831,13 @@
       "bytes": 38141
     },
     {
+      "path": "abilities/cinderweaver_provenance.md",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "1d511acf6868231625f5ca28aa8cf7a3d45ef1bf3c5d5f4b0d98bd9b5b81b129",
+      "bytes": 1296
+    },
+    {
       "path": "abilities/clockwork_charge.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -998,6 +1013,20 @@
       "bytes": 34385
     },
     {
+      "path": "abilities/emberwake.md",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "4beda885e1392e482ee0d9becb470d0aa4bd0f5943367f164fb2f8e2e04217c3",
+      "bytes": 242
+    },
+    {
+      "path": "abilities/emberwake.png",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "2c56711efe39f304f8085bc82a20ce8b54be3f8995cab7924727a2a7ebb8a85d",
+      "bytes": 36994
+    },
+    {
       "path": "abilities/farwatch.md",
       "license": "CC0-1.0",
       "source": "ironbolt-abilities",
@@ -1066,6 +1095,20 @@
       "source": "project",
       "sha256": "f120bd109087cc47bafd093c4eaae1a8a88d65b82fb6bad4f25e12492929af9e",
       "bytes": 28011
+    },
+    {
+      "path": "abilities/flare_pillar.md",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "d61f8360262b7945f302b38c627f62a944d2c03b85b60d422bf014bb203a2c3d",
+      "bytes": 254
+    },
+    {
+      "path": "abilities/flare_pillar.png",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "488e3c70f5bc5ae629d5fafd6a464275d4b0a11457e15121c003518b59681723",
+      "bytes": 40253
     },
     {
       "path": "abilities/frost_lance.md",
@@ -1325,6 +1368,20 @@
       "source": "ironbolt-abilities",
       "sha256": "9d4020bbc1fcf4d9cb299aaa304a107844d083f5c5dceca3cbad3937cf77ce32",
       "bytes": 1182
+    },
+    {
+      "path": "abilities/kindled_tempo.md",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "7d72d450a7f7bebc8a9ec2a45d69824581f739a7f3dc5ac4659555062f80d50e",
+      "bytes": 271
+    },
+    {
+      "path": "abilities/kindled_tempo.png",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "4fcad2950314639a1e521d4027b81855d8ac94a1629f5cf7e063eb445b17057d",
+      "bytes": 39143
     },
     {
       "path": "abilities/kindred_wisps.md",
@@ -2011,6 +2068,20 @@
       "source": "project",
       "sha256": "bbfb0a7bbc344594c3fad330da3c1cfedd793a5fa7c5a77d957f2b92a3ec558a",
       "bytes": 35811
+    },
+    {
+      "path": "abilities/sunfire_lance.md",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "cd41ae568f6348bda2c7e5415516a1af2f3f85b5bc95a2e7ee7ac9830add661c",
+      "bytes": 261
+    },
+    {
+      "path": "abilities/sunfire_lance.png",
+      "license": "CC0-1.0",
+      "source": "cinderweaver-abilities",
+      "sha256": "18690437ce19ea682d81ce9c0db802eb75ec0931a3803ae6a53ddaa36a99fe0e",
+      "bytes": 41449
     },
     {
       "path": "abilities/sureflight_chorus.md",
