@@ -591,6 +591,14 @@
       "origin": "Generated with GPT Image for the Cards and Casters Decks screen and multiplayer menus in November and December 2026; the owner confirmed the origin on 2026-12-11.",
       "changes": "Moved unchanged from Polyworld games/cac/assets/menu.",
       "notice": "LICENSE"
+    },
+    "gota-reborn-knight-icons": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Stormbound Knight original ability icons",
+      "origin": "Original project-generated artwork, 2026-12-17; no external image inputs.",
+      "changes": "Generated individually, converted to grayscale, resized to 128x128 RGBA and centered with Polyworld icon tools.",
+      "notice": "abilities/stormbound_knight_provenance.md"
     }
   },
   "files": [
@@ -1505,6 +1513,20 @@
       "bytes": 33223
     },
     {
+      "path": "abilities/rallying_cry.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "46334e09e565270239845e948652367561fc825735c498aafacecbbafa1582d3",
+      "bytes": 191
+    },
+    {
+      "path": "abilities/rallying_cry.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "8d5f504caf2a055501e44ea0ded8188637439ecd05e2f64730a34cbe9637eeaa",
+      "bytes": 9086
+    },
+    {
       "path": "abilities/ranger_bow.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1799,6 +1821,13 @@
       "bytes": 34563
     },
     {
+      "path": "abilities/stormbound_knight_provenance.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "29ef985dd3ac581bf779fce69471ea557689feecd83bc54d2466b4a3a7d405e6",
+      "bytes": 1794
+    },
+    {
       "path": "abilities/sun_orb.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1825,6 +1854,20 @@
       "source": "project",
       "sha256": "bbfb0a7bbc344594c3fad330da3c1cfedd793a5fa7c5a77d957f2b92a3ec558a",
       "bytes": 35811
+    },
+    {
+      "path": "abilities/sweeping_edge.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "ac1a4b1fc61b0463e47527fc99e6748f65f298be2db53cc5824b8cbc683a2464",
+      "bytes": 193
+    },
+    {
+      "path": "abilities/sweeping_edge.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "534ba84ee6c4577ed088e7369e5e8839bc6dba735e0bccba7e075e1a97d8024c",
+      "bytes": 9424
     },
     {
       "path": "abilities/sword_attack.md",
@@ -1855,6 +1898,20 @@
       "bytes": 32349
     },
     {
+      "path": "abilities/thunderbrand.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "3c3d1fda3bd569585f5721c67be1152b25958a8015acf49d6e5dce8102f5087d",
+      "bytes": 223
+    },
+    {
+      "path": "abilities/thunderbrand.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "bde12c7667c4b7d95c214af51735146a0fcfc22a31cee187132b0371eee41039",
+      "bytes": 8109
+    },
+    {
       "path": "abilities/thundercloud.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1881,6 +1938,20 @@
       "source": "project",
       "sha256": "1b7db1a524362aa3660f54e3afff4e99874124130a3cca15c8639c7c01a0eee7",
       "bytes": 34610
+    },
+    {
+      "path": "abilities/titans_might.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "0262efed811a3b64577f9839e66b5c6d91807c9f3eef738fc435d6c55664ba6a",
+      "bytes": 203
+    },
+    {
+      "path": "abilities/titans_might.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-knight-icons",
+      "sha256": "0cf325829f4c7e1ef4ed20046ff9f55797cb0689a820e93ac8fd481981750cc4",
+      "bytes": 10471
     },
     {
       "path": "abilities/trail_compass.md",
