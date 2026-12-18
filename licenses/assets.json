@@ -711,6 +711,14 @@
       "origin": "Original text-only project generation on 2026-12-18",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/hexcaster_provenance.md"
+    },
+    "gotaRebornKitbash": {
+      "license": "CC0-1.0",
+      "creator": "Softmax / Polyworld contributors",
+      "title": "Five GotA Reborn existing-part hero assemblies and portraits",
+      "origin": "characters/chargen/source/gota/reborn_kitbash/README.md",
+      "changes": "Recombined existing project-generated rigged parts and palettes into five presets; rendered portraits using the Polyworld toon renderer. No external artwork or new geometry.",
+      "notice": "LICENSE"
     }
   },
   "files": [
@@ -8522,9 +8530,9 @@
     {
       "path": "characters/chargen/manifest.json",
       "license": "CC0-1.0",
-      "source": "project",
-      "sha256": "145d361a4c9f75c5377e0c4365065aebdc3f5c2d0a9322d6c7ab7ff34bdc855f",
-      "bytes": 65817
+      "source": "gotaRebornKitbash",
+      "sha256": "ee28b71055398546787c85b9741433a5639e66ced7115f164b6c50cbfb1817b4",
+      "bytes": 76016
     },
     {
       "path": "characters/chargen/mouths/01_relaxed_smile.glb",
@@ -9311,6 +9319,27 @@
       "bytes": 275934
     },
     {
+      "path": "characters/chargen/portraits/frost_warden.profile.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornKitbash",
+      "sha256": "a1cefce2296cd0f17cb5d3efbcfaf04997136eeb3abf26df9111cfb671ecd75d",
+      "bytes": 35447
+    },
+    {
+      "path": "characters/chargen/portraits/hexcaster.profile.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornKitbash",
+      "sha256": "367b95f9ed540a4ba66b825869fc65a7ceddc571032047b0d0bd786844e7e9dd",
+      "bytes": 22062
+    },
+    {
+      "path": "characters/chargen/portraits/iron_guardian.profile.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornKitbash",
+      "sha256": "067a19be938b373afe9c570cd8ec6987c7bb415d52b20a3d312fe4998fe276ea",
+      "bytes": 30806
+    },
+    {
       "path": "characters/chargen/portraits/lich.profile.png",
       "license": "CC0-1.0",
       "source": "project",
@@ -9451,11 +9480,25 @@
       "bytes": 260898
     },
     {
+      "path": "characters/chargen/portraits/stormcaller.profile.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornKitbash",
+      "sha256": "5cb1daefc4663997bad8581d1a6908ec135879deb2866e4f8dc66f1ab8ad4bbf",
+      "bytes": 38061
+    },
+    {
       "path": "characters/chargen/portraits/vanguard_knight.profile.png",
       "license": "CC0-1.0",
       "source": "project",
       "sha256": "9df6974eb24b52af5eb54e3850eefc2e15d3cc92b80bfa88ca570e72b54f95d8",
       "bytes": 257960
+    },
+    {
+      "path": "characters/chargen/portraits/venom_archer.profile.png",
+      "license": "CC0-1.0",
+      "source": "gotaRebornKitbash",
+      "sha256": "3cc154936f20710e4f1324bf9d989e22cb1dbc51019ec9a4053fbb98dff071c2",
+      "bytes": 26735
     },
     {
       "path": "characters/chargen/portraits/warlock.profile.png",
@@ -10961,6 +11004,27 @@
       "source": "project",
       "sha256": "6e4d9be791450021716094169476f8ae7299ed5a9a05f03fd3154649e86b5121",
       "bytes": 1080
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_kitbash/README.md",
+      "license": "CC0-1.0",
+      "source": "gotaRebornKitbash",
+      "sha256": "6f9a1b41cf8a5f60c2c8b3669f28deef73d80a77e0aaa93ee315dce514b95250",
+      "bytes": 2293
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_kitbash/build_presets.py",
+      "license": "MIT",
+      "source": "code",
+      "sha256": "98b8601b229bbd815940a0ba81e3402cb43f27bc5f667cb644ea2c16906bc5e8",
+      "bytes": 2839
+    },
+    {
+      "path": "characters/chargen/source/gota/reborn_kitbash/review_roster.json",
+      "license": "CC0-1.0",
+      "source": "gotaRebornKitbash",
+      "sha256": "92f646a0f9188020f378e82e79574c18e26cee5d36623595a95549b40fe09b3c",
+      "bytes": 12121
     },
     {
       "path": "characters/chargen/source/gota/vanguard_knight/animation_verification.json",

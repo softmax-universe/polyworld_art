@@ -1,0 +1,536 @@
+{
+  "entries": [],
+  "heroes": [
+    {
+      "slug": "iron_guardian",
+      "family": "Gota Reborn",
+      "rank": 0,
+      "scale": 1.75,
+      "skinRgb": [],
+      "weapons": "Existing equipment",
+      "preset": {
+        "name": "Iron Guardian",
+        "group": "Gota Reborn",
+        "pose": "A_TPose",
+        "skin": 17,
+        "hairColor": "Chestnut",
+        "pupilColor": "Amber",
+        "parts": [
+          {
+            "category": "Eyes",
+            "item": "14 Angular"
+          },
+          {
+            "category": "Mouth",
+            "item": "03 Neutral"
+          },
+          {
+            "category": "Brow",
+            "item": "08 Stern"
+          },
+          {
+            "category": "Body",
+            "item": "Gota base"
+          },
+          {
+            "category": "Face",
+            "item": "Base"
+          },
+          {
+            "category": "Nose",
+            "item": "Tiny"
+          },
+          {
+            "category": "Ears",
+            "item": "None"
+          },
+          {
+            "category": "Hair",
+            "item": "None"
+          },
+          {
+            "category": "Beard",
+            "item": "None"
+          },
+          {
+            "category": "Earring",
+            "item": "None"
+          },
+          {
+            "category": "Eyewear",
+            "item": "None"
+          },
+          {
+            "category": "Headgear",
+            "item": "Gota Berserker gold crest"
+          },
+          {
+            "category": "Chest",
+            "item": "Gota Death Knight cuirass and cape"
+          },
+          {
+            "category": "Back",
+            "item": "None"
+          },
+          {
+            "category": "Hand",
+            "item": "None"
+          },
+          {
+            "category": "Leg",
+            "item": "Vanguard Knight legs"
+          },
+          {
+            "category": "Foot",
+            "item": "Vanguard Knight boots"
+          },
+          {
+            "category": "Left hand",
+            "item": "None"
+          },
+          {
+            "category": "Right hand",
+            "item": "Berserker axe"
+          },
+          {
+            "category": "Jacket",
+            "item": "None"
+          },
+          {
+            "category": "Belt",
+            "item": "Gota Berserker hexagon belt"
+          },
+          {
+            "category": "Suspenders",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "venom_archer",
+      "family": "Gota Reborn",
+      "rank": 0,
+      "scale": 1.75,
+      "skinRgb": [],
+      "weapons": "Existing equipment",
+      "preset": {
+        "name": "Venom Archer",
+        "group": "Gota Reborn",
+        "skin": 13,
+        "hairColor": "Jet black",
+        "pupilColor": "Green",
+        "parts": [
+          {
+            "category": "Eyes",
+            "item": "14 Angular"
+          },
+          {
+            "category": "Brow",
+            "item": "02 Confident"
+          },
+          {
+            "category": "Mouth",
+            "item": "03 Neutral"
+          },
+          {
+            "category": "Nose",
+            "item": "Tiny"
+          },
+          {
+            "category": "Ears",
+            "item": "Round"
+          },
+          {
+            "category": "Hair",
+            "item": "None"
+          },
+          {
+            "category": "Foot",
+            "item": "Gota Demon Hunter boots"
+          },
+          {
+            "category": "Leg",
+            "item": "Gota Demon Hunter leggings"
+          },
+          {
+            "category": "Belt",
+            "item": "Gota Druid Warden hexagon belt"
+          },
+          {
+            "category": "Chest",
+            "item": "Gota Demon Hunter harness"
+          },
+          {
+            "category": "Headgear",
+            "item": "Ranger fitted hood"
+          },
+          {
+            "category": "Body",
+            "item": "Gota base"
+          },
+          {
+            "category": "Face",
+            "item": "Base"
+          },
+          {
+            "category": "Beard",
+            "item": "None"
+          },
+          {
+            "category": "Earring",
+            "item": "None"
+          },
+          {
+            "category": "Eyewear",
+            "item": "None"
+          },
+          {
+            "category": "Back",
+            "item": "Ranger light quiver"
+          },
+          {
+            "category": "Hand",
+            "item": "None"
+          },
+          {
+            "category": "Left hand",
+            "item": "Ranger bow"
+          },
+          {
+            "category": "Right hand",
+            "item": "Ranger arrow"
+          },
+          {
+            "category": "Jacket",
+            "item": "None"
+          },
+          {
+            "category": "Suspenders",
+            "item": "None"
+          }
+        ],
+        "pose": "A_TPose"
+      }
+    },
+    {
+      "slug": "stormcaller",
+      "family": "Gota Reborn",
+      "rank": 0,
+      "scale": 1.75,
+      "skinRgb": [],
+      "weapons": "Existing equipment",
+      "preset": {
+        "name": "Stormcaller",
+        "group": "Gota Reborn",
+        "pose": "A_TPose",
+        "skin": 17,
+        "hairColor": "White",
+        "pupilColor": "Blue",
+        "parts": [
+          {
+            "category": "Hair",
+            "item": "Zeus hair"
+          },
+          {
+            "category": "Eyes",
+            "item": "01 Bright"
+          },
+          {
+            "category": "Mouth",
+            "item": "03 Neutral"
+          },
+          {
+            "category": "Brow",
+            "item": "01 Soft arch"
+          },
+          {
+            "category": "Ears",
+            "item": "Round"
+          },
+          {
+            "category": "Body",
+            "item": "Gota base"
+          },
+          {
+            "category": "Face",
+            "item": "Base"
+          },
+          {
+            "category": "Nose",
+            "item": "Tiny"
+          },
+          {
+            "category": "Beard",
+            "item": "Zeus beard"
+          },
+          {
+            "category": "Earring",
+            "item": "None"
+          },
+          {
+            "category": "Eyewear",
+            "item": "None"
+          },
+          {
+            "category": "Headgear",
+            "item": "Zeus laurel crown"
+          },
+          {
+            "category": "Chest",
+            "item": "Gota Arcanist violet robe"
+          },
+          {
+            "category": "Back",
+            "item": "None"
+          },
+          {
+            "category": "Hand",
+            "item": "None"
+          },
+          {
+            "category": "Leg",
+            "item": "Gota Arcanist leggings"
+          },
+          {
+            "category": "Foot",
+            "item": "Gota Arcanist boots"
+          },
+          {
+            "category": "Left hand",
+            "item": "Zeus lightning orb"
+          },
+          {
+            "category": "Right hand",
+            "item": "Zeus lightning bolt"
+          },
+          {
+            "category": "Jacket",
+            "item": "None"
+          },
+          {
+            "category": "Belt",
+            "item": "Zeus belt"
+          },
+          {
+            "category": "Suspenders",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "frost_warden",
+      "family": "Gota Reborn",
+      "rank": 0,
+      "scale": 1.75,
+      "skinRgb": [],
+      "weapons": "Existing equipment",
+      "preset": {
+        "name": "Frost Warden",
+        "group": "Gota Reborn",
+        "pose": "A_TPose",
+        "skin": 20,
+        "hairColor": "White",
+        "pupilColor": "Blue",
+        "parts": [
+          {
+            "category": "Hair",
+            "item": "12 Wolf cut"
+          },
+          {
+            "category": "Eyes",
+            "item": "04 Calm"
+          },
+          {
+            "category": "Mouth",
+            "item": "03 Neutral"
+          },
+          {
+            "category": "Brow",
+            "item": "01 Soft arch"
+          },
+          {
+            "category": "Body",
+            "item": "Gota base"
+          },
+          {
+            "category": "Face",
+            "item": "Base"
+          },
+          {
+            "category": "Nose",
+            "item": "Tiny"
+          },
+          {
+            "category": "Ears",
+            "item": "None"
+          },
+          {
+            "category": "Beard",
+            "item": "None"
+          },
+          {
+            "category": "Earring",
+            "item": "None"
+          },
+          {
+            "category": "Eyewear",
+            "item": "None"
+          },
+          {
+            "category": "Headgear",
+            "item": "Gota Arcanist circlet"
+          },
+          {
+            "category": "Chest",
+            "item": "Gota Lich ivory edged robe"
+          },
+          {
+            "category": "Back",
+            "item": "None"
+          },
+          {
+            "category": "Hand",
+            "item": "None"
+          },
+          {
+            "category": "Leg",
+            "item": "Gota Lich trousers"
+          },
+          {
+            "category": "Foot",
+            "item": "Gota Lich boots"
+          },
+          {
+            "category": "Left hand",
+            "item": "Lich orb"
+          },
+          {
+            "category": "Right hand",
+            "item": "Lich staff"
+          },
+          {
+            "category": "Jacket",
+            "item": "None"
+          },
+          {
+            "category": "Belt",
+            "item": "Gota Arcanist amethyst belt"
+          },
+          {
+            "category": "Suspenders",
+            "item": "None"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "hexcaster",
+      "family": "Gota Reborn",
+      "rank": 0,
+      "scale": 1.75,
+      "skinRgb": [],
+      "weapons": "Existing equipment",
+      "preset": {
+        "name": "Hexcaster",
+        "group": "Gota Reborn",
+        "pose": "A_TPose",
+        "skin": 20,
+        "hairColor": "Soft black",
+        "pupilColor": "Green",
+        "parts": [
+          {
+            "category": "Eyes",
+            "item": "08 Sly"
+          },
+          {
+            "category": "Mouth",
+            "item": "03 Neutral"
+          },
+          {
+            "category": "Brow",
+            "item": "10 Mischievous"
+          },
+          {
+            "category": "Hair",
+            "item": "None"
+          },
+          {
+            "category": "Beard",
+            "item": "None"
+          },
+          {
+            "category": "Ears",
+            "item": "None"
+          },
+          {
+            "category": "Body",
+            "item": "Gota base"
+          },
+          {
+            "category": "Face",
+            "item": "Base"
+          },
+          {
+            "category": "Nose",
+            "item": "Tiny"
+          },
+          {
+            "category": "Earring",
+            "item": "None"
+          },
+          {
+            "category": "Eyewear",
+            "item": "None"
+          },
+          {
+            "category": "Headgear",
+            "item": "Gnome pointed"
+          },
+          {
+            "category": "Chest",
+            "item": "Gota Warlock robe"
+          },
+          {
+            "category": "Back",
+            "item": "None"
+          },
+          {
+            "category": "Hand",
+            "item": "None"
+          },
+          {
+            "category": "Leg",
+            "item": "Gota Warlock trousers"
+          },
+          {
+            "category": "Foot",
+            "item": "Gota Warlock boots"
+          },
+          {
+            "category": "Left hand",
+            "item": "Hades soul"
+          },
+          {
+            "category": "Right hand",
+            "item": "Druid staff"
+          },
+          {
+            "category": "Jacket",
+            "item": "None"
+          },
+          {
+            "category": "Belt",
+            "item": "Gota Lich diamond belt"
+          },
+          {
+            "category": "Suspenders",
+            "item": "None"
+          }
+        ],
+        "hatColor": "Purple"
+      }
+    }
+  ]
+}
