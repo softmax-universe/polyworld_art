@@ -615,6 +615,14 @@
       "origin": "Original project-generated artwork on 2026-12-17; text-only generation without external image inputs.",
       "changes": "Twelve independent color illustrations, resized as complete 128x128 RGBA square paintings. Replaced eight previous neutral icons and added four Rime Huntress icons.",
       "notice": "abilities/reborn_color_provenance.md"
+    },
+    "ironbolt-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Ironbolt colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four separate illustrations resized to complete 128x128 RGBA paintings.",
+      "notice": "abilities/ironbolt_provenance.md"
     }
   },
   "files": [
@@ -990,6 +998,20 @@
       "bytes": 34385
     },
     {
+      "path": "abilities/farwatch.md",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "9f5aec68c42924f7df456c9d93f2101035692d8e7b8c21c03efdcce50d3f5e3a",
+      "bytes": 235
+    },
+    {
+      "path": "abilities/farwatch.png",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "e9604fdbff12929560bad918f299b9e227338c4c9dd357ba502bb7758307efdf",
+      "bytes": 37062
+    },
+    {
       "path": "abilities/final_measure.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1002,6 +1024,20 @@
       "source": "project",
       "sha256": "df90eb40f90a015355a9fde278668a8270c7b2815b6ac9ebe92e8ec28b0cec0c",
       "bytes": 34230
+    },
+    {
+      "path": "abilities/final_verdict.md",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "f7054b3c7dd0f8b8d26d3bd417b4fed85bdb93c3a7a0cbdec16a238fea508f18",
+      "bytes": 246
+    },
+    {
+      "path": "abilities/final_verdict.png",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "02342012f34fa507f9db57d2e0e7dc14de39fcfa91b0e34ecc84ed9ad5f7578f",
+      "bytes": 41242
     },
     {
       "path": "abilities/fire_phoenix.md",
@@ -1282,6 +1318,13 @@
       "source": "project",
       "sha256": "e29373e2e48cbb0d49d00eacfbc5672b7c2fdf3839aabfec2ee4233d78893142",
       "bytes": 29925
+    },
+    {
+      "path": "abilities/ironbolt_provenance.md",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "9d4020bbc1fcf4d9cb299aaa304a107844d083f5c5dceca3cbad3937cf77ce32",
+      "bytes": 1182
     },
     {
       "path": "abilities/kindred_wisps.md",
@@ -1837,6 +1880,20 @@
       "bytes": 37677
     },
     {
+      "path": "abilities/splinter_rain.md",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "cab4535645ac02ff6405dda939961b1682e13dc5e290c4797f346f5d71af1219",
+      "bytes": 245
+    },
+    {
+      "path": "abilities/splinter_rain.png",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "eb42cdcc2f950f82a1457265649e18535f5c67bdd328e4075f4306e700c91c29",
+      "bytes": 35431
+    },
+    {
       "path": "abilities/split_prism.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2150,6 +2207,20 @@
       "source": "project",
       "sha256": "262664b65ad6f675308929f19ad444ba7684f6c51eeab77bf080ed08ba191d7f",
       "bytes": 29891
+    },
+    {
+      "path": "abilities/vital_bolt.md",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "abe1ca9c04975c8e0178bd6cc48d1661b5adf66a67b06b8cf038050501a0f452",
+      "bytes": 241
+    },
+    {
+      "path": "abilities/vital_bolt.png",
+      "license": "CC0-1.0",
+      "source": "ironbolt-abilities",
+      "sha256": "4810b20fe44a8a859df271dbaadcee7ebe7bfa8c121c5fa98689bcf8a26fc12d",
+      "bytes": 38933
     },
     {
       "path": "abilities/void_blade.md",
