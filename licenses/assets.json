@@ -631,6 +631,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/cinderweaver_provenance.md"
+    },
+    "grove-sentinel-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Grove Sentinel colorful ability paintings",
+      "origin": "Original text-only project generation on 2026-12-17",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/grove_sentinel_provenance.md"
     }
   },
   "files": [
@@ -1223,6 +1231,13 @@
       "bytes": 38157
     },
     {
+      "path": "abilities/grove_sentinel_provenance.md",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "98f7e6cd382f5f352c14e3286a9fd5f5dcd6998bdce32764c96dd1c4654493a2",
+      "bytes": 1355
+    },
+    {
       "path": "abilities/guardian_stitch.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1727,6 +1742,20 @@
       "bytes": 40080
     },
     {
+      "path": "abilities/renewing_burst.md",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "f066b232bdb71102c1d77aebff7dbd603c93487961e5c7987b5ae31dbf6f1452",
+      "bytes": 275
+    },
+    {
+      "path": "abilities/renewing_burst.png",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "3358e6443612388a0bd2ab98337f2a16a58764add3f57280f2f200ea3e67a803",
+      "bytes": 40891
+    },
+    {
       "path": "abilities/ricochet_disc.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1781,6 +1810,34 @@
       "source": "project",
       "sha256": "4947277426c88af97b9d9a5b19900cc793bbb22887e3ed78095630eb50a9adb5",
       "bytes": 35592
+    },
+    {
+      "path": "abilities/runic_shelter.md",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "f813d5586f76517df36276831c4706f771e21f139bdda0197c920d9906ad8117",
+      "bytes": 288
+    },
+    {
+      "path": "abilities/runic_shelter.png",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "eb5b2b054ad4f144e0521805e29c1f04104251af712b569e9c3a2a14c0a7ee81",
+      "bytes": 43224
+    },
+    {
+      "path": "abilities/sanctuary_canopy.md",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "fd857e3bfcfc25590ec5520d7b95470687e248349752b3b3b2f5327c820308bf",
+      "bytes": 296
+    },
+    {
+      "path": "abilities/sanctuary_canopy.png",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "a575dfad8352c94d339f58299939f1fe462b9e2cfa905fc3a3749e881ab01be8",
+      "bytes": 40125
     },
     {
       "path": "abilities/sand_tornado.md",
@@ -2404,6 +2461,20 @@
       "source": "project",
       "sha256": "ff01dd78925a6cdd871f3604877c3b148e3865e99441bb3b978d4ca4448fe191",
       "bytes": 38310
+    },
+    {
+      "path": "abilities/withering_presence.md",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "b68eb23f48a0f44841dcb7b4660ef1ef451ab28b0be2859cb991df266bd7423c",
+      "bytes": 271
+    },
+    {
+      "path": "abilities/withering_presence.png",
+      "license": "CC0-1.0",
+      "source": "grove-sentinel-abilities",
+      "sha256": "659bf113e3f88b6155ec0a26ed399ab377bc32e547b0896fbe396a8d95ca3cdd",
+      "bytes": 38482
     },
     {
       "path": "ability_sheets/missing_abilities.png",
