@@ -1,6 +1,6 @@
 # Titan's Might
 
-A chunky clenched gauntlet with a broad rising energy shape.
-Suitable for fantasy strategy ability buttons and combat upgrades.
+A massive dark steel fist glows ruby red between its plates, surrounded by orange-red power.
+Full-color fantasy artwork for ability buttons and spell portraits.
 
-Keywords: fist, strength, might, power, white, tintable.
+Keywords: gauntlet, fist, strength, power, red, ability, colorful.

@@ -1,6 +1,6 @@
 # Rallying Cry
 
-A rounded war horn with two broad sound waves.
-Suitable for fantasy strategy ability buttons and combat upgrades.
+A golden war horn with crimson bindings sends amber waves around a steel shield on royal blue.
+Full-color fantasy artwork for ability buttons and spell portraits.
 
-Keywords: horn, rally, team, armor, speed, white, tintable.
+Keywords: horn, rally, shield, armor, gold, ability, colorful.

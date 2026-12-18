@@ -1,6 +1,6 @@
 # Reclaimed Time
 
-A rounded hourglass sits beside one broad returning arrow.
-Suitable for fantasy strategy ability buttons and combat effects.
+A golden hourglass holds emerald sand while a bright teal returning arc circles it on deep purple.
+Full-color fantasy artwork for ability buttons and spell portraits.
 
-Keywords: hourglass, return, time, recovery, white, tintable.
+Keywords: hourglass, time, return, recovery, emerald, ability, colorful.

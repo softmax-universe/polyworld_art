@@ -1,6 +1,6 @@
 # Umbral Shell
 
-A rounded shield sits between two broad curved shell halves.
-Suitable for fantasy strategy ability buttons and combat effects.
+A midnight-blue shield sits within a translucent violet shell edged with bright turquoise magic.
+Full-color fantasy artwork for ability buttons and spell portraits.
 
-Keywords: shield, barrier, shell, protection, white, tintable.
+Keywords: shield, shell, barrier, violet, turquoise, ability, colorful.

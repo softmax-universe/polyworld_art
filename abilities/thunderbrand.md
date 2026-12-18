@@ -1,6 +1,6 @@
 # Thunderbrand
 
-A broad rounded hammer head and short handle wrapped by one lightning zigzag.
-Suitable for fantasy strategy ability buttons and combat upgrades.
+A steel-and-brass hammer bursts with electric-blue lightning against an indigo storm.
+Full-color fantasy artwork for ability buttons and spell portraits.
 
-Keywords: thunder, hammer, stun, lightning, white, tintable.
+Keywords: hammer, lightning, thunder, stun, blue, ability, colorful.

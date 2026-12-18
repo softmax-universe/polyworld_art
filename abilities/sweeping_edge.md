@@ -1,6 +1,6 @@
 # Sweeping Edge
 
-A broad sword blade crossing a single crescent sweep.
-Suitable for fantasy strategy ability buttons and combat upgrades.
+A silver sword with a crimson grip cuts a luminous golden-orange crescent through burgundy shadow.
+Full-color fantasy artwork for ability buttons and spell portraits.
 
-Keywords: sword, cleave, arc, melee, white, tintable.
+Keywords: sword, cleave, slash, gold, fire, ability, colorful.

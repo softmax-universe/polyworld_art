@@ -1,5 +1,8 @@
 # Duskwarden ability icons
 
+Historical initial grayscale generation record. The runtime artwork was
+replaced with full-color illustrations; see [current provenance](reborn_color_provenance.md).
+
 Original artwork created for Polyworld on 2026-12-17 by OpenAI image generation,
 with prompts and art direction by the Polyworld coding assistant. No external
 image, model, texture or franchise-art inputs were used. Original project art

@@ -607,6 +607,14 @@
       "origin": "Original project-generated artwork, 2026-12-17; no external image inputs.",
       "changes": "Generated individually, finished as grayscale 128x128 RGBA icons and centered with Polyworld icon scripts.",
       "notice": "abilities/duskwarden_provenance.md"
+    },
+    "gota-reborn-colored-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "GotA Reborn original full-color ability portraits",
+      "origin": "Original project-generated artwork on 2026-12-17; text-only generation without external image inputs.",
+      "changes": "Twelve independent color illustrations, resized as complete 128x128 RGBA square paintings. Replaced eight previous neutral icons and added four Rime Huntress icons.",
+      "notice": "abilities/reborn_color_provenance.md"
     }
   },
   "files": [
@@ -950,8 +958,8 @@
       "path": "abilities/duskwarden_provenance.md",
       "license": "CC0-1.0",
       "source": "gota-reborn-duskwarden-icons",
-      "sha256": "0a5cc7f920663ddb7c8b3195fd79951f75c4fb9218cf02d18ad90c2dee3a5e39",
-      "bytes": 1758
+      "sha256": "562cfeedd78bcf7a49929d7641dcfabf69802198e9c2a8ec129a81c13efd2c71",
+      "bytes": 1925
     },
     {
       "path": "abilities/echo_effigy.md",
@@ -1110,16 +1118,16 @@
     {
       "path": "abilities/grave_coil.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "75c381cbc271bc1c62302e5b303ce3e925dfc4ae56d26554137c1b6f480466af",
-      "bytes": 204
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "33525425bb375945794832fe020dea2dd423c9126147b34d67c9beb296c7ddee",
+      "bytes": 254
     },
     {
       "path": "abilities/grave_coil.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "3c18650f709a1606a6dabd0cd1bb6ec45a6a61fedae5524fbebea9e4ce34c4ce",
-      "bytes": 7848
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "3f39debbc9d899155e5a4f4be49caf10e3465d9c462f375f3d9da7a43640219c",
+      "bytes": 37605
     },
     {
       "path": "abilities/gravity_knot.md",
@@ -1204,6 +1212,20 @@
       "source": "project",
       "sha256": "1fb26f8fb3756eff2562fb1ca70cbfe0408a13a9ad9b890aed0c0caa263a70ff",
       "bytes": 36546
+    },
+    {
+      "path": "abilities/hushfield.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "3807a342d049b50d6e312d34c5e4f43cc46682eff7a408733ac4296f9719491b",
+      "bytes": 249
+    },
+    {
+      "path": "abilities/hushfield.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "c82096af131fc51580505e5a5de909b258973ad481d94bf8c9b86cb570bfc60e",
+      "bytes": 37529
     },
     {
       "path": "abilities/ice_spear.md",
@@ -1544,16 +1566,16 @@
     {
       "path": "abilities/rallying_cry.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "46334e09e565270239845e948652367561fc825735c498aafacecbbafa1582d3",
-      "bytes": 191
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "499c6ac225250325b1d08c861494f0c770ec78c71d5f84bb772b137d1b2bedcd",
+      "bytes": 243
     },
     {
       "path": "abilities/rallying_cry.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "8d5f504caf2a055501e44ea0ded8188637439ecd05e2f64730a34cbe9637eeaa",
-      "bytes": 9086
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "c1d1c7dc33d0188ca1038d73005444e9a204ed8c24c9c86c731793c674931c0f",
+      "bytes": 39823
     },
     {
       "path": "abilities/ranger_bow.md",
@@ -1568,6 +1590,13 @@
       "source": "project",
       "sha256": "c62ca9b0c23436f2a559af6a56efad643d44c3c290748f9e45334158368bfda7",
       "bytes": 20606
+    },
+    {
+      "path": "abilities/reborn_color_provenance.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "46a802cfe7d778fe6385e6b8a870662a1d399c72178d7bc475ef39ae8067bfb7",
+      "bytes": 4492
     },
     {
       "path": "abilities/recall_beacon.md",
@@ -1586,16 +1615,16 @@
     {
       "path": "abilities/reclaimed_time.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "e8187ab5452336d2d281752aa41524013b1df6d88377c31d9242105e9d14ca66",
-      "bytes": 206
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "ad39aaf299d05b28812dc1c57026192e6c6ddedadae227d149b48880437e5e1b",
+      "bytes": 259
     },
     {
       "path": "abilities/reclaimed_time.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "71897a291d956ed5d4dbd7bc882d05d20e00dd5b3aa766ad766f924a8921a836",
-      "bytes": 7935
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "f7485a30feab276b7f8039646c4585c0817979aaa27261c26c3cb9b3301af206",
+      "bytes": 40080
     },
     {
       "path": "abilities/ricochet_disc.md",
@@ -1624,6 +1653,20 @@
       "source": "project",
       "sha256": "405a4819301756d4617cf1bcf97b6c3740849a132f6356005994e47f4721031f",
       "bytes": 35762
+    },
+    {
+      "path": "abilities/rime_arrows.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "c5edbd4a44afb82172ae1c86e2ba2c8e277f3b11cb224480f0fb77876fa1c35b",
+      "bytes": 243
+    },
+    {
+      "path": "abilities/rime_arrows.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "0c73d45dacd783c952e61391ed801613abc3b25862ef743626f1a7cf55ba82c5",
+      "bytes": 34299
     },
     {
       "path": "abilities/runic_reservoir.md",
@@ -1766,6 +1809,20 @@
       "bytes": 30008
     },
     {
+      "path": "abilities/solitary_aim.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "1ac9c4640ea95727c5a9c315ceb24b212ef5d336fe6d103b0ea2b46d0a469606",
+      "bytes": 254
+    },
+    {
+      "path": "abilities/solitary_aim.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "b326b7f899401dd073f46dde296df1babcf897a25bd6730b090c17ec840c496c",
+      "bytes": 38257
+    },
+    {
       "path": "abilities/spellglass_mirror.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1867,8 +1924,8 @@
       "path": "abilities/stormbound_knight_provenance.md",
       "license": "CC0-1.0",
       "source": "gota-reborn-knight-icons",
-      "sha256": "29ef985dd3ac581bf779fce69471ea557689feecd83bc54d2466b4a3a7d405e6",
-      "bytes": 1794
+      "sha256": "a54b3831279b1a58663c0ce91927a01b3f5d5067ce0cf2d6ecd99d9508b13e77",
+      "bytes": 1961
     },
     {
       "path": "abilities/sun_orb.md",
@@ -1899,18 +1956,32 @@
       "bytes": 35811
     },
     {
+      "path": "abilities/sureflight_chorus.md",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "332464d17372c90783277e484048a777203f794925a0aabc346c21feb5180660",
+      "bytes": 271
+    },
+    {
+      "path": "abilities/sureflight_chorus.png",
+      "license": "CC0-1.0",
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "cc5af2d66f94e9cd311d2f8dc929305355d0aadfb8c2406316c60e1fd1940b17",
+      "bytes": 39025
+    },
+    {
       "path": "abilities/sweeping_edge.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "ac1a4b1fc61b0463e47527fc99e6748f65f298be2db53cc5824b8cbc683a2464",
-      "bytes": 193
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "db036118e050ad4f2c322242defabd5ba0761d3f6c7f9d99956c99c49ba39038",
+      "bytes": 248
     },
     {
       "path": "abilities/sweeping_edge.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "534ba84ee6c4577ed088e7369e5e8839bc6dba735e0bccba7e075e1a97d8024c",
-      "bytes": 9424
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "42c098d05ee176b894dcf4a91811c21fc93ffea74aeb1f4eebe10f61d0dc510d",
+      "bytes": 34608
     },
     {
       "path": "abilities/sword_attack.md",
@@ -1943,16 +2014,16 @@
     {
       "path": "abilities/thunderbrand.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "3c3d1fda3bd569585f5721c67be1152b25958a8015acf49d6e5dce8102f5087d",
-      "bytes": 223
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "eff9956ae0b4287e5927dff59d3a980f71d49d29c129336c6517c10df8a1bfe6",
+      "bytes": 240
     },
     {
       "path": "abilities/thunderbrand.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "bde12c7667c4b7d95c214af51735146a0fcfc22a31cee187132b0371eee41039",
-      "bytes": 8109
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "d679a579cdaabf8d39437c71c3938a794a1e0272522ff0fbe334bf01034d36f4",
+      "bytes": 40639
     },
     {
       "path": "abilities/thundercloud.md",
@@ -1985,16 +2056,16 @@
     {
       "path": "abilities/titans_might.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "0262efed811a3b64577f9839e66b5c6d91807c9f3eef738fc435d6c55664ba6a",
-      "bytes": 203
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "b98532e8616e810bb3b2ac92be70c10281ccfcab2fc339faebc2ebdf466e5e64",
+      "bytes": 246
     },
     {
       "path": "abilities/titans_might.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-knight-icons",
-      "sha256": "0cf325829f4c7e1ef4ed20046ff9f55797cb0689a820e93ac8fd481981750cc4",
-      "bytes": 10471
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "39a5b572243fc74e8f0740dc45e812cb211d48a0a3dc1961db81159efe774087",
+      "bytes": 38904
     },
     {
       "path": "abilities/trail_compass.md",
@@ -2041,16 +2112,16 @@
     {
       "path": "abilities/umbral_shell.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "ea287755fd9d0a1900249b410147d2483667b1a6f0af8856687bfd45ce061261",
-      "bytes": 207
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "0e792576a38e4524f154832dbce9e1c769660f6dcec51df5c93440debc9b2071",
+      "bytes": 254
     },
     {
       "path": "abilities/umbral_shell.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "87d2373d560d4e0cbfd25cf082e1b440c3c9abc1eeec840c7d1d4b6807ee344d",
-      "bytes": 8680
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "a7718e03e2b82da74c8e64d112c9dcf50be5f3c3156f027630f3b6a53e47a984",
+      "bytes": 39185
     },
     {
       "path": "abilities/venom_dagger.md",
@@ -2167,16 +2238,16 @@
     {
       "path": "abilities/winterbrand.md",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "23d7781f94df70cc2ebab0bcca938b641c74eae4aef700f362a17d6b19c074a5",
-      "bytes": 201
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "2c28320b382b72061388416e651e73df1d4be0ebe154def2a3d5c51019260151",
+      "bytes": 242
     },
     {
       "path": "abilities/winterbrand.png",
       "license": "CC0-1.0",
-      "source": "gota-reborn-duskwarden-icons",
-      "sha256": "8e83155494890fd4a344c6b47ea19c667fd7cbc275acf2f05cd9f7c75957abf4",
-      "bytes": 6744
+      "source": "gota-reborn-colored-abilities",
+      "sha256": "be5df17ec2b01a7499cbccc14c2155ef0223a3ea94704b623edd0aa2b2208d36",
+      "bytes": 38698
     },
     {
       "path": "abilities/withering_idol.md",
@@ -16210,8 +16281,8 @@
       "path": "skills/generating_icons.md",
       "license": "MIT",
       "source": "authoringTools",
-      "sha256": "e82183c2ae0db4a114617f5f1b53ec70c42cf5041f9481bcb4695cb0535e0636",
-      "bytes": 8978
+      "sha256": "b1ad67bfc196cf671f1079a6399e6dd9269b416cb0b915406fab9a4edb770ac5",
+      "bytes": 10445
     },
     {
       "path": "skills/modeling_buildings.md",
@@ -16938,8 +17009,8 @@
       "path": "skills/scripts/generating_icons/verify_icons.sh",
       "license": "MIT",
       "source": "authoringTools",
-      "sha256": "b5ae02d56fdb40c10914faf67ce5d9fc01713b8ad89479f4c7de2076c88da13b",
-      "bytes": 3708
+      "sha256": "509aece10e8ac71552df458b6bcce976a6c393eb7c1c6cc598a928bbc65ce5e1",
+      "bytes": 4520
     },
     {
       "path": "skills/scripts/modeling_animals/animate_horse.py",

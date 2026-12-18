@@ -1,6 +1,6 @@
 # Winterbrand
 
-A broad short sword ends in a simple three-pronged frost crystal.
-Suitable for fantasy strategy ability buttons and combat effects.
+A dark silver blade carries cyan frost crystals and cold blue light through violet shadow.
+Full-color fantasy artwork for ability buttons and spell portraits.
 
-Keywords: sword, frost, mark, slow, white, tintable.
+Keywords: sword, frost, slow, mark, cyan, blue, ability, colorful.

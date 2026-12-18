@@ -35,7 +35,36 @@ Keep icon semantics generic. Do not copy names, symbols, silhouettes, or art
 from Warcraft, World of Warcraft, Dota, or another game. A fantasy strategy
 game can need similar concepts, but the actual design must be original.
 
-## Art direction
+## Ability artwork is full color
+
+Ability artwork under `abilities/` is a distinct asset family from the shared
+UI glyphs under `icons/`. Use rich, saturated fantasy illustrations with clear
+materials, luminous elemental effects and contrasting dark painted backgrounds.
+Match the existing ability art such as `abilities/firebrand_sword.png` and
+`abilities/frost_sigil.png`. Do not make ability art a neutral white sculpture.
+The user's requested ability style takes precedence over the tintable UI
+instructions elsewhere in this skill.
+
+Create one original square illustration per ability. Use three to five strong
+shape groups, a distinct color palette per power, a centered prominent subject
+and enough contrast to read at 32 pixels. An opaque illustrated background is
+appropriate. Do not add text, frames, copied franchise symbols or UI badges.
+
+Preserve the full square painting when resizing to 128x128. Do not trim it,
+add transparent UI padding or use `--grayscale`. For example:
+
+```sh
+magick generated-ability.png -resize 128x128! -alpha on \
+  -define png:color-type=6 abilities/ability_name.png
+"$iconScripts/verify_icons.sh" --ability abilities/ability_name.png
+```
+
+Use `--ability` for colored ability illustrations; the default validator and
+`--grayscale` remain for transparent UI glyphs. Inspect a contact sheet and the
+actual small images, update descriptions and provenance, and preserve licenses
+and LFS storage as usual.
+
+## Art direction for tintable UI glyphs
 
 The established tintable style is a minimal rounded white 3D sculpture:
 
