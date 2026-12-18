@@ -687,6 +687,14 @@
       "origin": "Original text-only project generation on 2026-12-17",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/venom_archer_provenance.md"
+    },
+    "stormcaller-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Stormcaller original ability artwork",
+      "origin": "Original text-only project generation on 2026-12-18",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/stormcaller_provenance.md"
     }
   },
   "files": [
@@ -920,6 +928,20 @@
       "source": "cinderweaver-abilities",
       "sha256": "1d511acf6868231625f5ca28aa8cf7a3d45ef1bf3c5d5f4b0d98bd9b5b81b129",
       "bytes": 1296
+    },
+    {
+      "path": "abilities/circuit_surge.md",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "95c8d96b5d88f8cf775b90c7f63cee33a1b36d248ae026a7115203f1b6c5447d",
+      "bytes": 293
+    },
+    {
+      "path": "abilities/circuit_surge.png",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "c262d2c9ffb163e0a5feb99e2d3521c0691da08285a9e7a53840771f8e2ea96c",
+      "bytes": 39398
     },
     {
       "path": "abilities/clockwork_charge.md",
@@ -2189,6 +2211,20 @@
       "bytes": 38781
     },
     {
+      "path": "abilities/skyfire_bolt.md",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "4ac3ee88d558d4250b478cf9a0748ca1183ef1d9ee50ae27aacced8d46ca432c",
+      "bytes": 308
+    },
+    {
+      "path": "abilities/skyfire_bolt.png",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "3127d1de59573963f559ba5e3f9c4cd4451204f8b235fd835f209a22e9f1f999",
+      "bytes": 41792
+    },
+    {
       "path": "abilities/smoke_bloom.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2364,6 +2400,27 @@
       "bytes": 1961
     },
     {
+      "path": "abilities/stormcaller_provenance.md",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "a62b96e6ae158792e3893f82176e8ee30d0b007cf34965d22e87d97e92a41324",
+      "bytes": 1330
+    },
+    {
+      "path": "abilities/stormfield.md",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "a77f04622793574301841a2c1157db3da23bccf7c13f761b852360ee5e08ebe5",
+      "bytes": 320
+    },
+    {
+      "path": "abilities/stormfield.png",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "79f028029c27ac9f75de826b184666a9f8d282eff9efbbce76027b55a25979fd",
+      "bytes": 42094
+    },
+    {
       "path": "abilities/sun_orb.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2446,6 +2503,20 @@
       "source": "project",
       "sha256": "1e66868e4fb0aafa10ca1c894c70b1f184fdb7e3e2173a125b9a15b39ab1cfc9",
       "bytes": 23447
+    },
+    {
+      "path": "abilities/tempest_reckoning.md",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "ea27d36c53be70d1800eff156ce719f341263931f46b0d650b8ac6d6103ae9c5",
+      "bytes": 334
+    },
+    {
+      "path": "abilities/tempest_reckoning.png",
+      "license": "CC0-1.0",
+      "source": "stormcaller-abilities",
+      "sha256": "e0c58c26400a269b1b15e383259d6a9e5895313092a62bd1b201fe05b9af76c1",
+      "bytes": 42364
     },
     {
       "path": "abilities/thorn_ring.md",
