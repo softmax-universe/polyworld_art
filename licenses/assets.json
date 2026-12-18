@@ -695,6 +695,14 @@
       "origin": "Original text-only project generation on 2026-12-18",
       "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
       "notice": "abilities/stormcaller_provenance.md"
+    },
+    "frost-warden-abilities": {
+      "license": "CC0-1.0",
+      "creator": "Polyworld contributors with OpenAI image generation",
+      "title": "Frost Warden original ability artwork",
+      "origin": "Original text-only project generation on 2026-12-18",
+      "changes": "Four independent illustrations resized as complete 128x128 RGBA paintings.",
+      "notice": "abilities/frost_warden_provenance.md"
     }
   },
   "files": [
@@ -1280,6 +1288,13 @@
       "bytes": 37283
     },
     {
+      "path": "abilities/frost_warden_provenance.md",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "b27e184700982c8f70dbabe472b0d3b4eb8a01309124c7c6013326a4a6ac3561",
+      "bytes": 1265
+    },
+    {
       "path": "abilities/gale_slash.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -1306,6 +1321,20 @@
       "source": "project",
       "sha256": "e0d6a5d496c3f074febe2dd342cc3d8ec67cb51d86f638f64877edd9c42d57f7",
       "bytes": 33618
+    },
+    {
+      "path": "abilities/glacial_bloom.md",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "d0fb23a86b86a511afcc133b832e30d5786d7b5845c05e36880abc10c0ae6d99",
+      "bytes": 286
+    },
+    {
+      "path": "abilities/glacial_bloom.png",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "2beb1dd85db96cf17c931553977a2d5256f4a073791edca6c3c724b7c351a501",
+      "bytes": 44592
     },
     {
       "path": "abilities/golden_transmutation.md",
@@ -2057,6 +2086,20 @@
       "bytes": 34299
     },
     {
+      "path": "abilities/rime_prison.md",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "501913c765f47b576fbf8ed7c8be4cbacb22124dd48ea72d6576f4e1996b0149",
+      "bytes": 271
+    },
+    {
+      "path": "abilities/rime_prison.png",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "b44f244f6de0738021d95ff864e676ef27830c62f2a8f822af0c3e9046dfd5ff",
+      "bytes": 42284
+    },
+    {
       "path": "abilities/runic_reservoir.md",
       "license": "CC0-1.0",
       "source": "project",
@@ -2181,6 +2224,20 @@
       "source": "project",
       "sha256": "206a422db3bd0bb2303008be67a0d7ff975aab82828d662f73c1059f31c394ea",
       "bytes": 32663
+    },
+    {
+      "path": "abilities/shatterstorm.md",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "765c86f87157147a35ff3da67d8577c2586ce811936448f397f9603b5c815df1",
+      "bytes": 313
+    },
+    {
+      "path": "abilities/shatterstorm.png",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "6c3d3fdf7e2fe5a2ed07fb3dc79da91836f28904f9995be35a9f371c498799f9",
+      "bytes": 45647
     },
     {
       "path": "abilities/siege_scarab.md",
@@ -2867,6 +2924,20 @@
       "source": "gota-reborn-colored-abilities",
       "sha256": "be5df17ec2b01a7499cbccc14c2155ef0223a3ea94704b623edd0aa2b2208d36",
       "bytes": 38698
+    },
+    {
+      "path": "abilities/winterwell.md",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "cca64950bd261946e6dd7c46d3599248e80ffbe59fa69d43fe7ecefa12dc9658",
+      "bytes": 291
+    },
+    {
+      "path": "abilities/winterwell.png",
+      "license": "CC0-1.0",
+      "source": "frost-warden-abilities",
+      "sha256": "90ecc699c6d3097690b638739cf285a2f02492367077871265592339cdf6a71e",
+      "bytes": 42084
     },
     {
       "path": "abilities/withering_idol.md",
